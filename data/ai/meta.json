@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T21:10:19+00:00",
- "item_count": 4557,
+ "updated": "2026-11-29T09:00:56+00:00",
+ "item_count": 4632,
  "stocks": [
   {
    "ticker": "NVDA",
@@ -356,6 +356,19 @@
   }
  ],
  "editions": [
+  {
+   "at": "2026-11-29T09:00:56+00:00",
+   "new_count": 77,
+   "by_category": {
+    "official": 0,
+    "news": 45,
+    "buzz": 16,
+    "research": 1,
+    "tools": 10,
+    "market": 5
+   },
+   "brief": null
+  },
   {
    "at": "2026-11-28T21:10:19+00:00",
    "new_count": 105,
@@ -1036,8 +1049,9 @@
   {
    "name": "Google News – AI IPO",
    "category": "market",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+IPO+OR+acquisition+OR+valuation+billion+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
    "name": "Crunchbase News AI",

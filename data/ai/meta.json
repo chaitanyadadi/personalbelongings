@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-01T04:02:59+00:00",
- "item_count": 5142,
+ "updated": "2026-12-02T11:55:41+00:00",
+ "item_count": 5357,
  "stocks": [
   {
    "ticker": "NVDA",
    "name": "NVIDIA",
-   "price": 152.55,
-   "change_pct": 1.37,
-   "month_pct": -24.5,
+   "price": 156.67,
+   "change_pct": 2.7,
+   "month_pct": -22.46,
    "spark": [
     202.06,
     206.69,
@@ -28,16 +28,17 @@
     155.38,
     149.3,
     150.49,
-    152.55
+    152.55,
+    156.67
    ],
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "ticker": "MSFT",
    "name": "Microsoft",
-   "price": 487.2,
-   "change_pct": -1.15,
-   "month_pct": -3.74,
+   "price": 475.46,
+   "change_pct": -2.41,
+   "month_pct": -6.06,
    "spark": [
     506.14,
     519.99,
@@ -58,16 +59,17 @@
     496.13,
     489.93,
     492.85,
-    487.2
+    487.2,
+    475.46
    ],
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "price": 295.16,
-   "change_pct": 7.35,
-   "month_pct": 5.8,
+   "price": 299.98,
+   "change_pct": 1.63,
+   "month_pct": 7.52,
    "spark": [
     278.99,
     280.03,
@@ -88,16 +90,17 @@
     279.05,
     273.1,
     274.96,
-    295.16
+    295.16,
+    299.98
    ],
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
-   "price": 258.74,
-   "change_pct": 1.82,
-   "month_pct": 5.34,
+   "price": 262.48,
+   "change_pct": 1.45,
+   "month_pct": 6.86,
    "spark": [
     245.63,
     250.69,
@@ -118,16 +121,17 @@
     252.29,
     244.43,
     254.12,
-    258.74
+    258.74,
+    262.48
    ],
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "ticker": "META",
    "name": "Meta",
-   "price": 633.47,
-   "change_pct": 0.72,
-   "month_pct": 4.41,
+   "price": 647.97,
+   "change_pct": 2.29,
+   "month_pct": 6.8,
    "spark": [
     606.73,
     621.03,
@@ -148,16 +152,17 @@
     589.82,
     609.89,
     628.96,
-    633.47
+    633.47,
+    647.97
    ],
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "ticker": "AAPL",
    "name": "Apple",
-   "price": 354.0,
-   "change_pct": -1.27,
-   "month_pct": 4.71,
+   "price": 351.19,
+   "change_pct": -0.79,
+   "month_pct": 3.88,
    "spark": [
     338.06,
     331.65,
@@ -178,16 +183,17 @@
     354.07,
     355.58,
     358.54,
-    354.0
+    354.0,
+    351.19
    ],
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "ticker": "AMD",
    "name": "AMD",
-   "price": 427.78,
-   "change_pct": 0.76,
-   "month_pct": -8.37,
+   "price": 463.7,
+   "change_pct": 8.4,
+   "month_pct": -0.67,
    "spark": [
     466.84,
     483.9,
@@ -208,16 +214,17 @@
     413.27,
     406.03,
     424.54,
-    427.78
+    427.78,
+    463.7
    ],
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "ticker": "TSM",
    "name": "TSMC",
-   "price": 365.37,
-   "change_pct": 3.4,
-   "month_pct": -8.34,
+   "price": 378.32,
+   "change_pct": 3.54,
+   "month_pct": -5.09,
    "spark": [
     398.63,
     404.8,
@@ -238,16 +245,17 @@
     349.2,
     342.34,
     353.34,
-    365.37
+    365.37,
+    378.32
    ],
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom",
-   "price": 324.3,
-   "change_pct": 3.83,
-   "month_pct": 0.64,
+   "price": 341.86,
+   "change_pct": 5.41,
+   "month_pct": 6.09,
    "spark": [
     322.23,
     332.13,
@@ -268,16 +276,17 @@
     301.08,
     300.86,
     312.34,
-    324.3
+    324.3,
+    341.86
    ],
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "ticker": "ORCL",
    "name": "Oracle",
-   "price": 110.44,
-   "change_pct": 3.09,
-   "month_pct": -7.36,
+   "price": 109.23,
+   "change_pct": -1.1,
+   "month_pct": -8.38,
    "spark": [
     119.22,
     126.19,
@@ -298,16 +307,17 @@
     109.5,
     103.88,
     107.13,
-    110.44
+    110.44,
+    109.23
    ],
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "ticker": "PLTR",
    "name": "Palantir",
-   "price": 168.39,
-   "change_pct": -2.2,
-   "month_pct": -5.58,
+   "price": 180.55,
+   "change_pct": 7.22,
+   "month_pct": 1.24,
    "spark": [
     178.34,
     175.4,
@@ -328,12 +338,26 @@
     161.18,
     163.59,
     172.17,
-    168.39
+    168.39,
+    180.55
    ],
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-02T11:55:41+00:00",
+   "new_count": 224,
+   "by_category": {
+    "official": 20,
+    "news": 110,
+    "buzz": 24,
+    "research": 25,
+    "tools": 10,
+    "market": 35
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-01T04:02:59+00:00",
    "new_count": 245,
@@ -992,7 +1016,7 @@
    "name": "Hacker News",
    "category": "buzz",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "name": "r/LocalLLaMA",
@@ -1019,7 +1043,7 @@
    "name": "Google News – AI rumours",
    "category": "buzz",
    "ok": true,
-   "count": 25
+   "count": 21
   },
   {
    "name": "Hugging Face daily papers",
@@ -1030,8 +1054,9 @@
   {
    "name": "arXiv cs.AI / cs.CL / cs.LG",
    "category": "research",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.LG&sortBy=submittedDate&sortOrder=de"
   },
   {
    "name": "Hugging Face trending models",

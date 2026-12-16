@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T10:55:48+00:00",
- "item_count": 6932,
+ "updated": "2026-12-16T06:43:40+00:00",
+ "item_count": 6955,
  "stocks": [
   {
    "ticker": "NVDA",
@@ -334,6 +334,19 @@
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-16T06:43:40+00:00",
+   "new_count": 229,
+   "by_category": {
+    "official": 21,
+    "news": 99,
+    "buzz": 25,
+    "research": 47,
+    "tools": 4,
+    "market": 33
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-15T10:55:48+00:00",
    "new_count": 268,

@@ -1,13 +1,45 @@
 {
- "updated": "2026-12-17T07:31:55+00:00",
- "item_count": 6905,
+ "updated": "2026-12-17T18:33:48+00:00",
+ "item_count": 6891,
  "stocks": [
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "price": 137.98,
+   "change_pct": 11.92,
+   "month_pct": -11.1,
+   "spark": [
+    155.21,
+    150.72,
+    145.75,
+    125.33,
+    164.79,
+    155.13,
+    149.06,
+    150.25,
+    152.31,
+    156.42,
+    151.72,
+    150.57,
+    138.81,
+    130.87,
+    129.86,
+    132.82,
+    125.57,
+    127.53,
+    123.62,
+    119.22,
+    123.28,
+    137.98
+   ],
+   "as_of": "2026-12-17"
+  },
   {
    "ticker": "MSFT",
    "name": "Microsoft",
-   "price": 422.29,
-   "change_pct": 0.0,
-   "month_pct": -16.42,
+   "price": 441.1,
+   "change_pct": 4.45,
+   "month_pct": -12.7,
    "spark": [
     505.26,
     507.31,
@@ -29,16 +61,17 @@
     439.91,
     428.19,
     422.28,
-    422.29
+    422.29,
+    441.1
    ],
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "price": 266.0,
-   "change_pct": 1.31,
-   "month_pct": -4.99,
+   "price": 279.25,
+   "change_pct": 4.98,
+   "month_pct": -0.26,
    "spark": [
     279.98,
     282.22,
@@ -60,16 +93,17 @@
     268.85,
     266.59,
     262.57,
-    266.0
+    266.0,
+    279.25
    ],
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
-   "price": 250.29,
-   "change_pct": -0.23,
-   "month_pct": -2.95,
+   "price": 259.36,
+   "change_pct": 3.62,
+   "month_pct": 0.57,
    "spark": [
     257.89,
     267.74,
@@ -91,16 +125,17 @@
     252.39,
     253.28,
     250.87,
-    250.29
+    250.29,
+    259.36
    ],
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "META",
    "name": "Meta",
-   "price": 677.91,
-   "change_pct": 3.07,
-   "month_pct": 9.62,
+   "price": 708.91,
+   "change_pct": 4.57,
+   "month_pct": 14.64,
    "spark": [
     618.4,
     615.91,
@@ -122,16 +157,17 @@
     686.82,
     659.14,
     657.72,
-    677.91
+    677.91,
+    708.91
    ],
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "AAPL",
    "name": "Apple",
-   "price": 326.57,
-   "change_pct": -0.34,
-   "month_pct": -7.2,
+   "price": 329.53,
+   "change_pct": 0.91,
+   "month_pct": -6.36,
    "spark": [
     351.91,
     352.45,
@@ -153,16 +189,17 @@
     338.65,
     332.67,
     327.68,
-    326.57
+    326.57,
+    329.53
    ],
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "AMD",
    "name": "AMD",
-   "price": 454.45,
-   "change_pct": 9.3,
-   "month_pct": -9.73,
+   "price": 501.61,
+   "change_pct": 10.38,
+   "month_pct": -0.36,
    "spark": [
     503.41,
     530.14,
@@ -184,16 +221,17 @@
     420.28,
     408.5,
     415.79,
-    454.45
+    454.45,
+    501.61
    ],
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "TSM",
    "name": "TSMC",
-   "price": 333.4,
-   "change_pct": 5.04,
-   "month_pct": -7.02,
+   "price": 355.66,
+   "change_pct": 6.68,
+   "month_pct": -0.81,
    "spark": [
     358.57,
     361.49,
@@ -215,16 +253,17 @@
     330.97,
     323.2,
     317.41,
-    333.4
+    333.4,
+    355.66
    ],
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom",
-   "price": 360.68,
-   "change_pct": 3.07,
-   "month_pct": 5.59,
+   "price": 384.98,
+   "change_pct": 6.74,
+   "month_pct": 12.7,
    "spark": [
     341.6,
     354.05,
@@ -246,16 +285,17 @@
     350.8,
     348.12,
     349.95,
-    360.68
+    360.68,
+    384.98
    ],
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "ORCL",
    "name": "Oracle",
-   "price": 112.42,
-   "change_pct": 3.79,
-   "month_pct": -2.24,
+   "price": 120.4,
+   "change_pct": 7.1,
+   "month_pct": 4.7,
    "spark": [
     115.0,
     113.89,
@@ -277,16 +317,17 @@
     97.18,
     98.6,
     108.32,
-    112.42
+    112.42,
+    120.4
    ],
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "PLTR",
    "name": "Palantir",
-   "price": 182.96,
-   "change_pct": 2.81,
-   "month_pct": 16.86,
+   "price": 193.24,
+   "change_pct": 5.62,
+   "month_pct": 23.43,
    "spark": [
     156.56,
     156.67,
@@ -308,12 +349,26 @@
     179.83,
     175.89,
     177.96,
-    182.96
+    182.96,
+    193.24
    ],
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-17T18:33:48+00:00",
+   "new_count": 131,
+   "by_category": {
+    "official": 12,
+    "news": 86,
+    "buzz": 12,
+    "research": 6,
+    "tools": 1,
+    "market": 14
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-17T07:31:55+00:00",
    "new_count": 108,
@@ -1213,9 +1268,8 @@
   {
    "name": "Google News – Gemini",
    "category": "news",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Google+Gemini+AI+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Google News – OpenAI",

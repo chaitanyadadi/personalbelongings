@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T06:41:10+00:00",
- "item_count": 6842,
+ "updated": "2026-12-19T17:45:41+00:00",
+ "item_count": 6786,
  "stocks": [
   {
    "ticker": "NVDA",
@@ -345,6 +345,19 @@
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-19T17:45:41+00:00",
+   "new_count": 97,
+   "by_category": {
+    "official": 0,
+    "news": 62,
+    "buzz": 22,
+    "research": 1,
+    "tools": 2,
+    "market": 10
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-19T06:41:10+00:00",
    "new_count": 112,
@@ -1109,19 +1122,6 @@
     "research": 10,
     "tools": 3,
     "market": 18
-   },
-   "brief": null
-  },
-  {
-   "at": "2026-11-13T08:24:59+00:00",
-   "new_count": 174,
-   "by_category": {
-    "official": 7,
-    "news": 77,
-    "buzz": 29,
-    "research": 40,
-    "tools": 4,
-    "market": 17
    },
    "brief": null
   }

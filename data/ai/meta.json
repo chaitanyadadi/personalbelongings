@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T17:45:41+00:00",
- "item_count": 6786,
+ "updated": "2026-12-20T06:48:42+00:00",
+ "item_count": 6712,
  "stocks": [
   {
    "ticker": "NVDA",
@@ -189,37 +189,6 @@
    "as_of": "2026-12-18"
   },
   {
-   "ticker": "AMD",
-   "name": "AMD",
-   "price": 512.84,
-   "change_pct": 1.12,
-   "month_pct": 4.83,
-   "spark": [
-    489.19,
-    424.39,
-    453.46,
-    413.27,
-    406.03,
-    424.54,
-    427.78,
-    463.7,
-    457.75,
-    490.43,
-    451.14,
-    428.69,
-    418.96,
-    437.85,
-    407.45,
-    420.28,
-    408.5,
-    415.79,
-    454.45,
-    507.18,
-    512.84
-   ],
-   "as_of": "2026-12-18"
-  },
-  {
    "ticker": "TSM",
    "name": "TSMC",
    "price": 355.06,
@@ -345,6 +314,19 @@
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-20T06:48:42+00:00",
+   "new_count": 78,
+   "by_category": {
+    "official": 0,
+    "news": 38,
+    "buzz": 18,
+    "research": 2,
+    "tools": 4,
+    "market": 16
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-19T17:45:41+00:00",
    "new_count": 97,
@@ -1109,19 +1091,6 @@
     "research": 3,
     "tools": 5,
     "market": 13
-   },
-   "brief": null
-  },
-  {
-   "at": "2026-11-13T20:35:28+00:00",
-   "new_count": 157,
-   "by_category": {
-    "official": 8,
-    "news": 86,
-    "buzz": 32,
-    "research": 10,
-    "tools": 3,
-    "market": 18
    },
    "brief": null
   }

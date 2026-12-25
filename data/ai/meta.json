@@ -1,7 +1,38 @@
 {
- "updated": "2026-12-24T19:37:12+00:00",
- "item_count": 6834,
+ "updated": "2026-12-25T07:52:04+00:00",
+ "item_count": 6785,
  "stocks": [
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "price": 141.83,
+   "change_pct": 0.72,
+   "month_pct": -4.85,
+   "spark": [
+    149.06,
+    150.25,
+    152.31,
+    156.42,
+    151.72,
+    150.57,
+    138.81,
+    130.87,
+    129.86,
+    132.82,
+    125.57,
+    127.53,
+    123.62,
+    119.22,
+    123.28,
+    137.77,
+    141.22,
+    141.44,
+    134.93,
+    140.81,
+    141.83
+   ],
+   "as_of": "2026-12-24"
+  },
   {
    "ticker": "MSFT",
    "name": "Microsoft",
@@ -314,6 +345,19 @@
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-25T07:52:04+00:00",
+   "new_count": 54,
+   "by_category": {
+    "official": 0,
+    "news": 1,
+    "buzz": 9,
+    "research": 40,
+    "tools": 4,
+    "market": 0
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-24T19:37:12+00:00",
    "new_count": 115,
@@ -1080,19 +1124,6 @@
     "market": 23
    },
    "brief": null
-  },
-  {
-   "at": "2026-11-18T21:30:17+00:00",
-   "new_count": 154,
-   "by_category": {
-    "official": 14,
-    "news": 89,
-    "buzz": 16,
-    "research": 8,
-    "tools": 3,
-    "market": 24
-   },
-   "brief": null
   }
  ],
  "health": [
@@ -1233,26 +1264,30 @@
   {
    "name": "Google News – Claude",
    "category": "news",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Anthropic+Claude+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
    "name": "Google News – Gemini",
    "category": "news",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Google+Gemini+AI+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
    "name": "Google News – OpenAI",
    "category": "news",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI+ChatGPT+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
    "name": "Google News – India AI",
    "category": "news",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=artificial+intelligence+India+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
    "name": "Hacker News",
@@ -1284,8 +1319,9 @@
   {
    "name": "Google News – AI rumours",
    "category": "buzz",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+model+leak+OR+rumor+OR+reportedly+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
    "name": "Hugging Face daily papers",
@@ -1326,14 +1362,16 @@
   {
    "name": "Google News – AI funding",
    "category": "market",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+startup+raises+funding+valuation+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
    "name": "Google News – AI IPO",
    "category": "market",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+IPO+OR+acquisition+OR+valuation+billion+when%3A2d&hl=en-IN&gl=IN&ceid=IN:"
   },
   {
    "name": "Crunchbase News AI",

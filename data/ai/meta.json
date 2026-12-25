@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T07:52:04+00:00",
- "item_count": 6785,
+ "updated": "2026-12-25T19:24:19+00:00",
+ "item_count": 6764,
  "stocks": [
   {
    "ticker": "NVDA",
@@ -345,6 +345,19 @@
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-25T19:24:19+00:00",
+   "new_count": 159,
+   "by_category": {
+    "official": 0,
+    "news": 83,
+    "buzz": 33,
+    "research": 8,
+    "tools": 2,
+    "market": 33
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-25T07:52:04+00:00",
    "new_count": 54,
@@ -1111,27 +1124,15 @@
     "market": 33
    },
    "brief": null
-  },
-  {
-   "at": "2026-11-19T09:02:52+00:00",
-   "new_count": 159,
-   "by_category": {
-    "official": 4,
-    "news": 73,
-    "buzz": 9,
-    "research": 49,
-    "tools": 1,
-    "market": 23
-   },
-   "brief": null
   }
  ],
  "health": [
   {
    "name": "Anthropic news",
    "category": "official",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"
   },
   {
    "name": "Claude blog",
@@ -1142,8 +1143,9 @@
   {
    "name": "Anthropic research",
    "category": "research",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml"
   },
   {
    "name": "OpenAI",
@@ -1154,14 +1156,16 @@
   {
    "name": "OpenAI developers",
    "category": "official",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_developer.xml"
   },
   {
    "name": "Google AI",
    "category": "official",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_google_ai.xml"
   },
   {
    "name": "Google DeepMind",
@@ -1184,26 +1188,30 @@
   {
    "name": "Mistral AI",
    "category": "official",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml"
   },
   {
    "name": "xAI",
    "category": "official",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_xainews.xml"
   },
   {
    "name": "Cohere",
    "category": "official",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml"
   },
   {
    "name": "Perplexity",
    "category": "official",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_perplexity_hub.xml"
   },
   {
    "name": "Hugging Face blog",
@@ -1264,30 +1272,26 @@
   {
    "name": "Google News – Claude",
    "category": "news",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Anthropic+Claude+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Google News – Gemini",
    "category": "news",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Google+Gemini+AI+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Google News – OpenAI",
    "category": "news",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI+ChatGPT+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Google News – India AI",
    "category": "news",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=artificial+intelligence+India+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Hacker News",
@@ -1319,9 +1323,8 @@
   {
    "name": "Google News – AI rumours",
    "category": "buzz",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+model+leak+OR+rumor+OR+reportedly+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Hugging Face daily papers",
@@ -1350,28 +1353,28 @@
   {
    "name": "Cursor blog",
    "category": "tools",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml"
   },
   {
    "name": "Ollama blog",
    "category": "tools",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_ollama.xml"
   },
   {
    "name": "Google News – AI funding",
    "category": "market",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+startup+raises+funding+valuation+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Google News – AI IPO",
    "category": "market",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+IPO+OR+acquisition+OR+valuation+billion+when%3A2d&hl=en-IN&gl=IN&ceid=IN:"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Crunchbase News AI",

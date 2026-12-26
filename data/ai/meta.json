@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T19:24:19+00:00",
- "item_count": 6764,
+ "updated": "2026-12-26T07:33:53+00:00",
+ "item_count": 6771,
  "stocks": [
   {
    "ticker": "NVDA",
@@ -220,37 +220,6 @@
    "as_of": "2026-12-24"
   },
   {
-   "ticker": "TSM",
-   "name": "TSMC",
-   "price": 348.11,
-   "change_pct": -0.5,
-   "month_pct": 2.0,
-   "spark": [
-    341.28,
-    352.24,
-    364.24,
-    377.15,
-    369.46,
-    374.88,
-    357.3,
-    339.74,
-    336.59,
-    340.37,
-    324.26,
-    330.97,
-    323.2,
-    317.41,
-    333.4,
-    357.07,
-    355.06,
-    358.04,
-    347.09,
-    349.85,
-    348.11
-   ],
-   "as_of": "2026-12-24"
-  },
-  {
    "ticker": "AVGO",
    "name": "Broadcom",
    "price": 398.38,
@@ -345,6 +314,19 @@
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-26T07:33:53+00:00",
+   "new_count": 84,
+   "by_category": {
+    "official": 0,
+    "news": 45,
+    "buzz": 18,
+    "research": 1,
+    "tools": 7,
+    "market": 13
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-25T19:24:19+00:00",
    "new_count": 159,
@@ -1111,28 +1093,14 @@
     "market": 24
    },
    "brief": null
-  },
-  {
-   "at": "2026-11-19T21:43:21+00:00",
-   "new_count": 163,
-   "by_category": {
-    "official": 8,
-    "news": 95,
-    "buzz": 16,
-    "research": 10,
-    "tools": 1,
-    "market": 33
-   },
-   "brief": null
   }
  ],
  "health": [
   {
    "name": "Anthropic news",
    "category": "official",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Claude blog",
@@ -1143,9 +1111,8 @@
   {
    "name": "Anthropic research",
    "category": "research",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "OpenAI",
@@ -1156,16 +1123,14 @@
   {
    "name": "OpenAI developers",
    "category": "official",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_developer.xml"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Google AI",
    "category": "official",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_google_ai.xml"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "Google DeepMind",
@@ -1188,30 +1153,26 @@
   {
    "name": "Mistral AI",
    "category": "official",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "xAI",
    "category": "official",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_xainews.xml"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Cohere",
    "category": "official",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Perplexity",
    "category": "official",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_perplexity_hub.xml"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Hugging Face blog",
@@ -1353,16 +1314,14 @@
   {
    "name": "Cursor blog",
    "category": "tools",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Ollama blog",
    "category": "tools",
-   "ok": false,
-   "count": 0,
-   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_ollama.xml"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Google News – AI funding",

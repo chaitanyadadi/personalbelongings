@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T07:33:53+00:00",
- "item_count": 6771,
+ "updated": "2026-12-26T18:15:21+00:00",
+ "item_count": 6762,
  "stocks": [
   {
    "ticker": "NVDA",
@@ -220,6 +220,37 @@
    "as_of": "2026-12-24"
   },
   {
+   "ticker": "TSM",
+   "name": "TSMC",
+   "price": 348.11,
+   "change_pct": -0.5,
+   "month_pct": 2.0,
+   "spark": [
+    341.28,
+    352.24,
+    364.24,
+    377.15,
+    369.46,
+    374.88,
+    357.3,
+    339.74,
+    336.59,
+    340.37,
+    324.26,
+    330.97,
+    323.2,
+    317.41,
+    333.4,
+    357.07,
+    355.06,
+    358.04,
+    347.09,
+    349.85,
+    348.11
+   ],
+   "as_of": "2026-12-24"
+  },
+  {
    "ticker": "AVGO",
    "name": "Broadcom",
    "price": 398.38,
@@ -314,6 +345,19 @@
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-26T18:15:21+00:00",
+   "new_count": 95,
+   "by_category": {
+    "official": 0,
+    "news": 66,
+    "buzz": 13,
+    "research": 0,
+    "tools": 2,
+    "market": 14
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-26T07:33:53+00:00",
    "new_count": 84,
@@ -1078,19 +1122,6 @@
     "research": 12,
     "tools": 4,
     "market": 29
-   },
-   "brief": null
-  },
-  {
-   "at": "2026-11-20T08:50:19+00:00",
-   "new_count": 150,
-   "by_category": {
-    "official": 4,
-    "news": 64,
-    "buzz": 14,
-    "research": 43,
-    "tools": 1,
-    "market": 24
    },
    "brief": null
   }

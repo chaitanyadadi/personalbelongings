@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T18:32:55+00:00",
- "item_count": 6756,
+ "updated": "2026-12-28T08:31:43+00:00",
+ "item_count": 6706,
  "stocks": [
   {
    "ticker": "NVDA",
@@ -345,6 +345,19 @@
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-28T08:31:43+00:00",
+   "new_count": 78,
+   "by_category": {
+    "official": 0,
+    "news": 27,
+    "buzz": 19,
+    "research": 8,
+    "tools": 4,
+    "market": 20
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-27T18:32:55+00:00",
    "new_count": 104,
@@ -1111,19 +1124,6 @@
     "market": 11
    },
    "brief": null
-  },
-  {
-   "at": "2026-11-21T20:11:58+00:00",
-   "new_count": 83,
-   "by_category": {
-    "official": 0,
-    "news": 47,
-    "buzz": 16,
-    "research": 1,
-    "tools": 3,
-    "market": 16
-   },
-   "brief": null
   }
  ],
  "health": [
@@ -1264,8 +1264,9 @@
   {
    "name": "Google News – Claude",
    "category": "news",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Anthropic+Claude+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
    "name": "Google News – Gemini",
@@ -1282,8 +1283,9 @@
   {
    "name": "Google News – India AI",
    "category": "news",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=artificial+intelligence+India+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
    "name": "Hacker News",

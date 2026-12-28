@@ -1,16 +1,14 @@
 {
- "updated": "2026-12-28T08:31:43+00:00",
- "item_count": 6706,
+ "updated": "2026-12-28T23:28:10+00:00",
+ "item_count": 6748,
  "stocks": [
   {
    "ticker": "NVDA",
    "name": "NVIDIA",
-   "price": 141.83,
-   "change_pct": 0.72,
-   "month_pct": -4.85,
+   "price": 141.85,
+   "change_pct": 0.01,
+   "month_pct": -6.87,
    "spark": [
-    149.06,
-    150.25,
     152.31,
     156.42,
     151.72,
@@ -29,19 +27,18 @@
     141.44,
     134.93,
     140.81,
-    141.83
+    141.83,
+    141.85
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "ticker": "MSFT",
    "name": "Microsoft",
-   "price": 466.63,
-   "change_pct": 1.4,
-   "month_pct": -4.76,
+   "price": 463.73,
+   "change_pct": -0.62,
+   "month_pct": -4.82,
    "spark": [
-    489.93,
-    492.85,
     487.2,
     475.46,
     476.54,
@@ -60,19 +57,18 @@
     458.76,
     458.91,
     460.21,
-    466.63
+    466.63,
+    463.73
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "price": 292.91,
-   "change_pct": 1.21,
-   "month_pct": 7.34,
+   "price": 290.16,
+   "change_pct": -0.94,
+   "month_pct": -1.62,
    "spark": [
-    272.89,
-    274.75,
     294.93,
     299.75,
     291.41,
@@ -91,19 +87,18 @@
     290.16,
     289.92,
     289.42,
-    292.91
+    292.91,
+    290.16
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
-   "price": 274.21,
-   "change_pct": 0.35,
-   "month_pct": 12.18,
+   "price": 274.04,
+   "change_pct": -0.06,
+   "month_pct": 5.91,
    "spark": [
-    244.43,
-    254.12,
     258.74,
     262.48,
     262.47,
@@ -122,19 +117,18 @@
     269.62,
     272.83,
     273.24,
-    274.21
+    274.21,
+    274.04
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "ticker": "META",
    "name": "Meta",
-   "price": 736.89,
-   "change_pct": 0.91,
-   "month_pct": 20.92,
+   "price": 729.11,
+   "change_pct": -1.06,
+   "month_pct": 15.19,
    "spark": [
-    609.42,
-    628.48,
     632.99,
     647.48,
     645.81,
@@ -153,19 +147,18 @@
     722.49,
     732.04,
     730.22,
-    736.89
+    736.89,
+    729.11
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "ticker": "AAPL",
    "name": "Apple",
-   "price": 345.67,
-   "change_pct": 0.95,
-   "month_pct": -2.79,
+   "price": 343.76,
+   "change_pct": -0.55,
+   "month_pct": -2.89,
    "spark": [
-    355.58,
-    358.54,
     354.0,
     351.19,
     350.95,
@@ -184,19 +177,18 @@
     342.01,
     341.54,
     342.43,
-    345.67
+    345.67,
+    343.76
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "ticker": "AMD",
    "name": "AMD",
-   "price": 481.1,
-   "change_pct": -1.34,
-   "month_pct": 18.49,
+   "price": 484.13,
+   "change_pct": 0.63,
+   "month_pct": 13.17,
    "spark": [
-    406.03,
-    424.54,
     427.78,
     463.7,
     457.75,
@@ -215,19 +207,18 @@
     504.94,
     475.64,
     487.62,
-    481.1
+    481.1,
+    484.13
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "ticker": "TSM",
    "name": "TSMC",
-   "price": 348.11,
-   "change_pct": -0.5,
-   "month_pct": 2.0,
+   "price": 348.03,
+   "change_pct": -0.02,
+   "month_pct": -4.45,
    "spark": [
-    341.28,
-    352.24,
     364.24,
     377.15,
     369.46,
@@ -246,19 +237,18 @@
     358.04,
     347.09,
     349.85,
-    348.11
+    348.11,
+    348.03
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom",
-   "price": 398.38,
-   "change_pct": -0.32,
-   "month_pct": 32.66,
+   "price": 404.12,
+   "change_pct": 1.44,
+   "month_pct": 24.84,
    "spark": [
-    300.31,
-    311.76,
     323.7,
     341.23,
     339.73,
@@ -277,19 +267,18 @@
     399.79,
     388.94,
     399.65,
-    398.38
+    398.38,
+    404.12
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "ticker": "ORCL",
    "name": "Oracle",
-   "price": 120.04,
-   "change_pct": 1.88,
-   "month_pct": 15.56,
+   "price": 117.71,
+   "change_pct": -1.94,
+   "month_pct": 6.58,
    "spark": [
-    103.88,
-    107.13,
     110.44,
     109.23,
     107.19,
@@ -308,19 +297,18 @@
     120.98,
     118.06,
     117.82,
-    120.04
+    120.04,
+    117.71
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "ticker": "PLTR",
    "name": "Palantir",
-   "price": 208.16,
-   "change_pct": 0.16,
-   "month_pct": 27.24,
+   "price": 206.82,
+   "change_pct": -0.64,
+   "month_pct": 22.82,
    "spark": [
-    163.59,
-    172.17,
     168.39,
     180.55,
     183.84,
@@ -339,12 +327,26 @@
     207.04,
     205.75,
     207.83,
-    208.16
+    208.16,
+    206.82
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-28T23:28:10+00:00",
+   "new_count": 150,
+   "by_category": {
+    "official": 1,
+    "news": 95,
+    "buzz": 23,
+    "research": 7,
+    "tools": 1,
+    "market": 23
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-28T08:31:43+00:00",
    "new_count": 78,
@@ -1111,19 +1113,6 @@
     "market": 12
    },
    "brief": null
-  },
-  {
-   "at": "2026-11-22T08:26:23+00:00",
-   "new_count": 63,
-   "by_category": {
-    "official": 0,
-    "news": 35,
-    "buzz": 15,
-    "research": 0,
-    "tools": 2,
-    "market": 11
-   },
-   "brief": null
   }
  ],
  "health": [
@@ -1264,9 +1253,8 @@
   {
    "name": "Google News – Claude",
    "category": "news",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Anthropic+Claude+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Google News – Gemini",
@@ -1283,9 +1271,8 @@
   {
    "name": "Google News – India AI",
    "category": "news",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=artificial+intelligence+India+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "Hacker News",

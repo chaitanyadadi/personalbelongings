@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T20:54:31+00:00",
- "item_count": 6875,
+ "updated": "2026-12-30T08:13:10+00:00",
+ "item_count": 6899,
  "stocks": [
   {
    "ticker": "NVDA",
    "name": "NVIDIA",
-   "price": 139.88,
-   "change_pct": -1.39,
-   "month_pct": -8.16,
+   "price": 140.11,
+   "change_pct": -1.23,
+   "month_pct": -8.01,
    "spark": [
     152.31,
     156.42,
@@ -29,16 +29,16 @@
     140.81,
     141.83,
     141.85,
-    139.88
+    140.11
    ],
    "as_of": "2026-12-29"
   },
   {
    "ticker": "MSFT",
    "name": "Microsoft",
-   "price": 461.69,
-   "change_pct": -0.44,
-   "month_pct": -5.24,
+   "price": 461.84,
+   "change_pct": -0.41,
+   "month_pct": -5.21,
    "spark": [
     487.2,
     475.46,
@@ -60,16 +60,16 @@
     460.21,
     466.63,
     463.73,
-    461.69
+    461.84
    ],
    "as_of": "2026-12-29"
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "price": 285.76,
-   "change_pct": -1.52,
-   "month_pct": -3.11,
+   "price": 285.55,
+   "change_pct": -1.59,
+   "month_pct": -3.18,
    "spark": [
     294.93,
     299.75,
@@ -91,16 +91,16 @@
     289.42,
     292.91,
     290.16,
-    285.76
+    285.55
    ],
    "as_of": "2026-12-29"
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
-   "price": 273.94,
-   "change_pct": -0.04,
-   "month_pct": 5.87,
+   "price": 273.99,
+   "change_pct": -0.02,
+   "month_pct": 5.89,
    "spark": [
     258.74,
     262.48,
@@ -122,16 +122,16 @@
     273.24,
     274.21,
     274.04,
-    273.94
+    273.99
    ],
    "as_of": "2026-12-29"
   },
   {
    "ticker": "META",
    "name": "Meta",
-   "price": 720.64,
-   "change_pct": -1.16,
-   "month_pct": 13.85,
+   "price": 722.07,
+   "change_pct": -0.97,
+   "month_pct": 14.07,
    "spark": [
     632.99,
     647.48,
@@ -153,16 +153,16 @@
     730.22,
     736.89,
     729.11,
-    720.64
+    722.07
    ],
    "as_of": "2026-12-29"
   },
   {
    "ticker": "AAPL",
    "name": "Apple",
-   "price": 343.8,
-   "change_pct": 0.01,
-   "month_pct": -2.88,
+   "price": 343.4,
+   "change_pct": -0.1,
+   "month_pct": -2.99,
    "spark": [
     354.0,
     351.19,
@@ -184,16 +184,16 @@
     342.43,
     345.67,
     343.76,
-    343.8
+    343.4
    ],
    "as_of": "2026-12-29"
   },
   {
    "ticker": "AMD",
    "name": "AMD",
-   "price": 475.3,
-   "change_pct": -1.82,
-   "month_pct": 11.11,
+   "price": 476.95,
+   "change_pct": -1.48,
+   "month_pct": 11.49,
    "spark": [
     427.78,
     463.7,
@@ -215,16 +215,16 @@
     487.62,
     481.1,
     484.13,
-    475.3
+    476.95
    ],
    "as_of": "2026-12-29"
   },
   {
    "ticker": "TSM",
    "name": "TSMC",
-   "price": 342.76,
-   "change_pct": -1.52,
-   "month_pct": -5.9,
+   "price": 342.59,
+   "change_pct": -1.56,
+   "month_pct": -5.94,
    "spark": [
     364.24,
     377.15,
@@ -246,15 +246,15 @@
     349.85,
     348.11,
     348.03,
-    342.76
+    342.59
    ],
    "as_of": "2026-12-29"
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom",
-   "price": 398.0,
-   "change_pct": -1.51,
+   "price": 397.98,
+   "change_pct": -1.52,
    "month_pct": 22.95,
    "spark": [
     323.7,
@@ -277,16 +277,16 @@
     399.65,
     398.38,
     404.12,
-    398.0
+    397.98
    ],
    "as_of": "2026-12-29"
   },
   {
    "ticker": "ORCL",
    "name": "Oracle",
-   "price": 114.86,
-   "change_pct": -2.43,
-   "month_pct": 4.0,
+   "price": 115.26,
+   "change_pct": -2.08,
+   "month_pct": 4.36,
    "spark": [
     110.44,
     109.23,
@@ -308,16 +308,16 @@
     117.82,
     120.04,
     117.71,
-    114.86
+    115.26
    ],
    "as_of": "2026-12-29"
   },
   {
    "ticker": "PLTR",
    "name": "Palantir",
-   "price": 207.97,
-   "change_pct": 0.56,
-   "month_pct": 23.5,
+   "price": 208.53,
+   "change_pct": 0.83,
+   "month_pct": 23.84,
    "spark": [
     168.39,
     180.55,
@@ -339,12 +339,25 @@
     207.83,
     208.16,
     206.82,
-    207.97
+    208.53
    ],
    "as_of": "2026-12-29"
   }
  ],
  "editions": [
+  {
+   "at": "2026-12-30T08:13:10+00:00",
+   "new_count": 130,
+   "by_category": {
+    "official": 1,
+    "news": 55,
+    "buzz": 17,
+    "research": 42,
+    "tools": 4,
+    "market": 11
+   },
+   "brief": null
+  },
   {
    "at": "2026-12-29T20:54:31+00:00",
    "new_count": 170,
@@ -1109,19 +1122,6 @@
     "research": 50,
     "tools": 2,
     "market": 10
-   },
-   "brief": null
-  },
-  {
-   "at": "2026-11-24T01:06:35+00:00",
-   "new_count": 184,
-   "by_category": {
-    "official": 16,
-    "news": 103,
-    "buzz": 22,
-    "research": 5,
-    "tools": 5,
-    "market": 33
    },
    "brief": null
   }

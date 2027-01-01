@@ -1,5 +1,889 @@
 [
 {
+"id": "0fae72118214",
+"title": "From SpaceX to Astana: How Billion-Dollar Deals Shaped the Investment Landscape in 2026",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMW5la3NOblBlMnhiN19IUHMzM3ZHUEdqc3QtamNBSUZGLVF0eUVHVkZoWVdzbFhJZWpQaHJUUWIwaFZtZ2NLdGd1U2tHUTdNa2pwVnNqRFM2TWZ1ZEZhQjBXMURBSmd5WGYxa3Z5a21WTFZqclZVSlIxN3Q0WkVmc1BQb2JuQ1RoTXBlMHpEY29fODZSQjViMG83YldzczdydUJJ?oc=5",
+"source": "Google News – AI IPO",
+"category": "market",
+"published": "2027-01-01T20:35:10+00:00",
+"summary": "",
+"publisher": "DKNews.kz",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "7c05f9491d31",
+"title": "Nvidia reportedly plans to unveil AI model next week to rival Anthropic and OpenAI",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wYkdqb2xrODNiOWZhUTZ5YU5OcFIyeDltbXhvcEktakRyem9kalljMHhUMmZ0TWFaMUZwTVhPdmExd0J2cDdvNjc0NkZwTkc1OWhYRk9uLXVnV0RPTTZhRjNSN2F0Qzd6dG4zOTJlQlVHWDFGTU0yQmNBVQ?oc=5",
+"source": "Google News – AI rumours",
+"category": "buzz",
+"published": "2027-01-01T20:32:52+00:00",
+"summary": "",
+"publisher": "Crypto Briefing",
+"companies": [
+"Anthropic",
+"OpenAI",
+"NVIDIA"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "56005baafa1b",
+"title": "Claude Data Privacy Anthropic Admits Sift Error",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVp0aFNtcUJ5WllWY09oZjFPSHRZa0hnUmlsajdiaGZweTFrUEppTW5uSzVydm90c1dZdHUwTTZuZTQ4X0p3ang5UlItbGFsQUp6NGxVb3VzR3ozcHRVa3c5Y29QcndQLWZhWkczUURkZkxyZmZyU3ZOQmJiUWF1S1F4Z0dwTHl5?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T20:30:25+00:00",
+"summary": "",
+"publisher": "App Developer Magazine",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "1c9df0f1d5c5",
+"title": "OpenAI Expected to IPO in Late 2027 with $900 Billion Valuation, Oracle and AMD Seen as Winners",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON1Y3QnRHc1h4WVdfZFI2a1RCVjdVc05pTWhYc2Q2Q25LSTBBV2RIRGRQWlQ5RVZFQm1tNWZwMXJVUzQ4TzBJRE9MajhsaVBQZjEwRk9OYzBUM3FOMWhFbFpweThNc1ZhY0lmZ21zbnVKdlhoVlNMSnlDVDBYN0ZINEJ6N1RwblBaTHZralJHUDVuZnRLck9DUlpObWJLTG5odlI2WGJBYjRPOUdBYUo2RUFGWmpHMmZra0hDeXNXWkFJeWxROFE?oc=5",
+"source": "Google News – AI IPO",
+"category": "market",
+"published": "2027-01-01T20:14:17+00:00",
+"summary": "",
+"publisher": "KuCoin",
+"companies": [
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "7556d15f4780",
+"title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2lWTWItZEhidWdpME5VQmV2OGRFMHlhbTBnV1Q0QXdhVFBVMWs2YkNNRWdlZksyWWpxeXFzd1VESUFrMGJRakZBZmNCN0lybTB6YUVUMHRoVW9aOUJKVE5udmhWSkhrUVZ5dGxwM2lqR0E3dVE5aGlOTnhmbWU0NU9EdF9NREdseGJxN05XdmZhSWVsM0JhSFpMbE1raEFHcGtjRHByUGpVcWlTeXV6Q0hjdw?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T20:12:38+00:00",
+"summary": "",
+"publisher": "Bloomberg",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "85f874310d68",
+"title": "ChatGPT’s Mac app sent three test files after a greeting, with analytics off",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVZjZFlaZWRjQnUzRkxjMGFSZzY3N3JjM0NVLXg2RVphVHVZYWNsNGsxbUxJQmotZTRlNmx0M0VhTlZoTTNwcHlVTWluQm1nbXFFVllDQTRTc09aR1ZjVUZETzV3YVhOcjNtQTJieW5rMFJkdVFINGdDb0lEaHlhN0JabnBqenhuQnlNUXpDelJfZ0xtd0tvZDhLdUY1NlhmU0xsY3R5dmRIYVR0eEE?oc=5",
+"source": "Google News – OpenAI",
+"category": "news",
+"published": "2027-01-01T19:03:01+00:00",
+"summary": "",
+"publisher": "Superpower Daily",
+"companies": [
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "cf0de158900a",
+"title": "Tell HN: Travis CI shutting down by July 2027",
+"url": "https://news.ycombinator.com/item?id=51150413",
+"source": "Hacker News",
+"category": "buzz",
+"published": "2027-01-01T18:48:35+00:00",
+"summary": "165 points, 39 comments on Hacker News",
+"discussion": "https://news.ycombinator.com/item?id=51150413",
+"score": 165,
+"companies": [],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "2f70e7deae72",
+"title": "EXCLUSIVE: OpenAI IPO in Late 2027? Top Analyst Sees $900 Billion Valuation for ChatGPT-Maker, Says Oracle, AMD Could Be Big Winners",
+"url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORGV3Z2pONDBnZFNuOVNCbEFaZGxPMlFEX2wyQlM4b3RVbkFQdjBVS2VSVU9admZOdml3WjdIMjg4djE0QkNPUEtNSF9vOGdMb2JCelE5Rkg5VTVtNXMxRWdLbUpXS29LQ1k4OXlkOFowYWk5UXQ2THpuUHNsbkZaeU1OcXlDaXk3bU02ampMc0JGOFR4ekhWdEpiZFIzR241ZWhvNXdjcnAxSVotSlhhSmVLTzA2anYxQzdiM2lrRTB3MTNUd202R1RWZmtXMzR0SVRkNTR5Nzl4TzE5QnVERlhVNXgyRHdGem4tekZLWmRrbWplc1ZvN1c2N1hyX2ZBYXNIYXVfeUZnUXB3U2VPQ1E2N2c?oc=5",
+"source": "Google News – OpenAI",
+"category": "news",
+"published": "2027-01-01T18:45:07+00:00",
+"summary": "",
+"publisher": "TradingView",
+"companies": [
+"OpenAI"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "9d19965f0b02",
+"title": "EXCLUSIVE: OpenAI IPO in Late 2027? Top Analyst Sees $900 Billion Valuation for ChatGPT-Maker, Says Oracl",
+"url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPS0Zud3gxVDh2WnFwSEYzS2ZiS0ZldDdfZ1gtakxFdGY1Vm1mZEpjRUVndVlmRHA4YlFlbnNpOTJ1NFhrenJRUkcwYjM3ZHJ6aDVINjBhMUVuNElRUUdTRDhWY3lrQWhfaU9uQmsxVnJycXVIY3ByRkpRdm12ZmRVYVdubHIzcTllUE9MRDZvbThzRUhEYXBrNmdxdHVfTEtaWkZFVU1NRlQ2elJ1UnR0bmJFYVNwRmwzaFc3X3RHclFMSFZuOGFYZm50SG53UnBfeWlaMXIwWmNETWxiZERtTDhxY18zbmJ4SVdYbXZkRUtXTkxEWDV5RUl3VmdKdjVSMlpNS2VTeXEySi1o?oc=5",
+"source": "Google News – OpenAI",
+"category": "news",
+"published": "2027-01-01T18:45:07+00:00",
+"summary": "",
+"publisher": "Benzinga",
+"companies": [
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "e427d7c97f46",
+"title": "How to Delete your OpenAI Account on iOS",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUVNUX1drMEZjWUVTTUJERmQ2MlJvTzRMSU1fRnpmVDJadVpmMVRGWm9hMkZ6ZTNCMUJtaFBpdTZEdVRrR2ZwRFVhS2dvdVBXbXZYTmhLRDNiTy11czlsdzVxZ2VsV0FveWtOWjN4SjY2a255V0E0NWlFc2Joei1XQzE3SWJWREVCTlAxNDVpdk0xb2tTcDN2VtIBmAFBVV95cUxNUVNUX1drMEZjWUVTTUJERmQ2MlJvTzRMSU1fRnpmVDJadVpmMVRGWm9hMkZ6ZTNCMUJtaFBpdTZEdVRrR2ZwRFVhS2dvdVBXbXZYTmhLRDNiTy11czlsdzVxZ2VsV0FveWtOWjN4SjY2a255V0E0NWlFc2Joei1XQzE3SWJWREVCTlAxNDVpdk0xb2tTcDN2Vg?oc=5",
+"source": "Google News – OpenAI",
+"category": "news",
+"published": "2027-01-01T18:43:35+00:00",
+"summary": "",
+"publisher": "The Hans India",
+"companies": [
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "dfffc160d247",
+"title": "Adani Group picks 5 long-term bets from AI data centres to nuclear power",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOXzlkYUlxNkNqWDhjdHlXckljTjZOZ18xVkN3MEtRSVZXVXdwbko2QS1qVmVpbW9EUUUxMkR0VmlaTEhIUEtkVEJxZnRpNy1HeXRlNUJtQWs2d0NPVzhIeXh4MjJCLUhtRFhnWGNKTjdQckV1TFRzWWpoS3VXNDhDbFZTV1NZbEZhMXhyZ3M3WDBrYTdLVUNxQnJmMWVaT3BZbmQwQVBuZWVfakZ4Y1QxRk9BREY0bVFrc3NiZDdMS19hZWdqekcyOUtsRDZkV2x6OTdoZzlfQ2VKVFZtZllWdkpPNjBzMVRyOGFaZNIB8gFBVV95cUxQb2pLWFBKejNXWkh1a2xPSncwZWg4eDl0X2I0TXh0Q3AtVm15NW1acU51OC1ubU1LSHVVTTg4RUpNZkRDZkRpaEFwV3czZkx2MXdZT21tNjBXWll3cVo3bnEwUFBoekZsZEtFeUgwSGptVnVCOGhaM0p5aFNLek5NejFKcHJJallNNHNmQ3VSUkxwcnBYWXJFMlB6aDRkS1pRRXlGdGtOb2c2T3FpVXljN0VkcExxNXNNT1JQMHpsaE5NdXU2YmtOTmVOT292NC1LeURUOVpDQmktSG82enplLW52ZVc0ZGlKcmlpZjNEcmd1dw?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T18:41:53+00:00",
+"summary": "",
+"publisher": "The Economic Times",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "d73d07366a7a",
+"title": "Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMUZZR0t1b3dCVlRJYnZCLWZ0bUxGODRYSlEwV1JkODVDTmdRaEFXd3J1aHVfb3NBRkhfVTZmbURNMXdHTjhtY2pIRUFLU1N4R251QVBGMVdIZnY1LTdNTjRPRGtyZEZlTUgzVjd6S0VRX0d6bkdlM3ptZTRkMTE0UTluMmxqZjFxRHZ0X0ZxaUQ4cUhkWkVjbw?oc=5",
+"source": "Google News – Gemini",
+"category": "news",
+"published": "2027-01-01T18:39:35+00:00",
+"summary": "",
+"publisher": "Yahoo Tech",
+"companies": [
+"Google"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "96fde2354436",
+"title": "Claude AI chat titles sent to fraud prevention firm could reveal users’ exact words",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5odzVzc0tsOEV2NjRJYU1DN1hPQXVWeHd6bjduODlIV2FIb3R6SnN0bld2WkNQX190UWRJVW1mZ0pSbnZ2ZWVoMkxQRWtUZVNSSktZNHowYzdxMnpnNzIyQ25pdlhyTzg?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T18:31:56+00:00",
+"summary": "",
+"publisher": "Hacked.com",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "c9217630cf8f",
+"title": "AA Edit | India’s Triple Threat: Debt, Cyberattacks and AI Stress",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWXYzc0VQR2o2UTlSbG1icVc0NzVSeU5jenp4THZGZkV5Z21QcXNVcFhicDFOYWdFQ1NJc1ZnNjRxbEtGZ2hKUUF2TldNR0d6d05GUERudnJFTnRsd2xTLUF0V0xlOGllSktxSUstUzlmODNvMTRDaWNORlRNU2gtMmxjUUIzTm44RzFoVHRZdndyYjN1bFF0cjNhMDBUZFRacU5NUjcyXzM1d9IBrwFBVV95cUxOWndGeWdDV3BqeGtzbUxVNUVWV1Q2aUs1RGNQN1FRdzhRNmpPYWxmTnhTTVIwRDFlazYza1JuWURmUWdjSVVRblg3YTdIR0hHMHV2a2xxODJtNGlXVnFpaE9ndTZMbTRpY2hPZEMya2lxdGFKdzBtcWV2WDFlNVJMcEg1Wkw1RmhJWEl2ZEJKLTJrWHcteEFMVTlZV3BPYnRKLXFHWHgtekVuTmxPTlFv?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T18:31:24+00:00",
+"summary": "",
+"publisher": "The Asian Age",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "125eef632baf",
+"title": "ChatGPT’s Mac App Sent Users’ Code to OpenAI With Privacy Settings Off",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2paTXhOS2dyd1RlOXdSZ3JYbFZNMHRVejlCZ3BQeXh1ZnpZbGJ0NkVyS2JFbWZGa0hyNW5CTkJzWGpmTVpicUhmR1U2aHY2N21CSG5LaGF2ck1GVGxBdndJZy1uMkhjTFVBQ3hqUXgycy1LRVVkeGFUaEg0eUhQSGJXQjZKMVN0ZmJEREVEaWlXZHZPXzhRb0pUM2RVNzRKZjBqcWdTdjlERVBOVVI0?oc=5",
+"source": "Google News – OpenAI",
+"category": "news",
+"published": "2027-01-01T18:20:55+00:00",
+"summary": "",
+"publisher": "iPhone in Canada",
+"companies": [
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "ade22c93c6bf",
+"title": "How to regain control of your feed if you’re sticking with social media",
+"url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+"source": "TechCrunch AI",
+"category": "news",
+"published": "2027-01-01T18:00:00+00:00",
+"summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "ea8a91d33ac8",
+"title": "RBI looks to strengthen AI, cybersecurity capabilities via lateral hiring",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbDM0enU5X0tLSjF5dWtscWVSdUVGU0FNQ2ZUSTVaUjlaNjVSbjllQzZhWTQxSkh6d3VfNUxzV3JFcWIxN3lCTFVJNU9OTzgzZ1p6bFBrWF80bEpsbTBobGRMQW9QdDRYMmF1R20ycEg2RkdwWTYtVFZ2WHNDakVteWlIdWZkTmdTbFJKemdCYmM3NTRUTGV5a3FuazFUa3VoV1VURGRNejBQZWwyOTNfSUhfZV9VcmQ3S2ktTkZPbnlNLTFvRFlJZEFZd3VwTnllNWFuV09B0gHbAUFVX3lxTE83Q2ZPajhpNVdueTVPenBkeFYtb3FYQVFTMmlQOVN4dG5ZaWh1OXQ5ODAzTDFPaEVrQndpR0ROWUx1WmFVYmZZang3cWJsOEJnYVpSMkk0a3JFTXcwRGlaenYwaGtGNlhOOGQ1bi1ld3NGbllNQW1SNDFwaUVOZ2lFOHJhbE5JcEI2bXd6ajNibDZGMVJFb3pRVS0xUWt1NVNfZmVQaE5FSVVoMUhXd3F1cjIzOHE5a3J3cmhucXVPUUkwWTdzSkpQLXExRmZmSEphU0hQX0RPSXpxZw?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T17:34:08+00:00",
+"summary": "",
+"publisher": "Business Standard",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "ac2bb21440ef",
+"title": "Cost of being AI late or partial",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjRDX3lScGxleHlTWnNoNnRyajMyOENReEJuQ1N1S0ZLQ21ha0o5NXFscU1jNU9EVFVvX2ZsRHg5cjhHWnFMa3lQN0hKQXlTTFFFMHowbFBPYXE4QnZLZzJodjFZbU1ReG15VlNsZjBzVlg2WFkwMlZTZGdDNE1lT3FFQVNjQnFDRkxDQnZsMExSTVFFOXBVRTcySTJRS2pNcDlJLVcyTWtEdGxR0gGyAUFVX3lxTE1nMGx1LTBzUzE1eWpIZ2tnQTNlcUR1dURHMkFPcU9LS0FuVGNqS1o3c1cxVWpIaFZsaERFeUpfSUhFTTQwMmI2N3c5blhINWhBSnZhVnBYMFpuRkRLaHk3b0Y4UGE5dElsN0doeDBseWxRMExFeWZTdldoQmtnekxHSm5aSDBrbXpDRkwtYzdlRFZDbmxEbmgxV3dCanNoUWgzS1lCbEs2T0tVUmVUT01fTVE?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T17:33:29+00:00",
+"summary": "",
+"publisher": "The Economic Times",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "9d4e34c7578a",
+"title": "Best Voice AI Startups: 10 Companies Compared by Funding and Valuation",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EeVBsZUZrZ1h3N0NHMHNBYzZZdWlOekJwRlVtZE95X2U1VjdycE5HbXpkTEhOdXNpY3dXbkc2aUhMVXE2UVQ1aEhDMGtYQl9NQTliUE9zN25zd05lVVBWNHJR?oc=5",
+"source": "Google News – AI funding",
+"category": "market",
+"published": "2027-01-01T17:30:00+00:00",
+"summary": "",
+"publisher": "AI Funding Tracker",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "f74c9ceea52e",
+"title": "TRELLIS.3",
+"url": "https://microsoft.github.io/TRELLIS.3/",
+"source": "Hacker News",
+"category": "buzz",
+"published": "2027-01-01T17:06:58+00:00",
+"summary": "407 points, 130 comments on Hacker News",
+"discussion": "https://news.ycombinator.com/item?id=51148915",
+"score": 407,
+"companies": [],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "06b8026246d8",
+"title": "How Much Water Does AI Use? Per Prompt, Per Day and Per Year (2027)",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHdFZZVEduSFF4TGFlM2VsNHNjT0p0Y0huZ01pSDdWa0RwTmlKcmlicXN1LTQ1UEgzWEdyQWp2ZzR6SVRxZDZULVlZRDhXeUNXUHRLNVNLSVZTdWM?oc=5",
+"source": "Google News – OpenAI",
+"category": "news",
+"published": "2027-01-01T17:06:34+00:00",
+"summary": "",
+"publisher": "Fello AI",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "1733653fcac2",
+"title": "SPACs are back, and robot makers are lining up to use them",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXRXWldFZUZ2eHpkelBnUjZ6YXE1cDVmelZqT2ZuVTNyVUhXaWpSc3NLblZDaDJ0VDR6T0FkQktLLVU4WFhKVXFKYk1vbVllYUctNEdmb3FQOHctREhsX05jWnZFMjBCMXMzVUs0UUl1bVhwdmdPZ2hYak5jZE13a2QzQ3JWb2M5emFNQlkxWXJ3NlotZ2Zj?oc=5",
+"source": "Google News – AI funding",
+"category": "market",
+"published": "2027-01-01T17:00:00+00:00",
+"summary": "",
+"publisher": "TechCrunch",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "953292800cf8",
+"title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+"source": "The Verge AI",
+"category": "news",
+"published": "2027-01-01T16:56:47+00:00",
+"summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported…",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "511a81fa11bc",
+"title": "Newer Claude seems more willing to implement user tracking",
+"url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+"source": "Hacker News",
+"category": "buzz",
+"published": "2027-01-01T16:38:30+00:00",
+"summary": "180 points, 53 comments on Hacker News",
+"discussion": "https://news.ycombinator.com/item?id=51148557",
+"score": 180,
+"companies": [
+"Anthropic"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "82af439f2750",
+"title": "RBI seeks technology, AI and cybersecurity experts as cyber threats mount",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTlNsWE55eEcwZmlTbm1tS1V5SVFPYWt4UHFTVjVFcEt3T3dDVjVXbWxxOG9aTDJZcFlUa2tHdDNIUlg3clRpXzJmMTBDM3ZIaXUweFZsZzVpWmxidHF2OGxHeXR6dHFRSEk0eE1iaFpNQTd2SGU1WTFzd0hubUE1cUk0QTVqNDFvTDBiVEFSWkpJQm56ZVJJeWJfUnBFbnNrdjNQRFoxazVVN01WZGIxNG5LaDB1N1NFTFZ2Ymp0QWo5UEtk0gHKAUFVX3lxTE5lUFJ5SzdPVTZUaUJ2emdxZnl0WlRscEM0LXQ1V05CWGFXd0VTQ1ZTamxrSGwxZVdMTTZWNVBiaFBQYzZQVGR2WUstdU02NG1seVNfVG9qMVVIQXZTVUUtTVFWOG5CLW1vaTRuLXdZMXFsbndHZ0lTTFNpSHg5UFF3UGljZUxPZWhOcVBfczVYWkc1ZE8tQkFvMS1zczlGVG1aWmVyMHAtWkk4TE1RemNuWnQ0bmpMeFA3c2RaZE9vbFlodjREWDVMaVE?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T16:37:27+00:00",
+"summary": "",
+"publisher": "Livemint",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "a5664a69328b",
+"title": "RBI seeks four senior hires for AI, technology and cybersecurity as bank incidents rise",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdk5oRGtVXzJCMEtNSlhRSlVILXhDcmlYbVRzd05xVk52MzJuN2VwOFRyd2hPMFdsWTBoZEozWHBoamhYZnRWZjVBb3pLZkxlZjhoUnBBakNiZzFEdENpUFFQdGZ2MkFnc2gzOFBTT0hpRVZPZzlSOVRxbGpidGl4aWktOFRuTHpzNDJwY0dZa0ZRU0V3UDFkOFp2cm15WVlnS3I0VEdUUjRlbmF6Q3k1Q21kZFp0M1I1VWxIQUZFTU16bXY4T2tN0gHUAUFVX3lxTFAyeUtURTNyXzRoZ3hFZWdKcl95eUlnQ0Jmd2FhSS1uR3drMGF6UzdSS3EzOW8tMUpDYVpLNlZOV2JTS0pRTlZmYXVIamVmeWFOWldMZWtIUVRtSl9pcmJTTUYyRzRKT3VSbWV6VnZSYkUydWg1NE5JZ3dhdUpQbXpEVWU0WnhTbFh2eERUYkt3WGhjR0hES1FBOTNKS2dMVnl2QmVzZThkRGtzUmJETnpVWGNLZVBsd1kxWTkzVFoyNUN5U3JENEYxdU5nc3F2RmR2MHRL?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T16:35:56+00:00",
+"summary": "",
+"publisher": "Fortune India",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "e25fd565b22a",
+"title": "Manifold AI Funding: $45 Million Series A1 at a Valuation Above $1 Billion",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeGkxYXR6T0hpM0I0aTRUWUJYQW83RDB6TlJCRXN2bkNIWEJENy1NY1BmLThvd19HLUhweVREdHpLQ3dYWFpxZ0JteFpyVUdJbTFMNFFwOGNVMUZvRm5weXhRb2pzMUZYWjE0VHUxVzc2dXV5VjJrd0lwVTE3c0F2N2dkSXFqbDVsRWF1WHdadzgzaVdrSDE4VE5QMXNsQXNPd3hGRWYydHcxWXVyNkRGbw?oc=5",
+"source": "Google News – AI funding",
+"category": "market",
+"published": "2027-01-01T16:30:00+00:00",
+"summary": "",
+"publisher": "AI Funding Tracker",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "dd14838b31f1",
+"title": "AI bubble fears make banks wary of data centre lending",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2E0U0J5VndRcHJvLTFDZHZvYl9UbWlQVndXcV9uS3VtSGpjZkhpakVFM3JPVEdLTTM2RFg4WmJtSG1HdlJDX0Z1R1dPbUJid0l0RHBBZTNHa2psWXI0eWlmRWNwYWx6UW5hX2tndnBORGZHWW9xRXJuQThZVTBDcXI4MVlXSWRsWWo5YzJlUExSNmVYOF8wMUkzZ09obnBfcGlqdGdXM1NrNThXQWVtV2NyZDRJempQV3BxUXdn0gHEAUFVX3lxTE12MW1aakw0elFGTGN0ZE5xWkdoak9wYVBIVGUtWEkyU082YWJhMmVvdnJ4dzE5SFZBQnhGMEgycVV1SS1CMmNUQVdERHdVUjNESlIzWXBxdUtMbk4yTWVVem1UaXY5UWI5eDJBUFY3SjJ4bWpyZUQ4bDJPNHZOUU5GSUNES1V1YU02SWs5V1hJUS1kTjdfS0FJd3NBbjlKOURndG5zeFNWZnYxOUwzYXBOSmNvdHdwYWE2Z0lmSTZncFluR00?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T15:55:36+00:00",
+"summary": "",
+"publisher": "The Financial Express",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "4c0f72793d44",
+"title": "Rajeev Chandrasekhar alleges ‘hidden spyware’ in Claude, calls for legal accountability for Big Tech",
+"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT3ZoRnl2VjA5b3lCaU82Q1BBSkNkTWQ1VU5iV01RNFZtdGlqenptM2MtZEFFOTlNT0RibjBVTWlrYnVScWp0MzRyRWU1QmNnYlZQZkFPOVpxb3ZhTkxwRXVnM001cFlyS1NaRTZwdDJjR1B0UzVZQVJ1NXNPVTM3Y3VpYVdNSHdfVDNwOXB5TzItVm5GYkkyWWVXQVFhenBFUWFabVpMMTFwdzA3UkdFOF9PR1hVbHBaS1ZKMEpYUUJqVGUybmRBRlJmc1V5ZnFwMXNiWWtDTUdwelBQSUFTYlVCb2ZQNnV0M2fSAe8BQVVfeXFMUDItMDhoN0FfZy1hX2Z1SVZiaGRSM1F0SUtmQ1RuTFpueXM3NWhWeDk4dFV2c2ZTT2JFZlo4cG5tR2d1aDB6XzNLck1qNVhnNmNpbkdsS2RhYmlRa2tkNzZUcFEyeUNjenI4YUJDdmN4OWFFcFE1UW8tY2JVNUR4YlQ2T0RfM2pweUxTM1kzY2NBSDgtUjd4R0Q1QW5xb09UVWNPYzRnUWZpVndBNVFEMXR3Ul9RdUR3WWN5Ry1oNVM4b1UycGNpWEZodTdWZmRweDl1UHJLU2diMFJ6UXV4dHJsMXhHQzJOWWxtLWdFb0E?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T15:44:03+00:00",
+"summary": "",
+"publisher": "Moneycontrol.com",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "0d418c92aa20",
+"title": "The frustrations of Show HN in the AI age",
+"url": "https://timjansen.id/p/feed/post/21",
+"source": "Hacker News",
+"category": "buzz",
+"published": "2027-01-01T15:42:20+00:00",
+"summary": "209 points, 136 comments on Hacker News",
+"discussion": "https://news.ycombinator.com/item?id=51147905",
+"score": 209,
+"companies": [],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "a453cb9be298",
+"title": "Tiger Robot Funding: About $150 Million Raised to Expand Robot Joint Module Production",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSHN3d0ozT1BfNzFUTU1TLWJGOWpraHd4N0twYnhqaVJBWkZldC1QTWtGMUdCYWhlNFJxZzU4SkJ4Sk80N2k0dG5vSnBuRXFFSG9XRUVjelpmREo3UmZRWUlvZ2M5YjdlVGhQUGZMdnJKWWlsdW4yaFpMc2FybjViUDViX3Rhb2hyRXktdk5Hc1otT3ZRcVZjUXd2aFNiY1l6NUNxTldTOWI2Mk1EaG5JVjJwQVBvYklZMkpJbkdNdDRZTjdMRjNN?oc=5",
+"source": "Google News – AI funding",
+"category": "market",
+"published": "2027-01-01T15:30:00+00:00",
+"summary": "",
+"publisher": "AI Funding Tracker",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "c988cf4f6af0",
+"title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+"url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+"source": "Hacker News",
+"category": "buzz",
+"published": "2027-01-01T15:04:49+00:00",
+"summary": "386 points, 339 comments on Hacker News",
+"discussion": "https://news.ycombinator.com/item?id=51147543",
+"score": 386,
+"companies": [],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "b47408a3202e",
+"title": "Just how dangerous is the theft of Google’s most advanced AI models?",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUZ3LXB5TjhPSXFkcnVNaFpxQ2FoZUo0VGJpVlN1YmJ4bkVLUjdtMVlGd2F6US1WWXloaDZZeEN4Vmt0U1Y1RXZtcHoxVHhoMkJIcmhkSzRIRW05a21BU04wZVVSMXRUQVEzTC0xamRvMHF3X1FMX0dxNzdaUTBjZ1U3VTlSRXljUWNEcXp2cGxrTi1HRWNvbjVtZkN2Ny1qVXI5ZFZxMkRjWEw5aXd4dldfVDg3UQ?oc=5",
+"source": "Google News – Gemini",
+"category": "news",
+"published": "2027-01-01T14:33:31+00:00",
+"summary": "",
+"publisher": "France 24",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "7c02430e7315",
+"title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXNKWHptRmwzVDBreGd3c3ZSNnJoU3RkLUpOMGtsdXlSTVR5d01KUFppX3ZHa25FYUVuZkhjX3VIVkxsRmJLYWk2VHN2ZW5MRThCZjBqcHNaSjdBT0VWejFXOVFCVlMwSmNTZndabi03UzRkSEV2Y05WS0lIclU2bVAzT0FWOUtWMXdGVFdKQi1qdk1jSVRoSXNtLVM1bTR1Y1lBWG95QmFnQdIBrwFBVV95cUxNcWlCOERqcjJEc2k4Tk5hMGFDR29ZcDBpR2MzWFA1R3EtenV6akk1UG1UNUFlanA1UkQyNFFBYUc0YnU4XzBZYVBXaHc4ck9JTEJYcTFjQUNJbE5CS2tua3l6NFgxYm04Q1lINnF0ZTk1bzhqZzQydXVJZ1FIWUpWTWIwYlBmUmpIbmJlZ0JfNG5NS1lGMC1Pbk9kWjIwckhLUmlZRWw1SjB0elZEbG93?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T14:21:05+00:00",
+"summary": "",
+"publisher": "CNBC",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "e182d45308e9",
+"title": "Seattle: Startups Raise $3.5 Billion in One Quarter",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDZYRUFrbWFNN1JXNFUtN1FMdG55eV90cERXdU5vaXBmbWxESk5ZcjdzNXVHaVp3R1NZeVJ0MWJSTEtlOENKbmZRR2EzRm9JeFZOS1RVSm1pNlA3WW5sZmV0TTRkMXlYU19BRTUxY0xfWFFLOUZqbEQybVhBVzVyN1RQVlNHZEVWUW1neThldnlscWdWSGU4?oc=5",
+"source": "Google News – AI funding",
+"category": "market",
+"published": "2027-01-01T14:15:07+00:00",
+"summary": "",
+"publisher": "Brief IA",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "9ad7f2017e22",
+"title": "RECAP: IPOs in 2026 - SpaceX and Anthropic make history",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQU4tdFNfXzN5Y25PRUJnMjhGLUJoWUlWSGh5NlJiMmZZMTdwbGtjMmJpNFdiSmI2VGNIXzQ0ajhIY0xZblR6NkVoU2lzb05XcGx1amtLS2dLTS1YelphNE41MndvdlNkWmwxZDIxakk4QmpPMEoxVjRyS2lQY0laazdXeDEtSm0zYXRPN1dETmExdUpOY1FBV0hkaUo1MWM?oc=5",
+"source": "Google News – AI IPO",
+"category": "market",
+"published": "2027-01-01T14:15:00+00:00",
+"summary": "",
+"publisher": "Breakingthenews.net",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "d47c2b1c82b2",
+"title": "Best AI Stocks to Buy in 2027: 10 Top Picks & How to Invest",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
+"source": "Google News – AI IPO",
+"category": "market",
+"published": "2027-01-01T13:58:00+00:00",
+"summary": "",
+"publisher": "The Motley Fool",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "c5894d37e9e1",
+"title": "Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSVlkejJNZHVRVU1WY3BLejdzZktiUktUTkFJUHdXTWhtanVwM09ndGUySFdCR1ZqSEVxS1pXVHJHVFNWQTNkdzk5Z1pXMkFRNFdLT3owd2xmVDJGQTk4SUlIbHNKcHFpUDk1X1BWeUhVcmgtdHI0cGE3d1RaaGZES2xsb2pUczNUX2hPTVJRYUo1dDB1TjlwX1dHRnJ1OXlpTTFGZXNfbVZkbkJuLUVFVlN3bnJtVTU5Wjg2Z2FRRlVRVktibFB1cW5wd250R2JINTdsMlVIN29BNzIxNFExNNIB5gFBVV95cUxQeGE2Wk56R2J3bDB3VGt3UUZNMTNBR0J5Nm53RHdkYWx0QWlMWGtUT2JsdllSZTFmSlBzNW1YelBjMC1FczZTMFhtV1Z5bGE1dzBONmVScFIwTjJSNXNNeXlaNk55S3RZZ0dEemVPU2NJdXpCQ3VTS3FIOEdpTWdOQjA3WUp4TWt1clZDQTRoeWtJZEJzUVpIWXNKMXJrT1lTWFotcjVyUFZxT2lvSEdxVVdRVk12dXFPQS1vVE5Cb24wWU9lSU44UzNhUXZBcW5TMWt4NFlRM2FnYnowYlgzdzU4S01zQQ?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T13:34:28+00:00",
+"summary": "",
+"publisher": "Security Affairs",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "b9b6afed458c",
+"title": "Who Is Rahul Patil? Meet Anthropic's CTO Behind Claude's AI Ambitions",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbEw3UnZ3Ym9oS2V1NmdYNU1femdKQVVrTDdHdTRyMlNVQ3lrUmx5UE5GcHBTTEZNdEZzMWZiZkN6SG1rUHRfY0ZCcWpPaWxBeDZscHllLWt0OXhhZmhRbGxqYzV5eEU3NmhvSVFnYlBYelR6a0ZwNldvVElrUEdaN3J0c1g2VF9CWFhieEdheG9NUmk0bG1iMEtrcEF6dTJjMmZLUmFvTUJqU0FO0gGyAUFVX3lxTFA1dUZBWms3eXVkOHhmNy1iNWtfbnYwVUpObGlpaWE0V1pTbXlDQl96eDVPVngwWml6enBxSU94S2d1RTV1ZXpGQXN2SlRINDQxWmxfQ0U1c1BoLWJxTzAxb0d2dEpCVUZvVjFadjhDWUVYemp6bWs4TjBVY0l6TjFkSktqNzRTam9oczJuMHdHZlhVUS1mN1lwWWdmby10cUtBLS0wZEk5YXhRV0Y5SE5qYVE?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T13:13:12+00:00",
+"summary": "",
+"publisher": "The Hans India",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "a4b09ac8ea2b",
+"title": "Ask HN: What career will you switch to when AI replaces developers?",
+"url": "https://news.ycombinator.com/item?id=51146328",
+"source": "Hacker News",
+"category": "buzz",
+"published": "2027-01-01T13:04:49+00:00",
+"summary": "248 points, 530 comments on Hacker News",
+"discussion": "https://news.ycombinator.com/item?id=51146328",
+"score": 248,
+"companies": [],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "c6fd94d5401c",
+"title": "Meet the new tech laws of 2027",
+"url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+"source": "The Verge AI",
+"category": "news",
+"published": "2027-01-01T13:00:00+00:00",
+"summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for…",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "26e53310e4fb",
+"title": "Anthropic faces class action in San Francisco over hidden device checks",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDlGRTVJVE1GNlNRMWpHbm03VkY1U3NyMUNYMHE0TW5xVmhUNDZ6WGozMmg3TF8zLVQ2MUtGOGh0Y0tRbmZqVXd6Wld1QlNwNHkyM3Y4RkY1U0pyaWU0SFBnSFNGQXNXUzU2eUk4RHFZMXdObUhZWTNPSjV6eEtzLS1JZVhlbXpOTk5RTllFcE4xT0tHVi1oRTdXZVJVSUEtYkx1MXp2QmFGMknSAbgBQVVfeXFMTl9Vb2JlY0lPSnVCSm9yRjd1MmljeTdyXzZqS2w5RkVVdE1wMWtjWm9MZXczaXJyQkhkLWlzcG9uMzU1VURWQTh0aWVDQkNFMVQySTJOeURfR2t1VTdZaW1mRjMxUThCUU9hOWdpbVZXUWJIcmc4cEVxZ0pGT0hWU1d3V2tUU3RyQmxYZzlYWG1zc1BQNTV4Y0xtSllZVGdpd2MyNW9fU0dkQW1ncmJsTWxHTkNFWnBWRg?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T12:30:02+00:00",
+"summary": "",
+"publisher": "The Pioneer",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "181f10a1b8ce",
+"title": "ChatGPT Desktop Sent Simulated Private Code and Test Passwords to OpenAI After Researchers Simply Typed 'Hi'",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOajN1eTQ5eHI4elNqVW9EdktDUWpEQVB0WFN1YzhHQ0hVNTFudXVMYkc3VGwtdXo4THpxWXhDNm5rdFBEdnZ6MHNMV3lVcG8yOFNwY3NBVDFxdHFlUVVDUWZZUmtzU2c3LWF3RGNXNHMyUnB1VDZHZEdiUDUwZk9fT0NvVzJyTEVReU9pLWZKYw?oc=5",
+"source": "Google News – OpenAI",
+"category": "news",
+"published": "2027-01-01T12:14:08+00:00",
+"summary": "",
+"publisher": "www.techtimes.co.uk",
+"companies": [
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "8de60193538a",
+"title": "From Cursor to Mercor: Indian American entrepreneurs who made big deals in 2026",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcENhZS1UVDR5Q1R2NlN2MUpYTU9fVENjajlER1RfSUVhV1dNTDVnUTNza3ZOQ054cG8zUG5MNTREc2xvTnM0V19GczBHa1BWRTBUS0VvNzBwb2k1eWpJblRrR0J4b01KOEpINzRqUjc4M1c1aFpsYjlxaHBReHlraDI1OFVRSWVTLWFiZGNkMXB2Z25EQjBfZzhSYTFHd1FMdUVzc1RMbjJLclNf?oc=5",
+"source": "Google News – AI funding",
+"category": "market",
+"published": "2027-01-01T12:03:33+00:00",
+"summary": "",
+"publisher": "The American Bazaar",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "21f74f94fecf",
+"title": "Tell HN: You can't ever change your Anthropic email",
+"url": "https://news.ycombinator.com/item?id=51145835",
+"source": "Hacker News",
+"category": "buzz",
+"published": "2027-01-01T12:02:37+00:00",
+"summary": "398 points, 261 comments on Hacker News",
+"discussion": "https://news.ycombinator.com/item?id=51145835",
+"score": 398,
+"companies": [
+"Anthropic"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "5085c481458e",
+"title": "Physical AI’s big year came with warning signs of a possible slowdown",
+"url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+"source": "Ars Technica AI",
+"category": "news",
+"published": "2027-01-01T12:00:59+00:00",
+"summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "d5de38582334",
+"title": "Anthropic's data scandal grows as more tracking tools surface",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T12:00:20+00:00",
+"summary": "",
+"publisher": "Axios",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "54dfedda0b34",
+"title": "Google's Gemini Accused of Helping Scammers Target Lonely People in Cambodia's Online Fraud Factories",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcE5sVzBWTVlHVnA3cU5HeXk5SjFOYjZGVjN6QjFpTEl6Zzd0UnpFSkNWSjg1ZXNKSGk3MTRDYXE0TnhxMzcxMHEyMFg4cHpaM2Z0SGNlN04wUGtOckJlMHdKMU5UWl94SnJ6Wmt4Ym03Vmd5YmQ3dmRfWEg1RjFSZUhvdThYWG44LXRpUWhBdkpYZw?oc=5",
+"source": "Google News – Gemini",
+"category": "news",
+"published": "2027-01-01T11:56:46+00:00",
+"summary": "",
+"publisher": "www.techtimes.co.uk",
+"companies": [
+"Google"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "ea84e652f0a7",
+"title": "OpenAI Faces a $90 Billion Compute Bill in 2027: Can Its IPO Cover the Cost?",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNy1TVHdDYUtMcVc1OERIZjliVzNQRXBuRmxScV91RWlscUZvNE95LUNqempCUHVZOXY2VjlTVHJIU05sY01nSlc5YmRUU29LMXlTblpYemVYZWlKZUNsZGVaTTJQZTRFbUpEUDRNd3drQWNBRDV6S29SSEg4dGdwR3BkVjl0ZW12X0tDb1l0S2VPVG5DNUMzc0gtOVZRZG55blNZZQ?oc=5",
+"source": "Google News – AI IPO",
+"category": "market",
+"published": "2027-01-01T11:52:28+00:00",
+"summary": "",
+"publisher": "Coinpaper",
+"companies": [
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "a704d18dc789",
+"title": "ChatGPT Mac app sent local code to OpenAI even with privacy settings switched off",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLWxtdnh6SUVsRHk1bElNVW5LRHdwSWowaFdURy1YWTRIOWFjWnZNbkFEU1MxUEk1RTNybDFBN3FFdXpnNXpPU2pRdkpSVzJoQXRHVHZZcXhnd0kyRk9JclRrX0gtc0hYbXNJcDQtREIyWHVINTVaQXBjZmdkemlqbFVnQUpGaUNMWlBacVZBdTBrdXFmU0sxamgtR3lGZjluckd4Qzk1Sm9VaW44?oc=5",
+"source": "Google News – OpenAI",
+"category": "news",
+"published": "2027-01-01T11:25:08+00:00",
+"summary": "",
+"publisher": "Arageek",
+"companies": [
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "970aa49dd30d",
+"title": "ChatGPT’s desktop app sent OpenAI private code, even from people who opted out",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRkMzUDZDVlZwQzRYVjdmd1QwSE5KN2wzN2N5THVud3ZwdE1nTTRDMEMzbkYyZnphUl81ZXZ4MzJrYXZILXdhXzRGLWFSQUNWcTdtQmtqalVOS050My1ndU1Pb0tjQlhvbkRLLXVCMWFId25lTE1IQ1hTcDNKZTExX1g5bkRZTXprOTlVc1M4RER2bTFULXBnN1dSa29nbUM0UzdzRkJB?oc=5",
+"source": "Google News – OpenAI",
+"category": "news",
+"published": "2027-01-01T11:04:57+00:00",
+"summary": "",
+"publisher": "Martin Cid Magazine",
+"companies": [
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "9c4608ce5e17",
+"title": "AI could upend cybersecurity; online world will ‘never be the same again’: Ashwini Vaishnaw",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZW1wUjBCdlI5ZXdNQzZWNkFzRXgwTkFSWnllVnZPV1dncXl2WTBVdWxDZHA4alVMM3N2SDZpeEZ3N0F2U0Jfc0xFR2RobzdFU1pNM293QWZzZHBCY0JtcS1RUGkzU0ZZQkFOS04yeWhWREM2ZlFtQWgwVW9ON29FNEpqbXNydGdHLTNDMTNfVU1VUkE3QnhKRDdvYVVySFp1UlBRRzFMaDJNQXRVS2pUN0pvSi1RaVNFcUE?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T10:35:00+00:00",
+"summary": "",
+"publisher": "DD India",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "c2424227db36",
+"title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzdXR3ZvaERKek5hYkRmLTlkeHhxakdIaldnNGY0eERzeDN6d09vU2JGQzZqUkpZY0xDVy1rMFdaSHg2VGtGNUR2MDhVRnNiUFRobXNBZEU3THVweFRqMWFfR28zbFB0YllwcDhxVjlBcXpqSTlfaVBzajdCbF9qRA?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T10:32:00+00:00",
+"summary": "",
+"publisher": "The Hacker News",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "f041a0a1fede",
+"title": "Anthropic sued over ‘Umber Finch’ hidden tracking tool in Claude Desktop that could log keypresses and mouse moves",
+"url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTRuclQxYnQtc3NUck04QjlaT0hEVDRveXE2MWdHWXRyVEE3X1VnVUU5YnBmMmV0THl3cHZMdFdTTjc2U1NZbjR1SWp2cnc3SF81aFBoQ1hBeFdsOUNKZUQzMHVuRXAwUGdORkRhTmF4VXZLekNQZXJIZ0dTb3hKX1JtNkFBSURwZXhxcU5IeDN0ZGo0WUxrVUI5NGJVdVVpZ0dteHQ0WWF0UVNyZ1dXREZEeUd2ZGI3dm5NSTczMnRTWUo5cHRPYUFxcHZLdm45cUNNT2xfeU5UdWVsSVc0azVONmtvUXAxcHlwV3RYcWYxS1FLWC1qYjRDWDZBT1VxdkE4Y2pNNjJRd9IBjwJBVV95cUxOMHVmTTZ0RmVnbW5pa3M4dEUtbDF4MmJsS3ZLS0kwUjFuTGdZRXRTX19Kczhpek1RVGRPMWsyWmZJeDNzLWpZUTI5S3FhTlJrbG5xUTZVSUxLM2VhQ0FralJqRDhWd0FXQlZiVTRYZE5TVHM3OVdfYzhnZEhrRWRCQUFVTlBnX0YwRmpHbkg2S0lRZlc0elBCQ05DMHFwRzNJMjN5RWVmNjI4M0FBZGh2aVYzX0JxdTFtSmpIREZjRHd6bk9kbElFUk9fYlhyZUY2VEliNE5vZFp1Zl9EOGF4QjRpSkFBazVDelhlcUlOQllvYTE0bDV5ei1fS05BU1pKZGF6UUVFRzlHV2poUTU4?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T10:20:04+00:00",
+"summary": "",
+"publisher": "Livemint",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "d88268775424",
+"title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEdDTXA5QUt1RGhfTW1TZ2JfUDJ5Q1NBR1NLU1VzRHVwOXRiX0xWTVFaUnNNV3hrM1BQeXI1VGFPbkRoU3FJMmVyWUNCSHdsM180QlVlQkNkWUtxMklRLV9iS1ZtUGhIRktBZlBrd05QeFpuWlJ5emRvc3p1bDk1bHJ0OXJkWHRzWXlQQkt6TW9qQXBMdlp1aktMak50aG5ES3hvcFFZaw?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T09:39:27+00:00",
+"summary": "",
+"publisher": "YourStory.com",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "a7922e04b1c7",
+"title": "Building a Coordinated AI Governance Framework Across Government Institutions",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeE9lU0dXREdxVWJHWWZab3BtUWcxcGYtOHI0aElQazY4eE80OHJSWkdhM1FJOWQyVzY3eDBMcWZrdmEtTEcydDF1UjJ5VVFBbGZJei1ZV0lWd3dWWkZka0RtaHdhanpxLUFmQWxMWWJDS2lIcXdOcUtwMGE5VFdoYlJpQWtudU9lSEFpOFdPT2NVYjllZGdrbTJkUkhHNWV1WkNaVFRwVm1yMUFZ?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T09:12:04+00:00",
+"summary": "",
+"publisher": "DD India",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "c43525cb6129",
+"title": "AI, Nuclear Energy: Gautam Adani Outlines 5 Big Bets For India's Future",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmVJd2hDQ2NTRHBULWR5NVJYUFVrTVlRTzczZXpxdHlZWi1FZ3hMT2pLWkVJN0k2STF1Y3AyQ0hXMXIwazNrVHppMkdGSm1iVWtYOTVLbkJaVmNva0FPY19OdmpUWTB6alZDTHpnRFZmV1VyeDZnaEpseFAtQzZvVXNvSUlTeDJBdG1hSUtyTFVkeFBqbzhTZDBBaS1WTy1LX0I5b0YwdjkzSTFrQkHSAbYBQVVfeXFMUDcxQWs1eXExajZLUTVQZlpIcE1CakEwek5oblBPR0J3TGJQTWV5N083SzBQY0F4VFRIbko4Ni1Qak5jd2hBbGJPaVZsNURyYjl3bHdSSUJIR2E1UFdIMUdxZENZdGRTSVJvT3dCY25QVmN6UzhpeWR1ZXE5VEozdEt6NDJTQk1MV1EwNVNxZVBpRE5vYnczSDMxd1FZSzhsMGJFQkRRVnlwZzFWaVV2ZmFRR1R2QkE?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T09:06:43+00:00",
+"summary": "",
+"publisher": "NDTV",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "62998057d39a",
+"title": "AI, nuclear power, aircraft: Gautam Adani's 5 big bets for India in 2027",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdW10eUZDTXQzcWZ3dlo2TC00WGkzUjlmVG1NYU9YTWpsQUxQUzlPZWdWS2lwZVBlV1FWTXZMWktwOVF3U1ZkNTRPUGx2VGZGZlEzeHRLbUVrNUNGT1oyclVFX0ttYlBmaEg0dWFLcUFkOW5yMF90UVNOUVBLTjJhazNRRGxZWEE5UXMwc0JtSXJ1cVpYTEFkSG1NaUVZZWFMX0QwQ0xrakt6WVpQYlZGRVRKdENUYnItNGdhSzQzZGQwYkcyN3ktZkFlUnpYU3RGODRuR9IB2gFBVV95cUxOeWh4Qi12dU4wUXNRQmVWOFRjdllOdmVhMUk3Szh1RElfNE01ckliQXNiRE1zWF9YZGFhdVhiai12UUVTcjZ6M01DeXVTZndfMXdxbnlLa19Ld2toakd5dmQtem1kZlJ3VXBBSFNfNVYtVzBuZ3EtZ0JjazRQWGVlNVpGNWZ5U1NudFBGUjdERHdUSU9GUG1NZFdjQlpBRHV3RHpOMkdrWF9lRXFscWt3ZmdrQWpfRVZBcWlIZl9wb2V6RGlXY1JQUFRsckFIMHoyQXlwdzlVbW92dw?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T09:04:01+00:00",
+"summary": "",
+"publisher": "Business Standard",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "0f19976bc2d6",
+"title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWM3bm85QWY5Y0ZRaE5jcG5XTkwtWFJHVU9VQ040ZFlFTDhoMDFsM0xKUk1qdndIZHhvVV9xNC13eEVzNkxIWWd1dmtIUVhoakJYc3dfWVJXUWxYZ3BsMGFmUnVTbWpkTEJKRk1zdm5qcld5QzlsY01Nd2JSeUdVQ05IN1NVNU9pWWhsLXRNOXNLRWh4YWpmTjRXWEsxM1VOTUlzTWYwdWVCRFJZ?oc=5",
+"source": "Google News – OpenAI",
+"category": "news",
+"published": "2027-01-01T09:01:47+00:00",
+"summary": "",
+"publisher": "The Decoder",
+"companies": [
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "41d96d12a15a",
+"title": "Google may allow Gemini users to chat without internet access: Report",
+"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZmQ2UmVmenFMNTVkaXlITFpLQkpCOHJic09iX0dDYnItWkpQZXE0alR5RmxaaF8tbElCZTgtY0p3VUtNbDNJaVBvMDJuczZUMkN6NVdWN2tmcEk4cHBRMU11TlVKZXZrazZaMVdmdzhfUnp0bDZOaUF4MHZJV2pFblNvLVUtUGw5N1lnRkg4T3FKbXNBaEpyTEdjaklRVWUzMVhxV0xGb05OOHdCOGI0bDJQQ3ZtaHNiTDV1b3QxVmI0MTRJbEx5djl0X1BZOURGYTREekExSmxrVUXSAeABQVVfeXFMT2hCWVJuQjN5YWViZG5FaklmMUZyam0xTEJoMUYwS2Y5NkxmRnlyS0FRVFlyTlFtSDZiWUh4UTM1eXVOZjNUQzhHVjc1aHRJZEgxTWZOTjl2TzNiZXFkNTIwYm54SVk5cHR0VkJxZGNzZVVnRENWS1ZrQ3hzUGFpLU9DQVdEaE9aaXB4QXE0UmNWdUtlbFdCOUE0QzU5MXFtMjljbGtHclFKeGNTcnlYX3dYbWlBVVp3TUxBUEdJZkUzbVc5emVwUnV6NW9vdGg2TzBCYXFacmc0czVZV3poeUM?oc=5",
+"source": "Google News – Gemini",
+"category": "news",
+"published": "2027-01-01T08:55:27+00:00",
+"summary": "",
+"publisher": "Business Standard",
+"companies": [
+"Google"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "2a0429229195",
+"title": "Gautam Adani lays out five big bets for 2027 to strengthen India's AI, energy and manufacturing capabiliti",
+"url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNaEVSTGxEb1pZVnVrY0ZxUXJaQjV6R2htMnRZNUVKNmxsVmw1MjhjOGhYekx1cG1jdlJCRzFzQnVVUDBhUUNTcWhBZzBDZ01CUVoydTFGSFVKT2ZnZWNmODJsNTB5eXk3QktjaF9aQlV1clBYLWZXUEdudkJrdHFZZ2Q3WFZhZUEwSWQyWk04NllHQ2l3RUdnTWt0dlFnendEMHQ4R3poUldKMEpkNEZ2blBPb20tdURwSWNGam1YUUI5b1lCZ1BrUkpBSUdWUDJTZ3VFZm9iSGV5ZXZobTlPMllWb1dUN1ZSVG94RThWdU5vampjbTRNSVloWU9ucFJQcy1xZEY1bzNyRDBoUnZxMjVRVWtqRjVBTlHSAZ8CQVVfeXFMTnpoM1JuSEJtNExRNXdpX3hDaVpTUGp1RXl1dmVNZFhVSVZwTFhJQzZDR21Wa1dUS0FZV1BncWstSFdrR0gwcE02R0hVVEMzZjB1MmRQTFAyM2VyOVYzVUJubTdjbGxHNXI5NnZNb0RWRnYxcWRoa2FVMkJDY3kxQmNVU0VPX1M0a2VSQ2YxOFlMVjREYm9JTjlzSjM1Zm1VWE9WcmhzckhFekdELUlKQzZtMXZFYUE3UHpORFlPVzhZaFQ2akdPOTB0QnVVWTI2NE9tWkRsV05MaXpvTnNVZURHd0poMnJsdjBORmNiVGV1XzBJWm1LYkJNd3FZQ1dYZjRmQjRoU1NKOWZBSmNTa3JZb09hN3p5elMwbG1Ralk?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T08:42:55+00:00",
+"summary": "",
+"publisher": "The Economic Times",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "2dcdaa865754",
+"title": "From Voluntary Guidelines to Binding Rules: The Future of AI Regulation in India",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTVY5U0pZMGFPZmJ0TFhrZmRQOHdFT0pLUGtXN0x1MDVhZE5KazhBNGs0Zmp3ZDNmUVIzNzYtSGxxRFVzLTliRnU5R1lmWFVWdks5YkhINHlCczJIZGZyNUdsdjBYRWZEa3JSU09qc3ZmX0k0X0lJaWhnaVF0Y2IwQ0ZCbThPRzlOMU1ObE1TRmRoLTRDOEVoX0lBTzZ5ODBLUG5JdThXYVVrNjFwaU80?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T08:38:00+00:00",
+"summary": "",
+"publisher": "DD India",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "58b572508fd8",
+"title": "Gautam Adani lays out five big bets for 2027 to strengthen India's AI, energy and manufacturing capabilities",
+"url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSzRXaFdHaG9LMndXR2VCMldPUjlfX2dneTBqZ0lWU3c2cjVqZnRhN3NQN21zS19SRG04azhvX0VubnlTS2h3TEZ4bkNycHFlYVZOa0kyMi1fdjkzbmhlRzY1cEdPYnVwN0ZrSUtRVG5Ed2N1ZkN6b1pEaTZ3eHQ3eHEwd0tKWkdnTUJOcU15MkZzcHF6SjlQeEJpeS1DVllHYWRUYmhDZDZ6S2x1cVEtdUN3emJacGQ1MTJqUzRJVks3c0RlQldRUGJyMVJTZG9qMkctWVVQLXJicUtFVHFpY0lXS0pEQTc2REViNFN5aWhNb3BQekFyS1JkTzhNbW56VDJ0YUwzc2VBV0NFM3h5TklR0gGSAkFVX3lxTE9LNFdoV0dob0syd1dHZUIyV09SOV9fZ2d5MGpnSVZTdzZyNWpmdGE3c1A3bXNLX1JEbThrOG9fRW5ueVNLaHdMRnhuQ3JwcWVhVk5rSTIyLV92OTNuaGVHNjVwR09idXA3RmtJS1FUbkR3Y3VmQ3pvWkRpNnd4dDd4cTB3S0paR2dNQk5xTXkyRnNwcXpKOVB4Qml5LUNWWUdhZFRiaENkNnpLbHVxUS11Q3d6YlpwZDUxMmpTNElWSzdzRGVCV1FQYnIxUlNkb2oyRy1ZVVAtcmJxS0VUcWljSVdLSkRBNzZERWI0U3lpaE1vcFB6QXJLUmRPOE1tbnpUMnRhTDNzZUFXQ0UzeHlOSVE?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T08:34:06+00:00",
+"summary": "",
+"publisher": "ET Enterprise AI",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "246f20100198",
 "title": "AI Bust Insurance? Why Global Investors See Indian Stocks As The Hedge For 2027",
 "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNb1hRSUZ0UGxydWcyT3BxU0xCZXpnZTFXRWI4eGtNVFUyM3RoajB2Nl8yUTNIdmZpQkFVcHllM1o4QVpTYy1qLXFoUUI2WndnLVo4czFjTk4yMGp5WHRNcWw3LWhhdVNXN081SU8yRFloeDJDVFR3d1V1TEo3Sl9aQVJlTjNsTHc5bnhyUEFVS1FyellMeXRkYjl2dEw2X0hMYk9jV1NqY21KWWNMZ00tQXYtMGxJY3ZtYU9UbVd5LUVvRlphZnVLMEYzdno5SUY2UmlOUHQxR3M3UGhEa1NQX1k4M0EweWN2dXdEN2FFQVN3VVBfX00yc3JJbHNxS3Q5dGg3R2tsMUNVeEZ4cDB4enQwcnBISEFoX0pmdEQ1c9IBpwJBVV95cUxPaW1tcFpBWXlaU1FQQTE3RlJmMUo5bFZfTjNfNUhJS0J3WHBydUQwYnJod2FxRk5EQ3g2Ul9NYzlPd25jaW1uY0kwTGdfVURCaXhUQ2djREo0amRFU3R4cHdUWUNoWVRwWDBYMUVFaFIzcExHX3gtOFFGdGdvXzZhVU8wTkFnRFhEQ3p4ZFFhYThZcmJuZi1uN2g3ZWRHX3hHZUlrMVBOUS1aLWp3c05WV09TazR1cmhHb1BmTEt0cHJrd2kyNklNeFVHRTNSREVOa2NHT29PNVdnN0d5MFNqNWpuR01ZdEVxRmtSX0Y3cWgzSUJVMjByWTBIWVNOOFZUT1Z5eVUyOFNpaEtSd0RMV3lpTUtscWYxU2NyRzcyMHh0cGhwbmtn?oc=5",
@@ -110,6 +994,19 @@
 "first_seen": "2027-01-01T08:41:48+00:00"
 },
 {
+"id": "32497dbe168c",
+"title": "River AI launches its AI model with 2.66 trillion parameters, reportedly built by just 4 people",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KNG1aUWxrcHpmR1pJcjN1V2lkbnhDUFJ6WkFzWjc3VGRaam1VUHVydGYwZ3ZWeG8zd2R1TjVUSjVxUFFKeXktSzVFQXc5UjlTRWxMQVNiTFlGVTI2VU01OG1xekR6MXJ2UmtGcERQSXRuaTJjX0oxZzMyNA?oc=5",
+"source": "Google News – AI rumours",
+"category": "buzz",
+"published": "2027-01-01T07:59:59+00:00",
+"summary": "",
+"publisher": "Siam Blockchain",
+"companies": [],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "3899eb192104",
 "title": "ChatGPT's desktop app 'caught' sending private code to OpenAI, even when AI training and analytics turned",
 "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNRkhwZFdfWDBJQ25tOVQyZkx5ckQxZVYtTXVfV0ZmMlNyT0NRc09IRmJQZXFmclRIRWU4TVR6bWdiR0lXR0x2VjhhS1ZiMDRNMmR5OENNM1h5bFJzaURrOEVqWWJXTkRvUDBKSlZtYjQwUmdLUXI4MlMyWHRHbVdiWjRoeWZlT1pBbW16MnBqZFBMMUE0c3FobXFOSkkzWExEZ1l2a2hXc1MzbDZzYWdEX1hMaV9QaXdYYl9CaFBFa0RkVzdyUGxhS3lYUzN5OUNuelZqUHlrb0VBLW44ZkVSNVBnRmpKSHg3X0dZTkF1cDJ0U0NzZ1IzclptajRxdThqLUZ2QjBkbjNkRFY4YnM0dms4V245aUJCQUQzTEItV1hMZjNva2hmSkdrMWFhRDRELWZuQzlfN3BjNW4yYzFMald3enNmRDRfNHRJSVFMV0taUjFnRDJGXzlCdTF1S21rd1loeUlyUnpmQ0lKQjI5c1VqVUkwbEVhVTRNRHdGc9IBhANBVV95cUxQT29rRTNRWHU2THc3Xzd1N0hVLU1NTVBnenFscHRqRDZ3enJKaWFRV2FFcG52M3JneEN6SEVYMGpEbWJSRzRjeEp2a2lwQUpsV3AzSWlBVWZKTjNtUWxDSnh2Wm5XNWNZRzBTa0VhWHR6SzZYWVhxQXNRbjJyZXktSTU4eUlpdVlpV3FJTjRNd3lNLWpQdlAwbkhmTmN3UWMyNWVtZEdpUGtKTDZxX1pXVzhnYXc5WFBfY3NkUXlYY0NscTA4RVR1NmxRNmg1VjZkZk5GandROTUwbC0wbDRZdFRQcnJ6czNxaEFBcWdEb1VZd1F1aFBXdjE3THdqakh1bVM0Vl9ZOVRFdHVKWV9valdRVlY1NXRnakd5aHdSUnFySXZQWTRYb0h3bDFSVFcyNDNMZ1dLVm9XZl9sUlo1b2EyS2dMQ09kZmFpYUM5cWhPNy1ydHU2WVJ0UWxKb1gwT2JnczJtdE9DS09QYnlhWE9MV0taM2p1bXpwVGNVbGJDV1U4?oc=5",
@@ -123,6 +1020,21 @@
 ],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
+},
+{
+"id": "fc55c48790f5",
+"title": "OpenAI Codex and ChatGPT Desktop Sent Local Code to Servers Despite Privacy Settings",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zMFZBVEppR1BYeUdENGhaZHVoTWY5eXc2alcxWl9PeWVTaldMdE1vQUNYa0JyNzRGUEFQYmEwU3ZPUXRERVV6SzF5Mms5cF82TzdMdEpvUQ?oc=5",
+"source": "Google News – OpenAI",
+"category": "news",
+"published": "2027-01-01T07:49:20+00:00",
+"summary": "",
+"publisher": "OECD AI Policy Observatory",
+"companies": [
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "c8a42495f91a",
@@ -155,6 +1067,21 @@
 "first_seen": "2027-01-01T08:41:48+00:00"
 },
 {
+"id": "885204a15d67",
+"title": "OpenAI Reportedly Raises $15B At $1.25 Trillion Valuation",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWlpPaDI3Nk1pQVBmYlQ0WkVhWmhiYnpESkxWSUFyTjZscm9Ld2xZYmROekZxWmxDV1N3MGc5RUY3aTM3eDNtZ0x1VjIwNjlHQUYyYlhHTzF2NDVwcW1WYllXckhRbmRpRERtaTc1SS1GbE0xX0dzQWhhcllaTXRaZXhqMTV4MnZCTWlLQXpDR1BxNVY3Y0RYTVNYc0JIcFBYZlNpbHNGTnBYRi1IUEEwNnVvZkVSTktRVFdkYmln?oc=5",
+"source": "Google News – AI IPO",
+"category": "market",
+"published": "2027-01-01T07:47:35+00:00",
+"summary": "",
+"publisher": "Stocktwits",
+"companies": [
+"OpenAI"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "57ff3f4e4708",
 "title": "Ai's new frontiers: financial stability, cyber exposure and autonomous intelligence",
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjFXT0tkaUw0WWJMRmRRZnY3QjN5VXpZaFNlV0NqUWpTaG9lVWtHd2ZPX0R1cjVMVlBLVFY5SlhYSTdjZ1dnWmFMYWk0dk91YkZ2QTVVNmhEcnlIUUF4Q0VzV1MtWGthM2dzc2Y3eXE5T3FaTE1xdmFWN0lDZllaTXhEc2t0Wnlmd2pKWWRJMkVscVpSenJVNE9GNkVzZks2aEk4OVdJNjNJR2lubmc?oc=5",
@@ -168,6 +1095,21 @@
 "first_seen": "2027-01-01T08:41:48+00:00"
 },
 {
+"id": "e84a4946dc54",
+"title": "Google and Anthropic targeted in cyber attacks: Why AI model weights, other IP are at risk",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzFhUGZnVmVSZ3NKZ1hpUnJhdllkRnVJLUx5VnhTQVgtRkZtUGZCX1U3cmVBTXNmcU9SQm9JZkNLbEItb2xWdXRPNGF0Q3l6TTVVeGNOdlRvZ01JMzFueEdSR2Y1enhURkFvdGlfcmIzaDFlMlhmRU43d0R5emRZdkdxZ0wwTkM3UmhtMk1DRXVuZktybEF0NTZ3cTZ0RWFCR1NIS2I2a0plcEtyWXY0bU8xZ3hSMHVtOVNaX2lxcXlqZFI0MVRiTTNza1J5aElJbGfSAdgBQVVfeXFMTkJ6bEJWMWZPdFdVMEdxTjhyWUt0Smp2Qlo5cU9QZ2NHdVRBNkJ1YWVwN3NDYjYwYjY4MDF1eTZLV29MbnBObDBSVTBFcElTWjhZdjJENVNsQ1l1NnM3c0dhVDRfdjc3bl9hWHRJdFUycFprR1Fnc1dxX2JnTDhkclJXcGdRcWc3bkp0aXJ5RTJIemZqYnlnM25FeXV4WllJRm5ZOEFNbHlPWmdBX2JCWFR0eXU5ckFDREppU2U1X2RIbF8tT1lQWll0VkpUTS1PMmdEdUplMmY2?oc=5",
+"source": "Google News – Gemini",
+"category": "news",
+"published": "2027-01-01T07:35:00+00:00",
+"summary": "",
+"publisher": "The Indian Express",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "b0b59f9b1403",
 "title": "Will 2027 widen or bridge the AI gap in the education systems? | Hindustan Times",
 "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORWlzc3hGX1NMZC1SVHZNUDg5c0wtZ2JQUWRrQlN6LW45STFvMDlhOTdzRURlWF95RkRZUlNyUlJiVjNXbVZjclJuSmU1c3VTejJUVTZCUWR5UHFHc1cxX1lWXzBvSzE3VktLbUNmTG1naGZYZHp2OGtnRlRsVDdYZU5BWHF6QlhSYVNuaWR5aTNMNUFfWVYxUDM2bWVTenpNVE1Kc3Nqc3JBak9zZEFkaW1pVy16TGJqWXBZRGthcjhVUVBZRDBqRGFGdmtBZzhL0gHWAUFVX3lxTE9nT1Y3elVjWDh5amtEMy1BYkJEVE1BSEpjTmI4YW5oZWcwS2d5WnByVDhtUG04YWtLUncyRjdXeURiY2NVR3RDZnJ6eGVtS2hCakNoVXdVaDhaZHNkTWQwZFJ2QkNOcjVLcWo2bnUtcDB1LVZGUlJKVVh2Y1dRcUV6NFI0ckxJanZRb3VEeGNFbDNseWhNZ2NwM2F3WnUyaDk1dU8yVzNRMmZ6MloyLWZycHpsNURFTWFXQUM4OUhBc21aSlJERnU4eXZvSUFXb0ZpS3BjSWc?oc=5",
@@ -179,6 +1121,22 @@
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
+},
+{
+"id": "32cc0a7aa8e2",
+"title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+"url": "https://github.com/openai/codex/issues/71902",
+"source": "Hacker News",
+"category": "buzz",
+"published": "2027-01-01T07:21:10+00:00",
+"summary": "967 points, 2 comments on Hacker News",
+"discussion": "https://news.ycombinator.com/item?id=51143884",
+"score": 967,
+"companies": [
+"OpenAI"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "8f11b3231ffe",
@@ -439,6 +1397,19 @@
 "first_seen": "2027-01-01T08:41:48+00:00"
 },
 {
+"id": "152d74ae2f0b",
+"title": "India's semiconductor and AI investments gather pace in 2026, focus shifts to execution in 2027",
+"url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWUtTeVY0b25nLVRzUjNFbF93TV9wLTBzZkhGaGVNcFhuWUpha3pWRTRiMzExVnJsS3pVTW00Ulo0bXVsTmZzc2ZTQ3VSU2JmZjd0djhEdjUxNWRacklHcFpUTk53MUZHUkpLdDRBVDEwWVlWbUpvbUhvVXhTVXpJYVlXaU5uNHVmWldrVG02Zi1xNWFQUjA4YjBtbTctTGFjZUoyZVJTaXFhdXQ1Y2hWM1RqUjRyNnVkNG9uSzhFV2lLMFVvYlVuRFZnR3JrUHVZeFFObTdpTUdsNkRFcUtPWVBOY21DbUpreFR0X1JXNUpheVXSAfgBQVVfeXFMTk92SVp0d190N1FfYVVCUEtlalZSTU1hNXd4d1laOHR5NjBqRFVLTlpoZ3U0emtndmtyaU85X2JxbDZ4MDR6ZUdnMG1GX3p5bTR1MFhlcldZWV9hRlUxREVhaXY2bVJjdmdDU2ZvVTk1M29fcm5EeW96ODVjaFRFSWhaYWpvMVFER1BMUHlGU0V3Q1hwWkZZQUVnSGJOZUlvanpWWjEyS3d0amFjbE1JNzhBVzNsOWtMbWlDcFJDbjJHQ2Z6R2hQc0hSNVEwUlF4ZThIZWd4RnlpQ1dtQ0hwaHhOdjEtc2dpbUFvQ205MjZUSkpjS3BQX3I?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2027-01-01T05:30:56+00:00",
+"summary": "",
+"publisher": "ET CIO",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "cf6a2f8fb266",
 "title": "Anthropic promises privacy reset in 2027: What Claude's engineering head Rahul Patil has admitted",
 "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMFpDbFYtYTZxM2tyRDJ6U3BueGJmNGFjOV9jbXZmdmQwZmlmWEJYQ3dSM0QwZm5LUmJzLUxKZjBBTU1aMEVMNDhVeWlyWDdfNXdicjlUajQ2ckJEdEZZQUdBUFU4N1VYNmpvT3JfY2JIVjdobVA1NE0wQ0FOME0xV1dJT2pKd3BUMTgxZGNqUGhSNF9NVnRGNmFVRmVBZnNEZE1hRXJJSktmOE53dDlmQjZWTF9rRHhHeWFQVDBWdTIxeUc4OUhOblhJM1lPcGtVYi0zWlI4SGRGZWJlc0l2c3FYemM0VGNNbzFiQlVCcEbSAfYBQVVfeXFMTVAxR0Y4aVdBaU12eUFEa2dJWmhodmw3aVJyNTgxd3FkNjBMd3FPR1hpT1lha21IXzlzdTVxaGhjSTcyZGlRZEowU2pnWWpXOEw3a0VMdlRQbU1Qa3BZcXdHUVpwLWRaZlZrVnZXQkxkMkYtUm5mZWR6SEdVU25NakFtTGdGS0VjV2hVaG5DMzdPT1FFTktUejVFSHctbVZacGI2NUJtVmtYbHo1d1hwdXdvWGRDSGhKT016QjNINW42MEVwQ2hneDZkdGk2OGZVN2FMOXBhMFVFREo4ZEdyZzUxV21Bc0xPS2pnQzZma0tTeGl2YjFB?oc=5",
@@ -508,6 +1479,21 @@
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
+},
+{
+"id": "b17822f40a40",
+"title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1QxMEJjVVpFOHRFQTRCbHNYUDlENzVzWC1fRlBNS1dEY1d2a2xUMEhzaWJvV3l6b0pmcGo4RVVQY2dLNllxbDB5ZDVKRklXemM3cURxR3haNUpBMU5ENmp1LURURE1HQlh0X3UwZkJjMmNOT0VaZDVNaldOQ0EyRU1WaEhtMzVkZUMtMkswZFhxWmZZNXJkdXlaNlg?oc=5",
+"source": "Google News – Claude",
+"category": "news",
+"published": "2027-01-01T04:53:00+00:00",
+"summary": "",
+"publisher": "Business Insider",
+"companies": [
+"Anthropic"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "e390875eec78",
@@ -745,7 +1731,7 @@
 "published": "2027-01-01T01:20:18+00:00",
 "summary": "163 points, 41 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51141318",
-"score": 163,
+"score": 190,
 "companies": [],
 "unverified": true,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -762,6 +1748,22 @@
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
+},
+{
+"id": "9bc8153c2da5",
+"title": "Anthropic Cuts Off SpaceX After Engineers Caught Using Its AI to Train Grok",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG9qSldnVTZhejFFcmh3V3B0dGpZbzRLdWdjOWRkM2NzbWdjUzVCTXY0THdjNl9GRlZlNkFlZi13eV9BRGdmWS1kYkRVblVnVVRvby05RzNpeEFYME0xaTdEd1pKYzYySWxPYm1aNjBodThIZlNydFhWdUVSdElqaUJsTDJ1a3NZYUFsVHFad1RVd0RDbDA5bmxKZ3MwaDRCOWNWbVltMXU?oc=5",
+"source": "Google News – AI rumours",
+"category": "buzz",
+"published": "2027-01-01T00:38:25+00:00",
+"summary": "",
+"publisher": "SFist",
+"companies": [
+"Anthropic",
+"xAI"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "8c9ad69420fe",
@@ -805,6 +1807,21 @@
 ],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
+},
+{
+"id": "de08505fd9ed",
+"title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVW1GZDV4QjlVUnlpME5EYkpoMkRBSXVlME1WSEVSSGtPV2tXcHozM3pIdm81TGYyeGZVd1R2Y0NVbU5ubTFocS0yNGVadlV2endSMnh2SlBxa0xiY0xST1BZMVlSUFhXaE82YzJMUkkwTTE0RVZxY3BVeXE2MVlTdWI0NGVlNGl6TmZNZEEzM0dIXzFZTjBPdjI2aGcyNnloNy1CWEFuazhvbUZYb2c?oc=5",
+"source": "Google News – AI rumours",
+"category": "buzz",
+"published": "2027-01-01T00:05:00+00:00",
+"summary": "",
+"publisher": "Nasdaq",
+"companies": [
+"NVIDIA"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "6084c743fa19",
@@ -859,7 +1876,7 @@
 "published": "2026-12-31T22:33:02+00:00",
 "summary": "536 points, 389 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51139671",
-"score": 536,
+"score": 881,
 "companies": [],
 "unverified": true,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -888,7 +1905,7 @@
 "published": "2026-12-31T22:05:10+00:00",
 "summary": "187 points, 132 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51139415",
-"score": 187,
+"score": 209,
 "companies": [],
 "unverified": true,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -902,7 +1919,7 @@
 "published": "2026-12-31T22:05:00+00:00",
 "summary": "318 points, 187 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51139409",
-"score": 318,
+"score": 530,
 "companies": [
 "Anthropic"
 ],
@@ -1166,7 +2183,7 @@
 "published": "2026-12-31T19:00:34+00:00",
 "summary": "245 points, 146 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51137223",
-"score": 319,
+"score": 336,
 "companies": [
 "Anthropic"
 ],
@@ -1182,7 +2199,7 @@
 "published": "2026-12-31T19:00:02+00:00",
 "summary": "112 points, 90 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51137210",
-"score": 112,
+"score": 263,
 "companies": [],
 "unverified": true,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -1317,7 +2334,7 @@
 "published": "2026-12-31T18:35:42+00:00",
 "summary": "144 points, 30 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51136885",
-"score": 823,
+"score": 1050,
 "companies": [],
 "unverified": true,
 "first_seen": "2026-12-31T20:38:13+00:00"
@@ -1432,6 +2449,21 @@
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
+},
+{
+"id": "0798f7423e71",
+"title": "Cyberattack leaks code from two Gemini models",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMk5mdzNlaTdXMno2QkZ1Uk12R0lRa2hfOVh6aUxIRWFhdDMtQzg3SUlQTW50Vmh1c25RYy1iZ05Wdm5iU3loZ1I1b2VoeXFzREZvTEpFdTZpRGdOMUpac3NKUS1YWmVXRzc3dE9lcXpuUU9tczkxOGJWNFlnOVdCS1cxRTk1N2hXNVV5VnNvVy1uZGgzak5mY052MDkySUZUMHNvQUJGeGdvWGcwcnJF0gG0AUFVX3lxTE9zUU9QSml5Znk2QlpwSWlIbE1UQkctaS1mc3RidDZYTV80RTd6dDVXRFRwUTU1eXY1dzllRnZUUTFXYVZtSGl2R2lxUW5mOUY3cjl3VFlnQmNId3EyMFpsdWdSLXpqYWFFN0pidHdreko3TW1TdVduQVFNRHp2QXJuQTVKSWhvV2U4WjRQRXNmX2FjMm1ORU1aSVg2Y3MtM1pHNTZiOVB4Mm1uenoyVUo4Tkw5Tw?oc=5",
+"source": "Google News – Gemini",
+"category": "news",
+"published": "2026-12-31T18:21:26+00:00",
+"summary": "",
+"publisher": "ET Entrepreneur",
+"companies": [
+"Google"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "e016e1bdff77",
@@ -1586,6 +2618,22 @@
 "first_seen": "2026-12-31T20:38:13+00:00"
 },
 {
+"id": "79bb373b3226",
+"title": "Anthropic clashes with Musk’s companies SpaceX and Tesla over alleged use of Claude to train Grok",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kSDdkWkl6dEhOZmtDQkxJS1ZwYzVnckxVNEFpVVI4Q0lIY2RuQVVwX3huQjJqUlhiWnE5RFNuQmR3cndnZVZDcXJvLWFzcDcwOU9EZ0Joc0VKeHlTN2JtMFN6WmpsN2RLNnl6Nw?oc=5",
+"source": "Google News – AI rumours",
+"category": "buzz",
+"published": "2026-12-31T17:38:13+00:00",
+"summary": "",
+"publisher": "Ynetnews",
+"companies": [
+"Anthropic",
+"xAI"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "6d0a1a8e5ae8",
 "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
 "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5",
@@ -1612,6 +2660,19 @@
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
+},
+{
+"id": "f05d18593d9a",
+"title": "Nuclear energy boom: AI power demands fuel a new generation of billion-dollar startups",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdUNvVTNQYmQtcXEzcG1WQXBQTGZyNkJ4cUJxbzRSRkVqRFppRkJ4aUZ6d0JmRlYwQ3Q2VFdyeEJTS0E3U3hTUzBIcjU2bnZWMTlOd1FuaWE1S2h0NnFHcDZqWGtDTk5rZ0hYdmtIT3FuQkJQUWtfcDdnVllEYzg2cXBTWk01NHJqaFJENG1OekFERTJFci13VEdlYk84RjcxMlJEZGdrY08ybzFveElEc2s0clF5V1h0My13dk9FVHFiMUU?oc=5",
+"source": "Google News – AI IPO",
+"category": "market",
+"published": "2026-12-31T17:29:00+00:00",
+"summary": "",
+"publisher": "Digital Journal",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "31f734eef9f4",
@@ -1715,6 +2776,19 @@
 "first_seen": "2026-12-31T20:38:13+00:00"
 },
 {
+"id": "6381356b60f7",
+"title": "Giga Energy Raises $465 Million for Modular Data Centers",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MaDUtODlERGVEdHlOa0pzSVhINVlmczZFWk9UNjBTYUw4RzVVUGxGZUxoUzhvUFg0T1FxTVlKUG5kUmhMRzBrN0FrTWhqWlQ1RGRsVy1EZlg?oc=5",
+"source": "Google News – AI funding",
+"category": "market",
+"published": "2026-12-31T16:03:14+00:00",
+"summary": "",
+"publisher": "TOKENPOST",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "c685b6878ea6",
 "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
 "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWF8tVnBzVHI0WlJfQXZ3b1J6cUhBYmIyMEVWTjZJeW9lbk1wNkdteDBhX052c3NVdUpNRzREMC0zSEpKVi1WaXlKRllQZlU1b21sRzlId1RES3UzLUdNM0lWcnlCeXJlMU1mdWd0TUZHbHdZemlTeVhkMXp1N1M4NmdiVmdlM0NyeFJISW1jMWFfV3hBcUE4?oc=5",
@@ -1794,7 +2868,7 @@
 "published": "2026-12-31T15:01:25+00:00",
 "summary": "1112 points, 393 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51133672",
-"score": 1392,
+"score": 1466,
 "companies": [
 "OpenAI"
 ],
@@ -1934,6 +3008,21 @@
 "first_seen": "2026-12-31T20:38:13+00:00"
 },
 {
+"id": "f6569bf7bea8",
+"title": "Google Doubles Gemini Flash API Prices Starting January 1, 2027",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWndoeVJacjYyZXhENmJCUHJha0pxTjNyLWFTeXBROEtzSG4xR1VwU2hxUlVtM2U1ajNIcllJM0FMR2ZlUTljS3hxZUJ0cFllSVRzdFN6em92c0JVNkpuOGdNX1VrU0RqS3dyZ2ZxX2d1ZUUwN1lzS3VTR3dlelh4LXlWdWNMS1J0aUw0c0xlWU9ROG8?oc=5",
+"source": "Google News – Gemini",
+"category": "news",
+"published": "2026-12-31T13:56:49+00:00",
+"summary": "",
+"publisher": "AI Weekly",
+"companies": [
+"Google"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "d6e8ed55000e",
 "title": "Unrequested \"safety\" changes by Claude",
 "url": "https://claude-safety-audit.hambonethewise.workers.dev",
@@ -2068,6 +3157,19 @@
 "first_seen": "2026-12-31T20:38:13+00:00"
 },
 {
+"id": "aa18024300f4",
+"title": "AI in Your Pocket: 5 Ways Artificial Intelligence Is Changing Everyday Life in India",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc3lhUTgySEpWZHFpekh4eHBEMWY3dEVNTFBPWjRaZXM0NG9YVVRjd3lXcmh4eVN6UmtiR3Bid2p6U1ZRcVNnTUhwanV3cUZ3QjNLbi04UFhfVnJNRHhNUDhNN0ROcVRncldneEVqRmdRU01yM3lDblBCbGpXUUlPV0dhSldKU0Z4NWNFOVJwYXdXRlh3X19DOTFxblBqSkxHdUNQR2g3Ylk4Qy02bUlGNkM1VG9obVJfMWlqZlE1VkthRWJGWnlKbw?oc=5",
+"source": "Google News – India AI",
+"category": "news",
+"published": "2026-12-31T12:21:35+00:00",
+"summary": "",
+"publisher": "DD News",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "d1da8a168b51",
 "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
 "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
@@ -2111,6 +3213,21 @@
 ],
 "unverified": false,
 "first_seen": "2026-12-31T20:38:13+00:00"
+},
+{
+"id": "6f344a82e33a",
+"title": "A hacker stole Gemini AI code from Google. What comes next?",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53Vy1zY3ktaXQyVWh5WWh4U1FTYWJMSEVINkQxRnFaSU1HZ3hwemI2N0VORTVxNFNBQVRIeDVHeTMxU1VETWRTb3JPeWdCSk1MTHdMLWcxQlNsWlUzc3VOUm5HdHpyNXB6S3RBT3NjeXNxeGlrOXBFU0UzWGYxU1E?oc=5",
+"source": "Google News – Gemini",
+"category": "news",
+"published": "2026-12-31T12:00:00+00:00",
+"summary": "",
+"publisher": "Yahoo Finance",
+"companies": [
+"Google"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "c6effd7a310e",
@@ -2201,7 +3318,7 @@
 "published": "2026-12-31T11:11:00+00:00",
 "summary": "200 points, 31 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51131263",
-"score": 211,
+"score": 213,
 "companies": [],
 "unverified": true,
 "first_seen": "2026-12-31T20:38:13+00:00"
@@ -2329,6 +3446,19 @@
 "first_seen": "2026-12-31T20:38:13+00:00"
 },
 {
+"id": "9a75bd94e8ef",
+"title": "Agnes-AI/Agnes-3.1-Pro",
+"url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+"source": "Hugging Face trending models",
+"category": "tools",
+"published": "2026-12-31T09:50:00+00:00",
+"summary": "Trending image text to text on Hugging Face, 201 likes, 65 downloads",
+"score": 187,
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "a1eb48b0f7ec",
 "title": "Agnes-AI/Agnes-3.1-Flash",
 "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
@@ -2336,7 +3466,7 @@
 "category": "tools",
 "published": "2026-12-31T09:49:16+00:00",
 "summary": "Trending image text to text on Hugging Face, 224 likes, 0 downloads",
-"score": 212,
+"score": 273,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -2408,7 +3538,7 @@
 "published": "2026-12-31T09:16:33+00:00",
 "summary": "467 points, 474 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51130327",
-"score": 510,
+"score": 529,
 "companies": [],
 "unverified": true,
 "first_seen": "2026-12-31T20:38:13+00:00"
@@ -2485,7 +3615,7 @@
 "published": "2026-12-31T08:50:46+00:00",
 "summary": "1328 points, 1 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51130170",
-"score": 882,
+"score": 953,
 "companies": [
 "Anthropic"
 ],
@@ -2568,7 +3698,7 @@
 "published": "2026-12-31T08:00:01+00:00",
 "summary": "181 points, 96 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51129875",
-"score": 192,
+"score": 194,
 "companies": [],
 "unverified": true,
 "first_seen": "2026-12-31T20:38:13+00:00"
@@ -2597,7 +3727,7 @@
 "published": "2026-12-31T07:55:34+00:00",
 "summary": "191 points, 38 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51129845",
-"score": 211,
+"score": 412,
 "companies": [],
 "unverified": true,
 "first_seen": "2026-12-31T20:38:13+00:00"
@@ -2677,6 +3807,21 @@
 "first_seen": "2026-12-31T08:15:16+00:00"
 },
 {
+"id": "874f7d82f255",
+"title": "Former DeepSeek researcher takes charge of DeepRoute.ai’s next-generation driving models",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMlgwTnNaTnJJQ25uSDhhTTF2NmtuLUdLT2VzSEJkM0NTcHBhTE0tdE5BTV9POUwzNUg4eGI2S2p1S1Zsekk4OEQ0RVpmUk5ESGZ6OEJCQnhVSUcwZmI1SlplcmNBRkpTQjZkbXBMNnphYW55R2RWTWd1X21KenFtY1FVWFh2UDJKUWp2VnZ4cjBMU2NjcmRlNVRCMXFtWkZ5RV9aY1NpdE9mT09zWFFRbGc1VTF4UnhLUklDMQ?oc=5",
+"source": "Google News – AI rumours",
+"category": "buzz",
+"published": "2026-12-31T07:04:35+00:00",
+"summary": "",
+"publisher": "TechNode",
+"companies": [
+"DeepSeek"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "b051788aac22",
 "title": "Anthropic thwarts cyber intrusions as Google’s Gemini code breach puts AI security under scrutiny",
 "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmNfdVlsR3BPSy1rNV96RkNLYVRlQzI0bjltelhpOGRoQUI2cnN2dTdfUVFKTVNEZGoza011UVpqREVVdGVWZnZrVVBlWkNzQTJ0ekJZVDNkWEx2ejV3VzR4S1FyY3NNc0VuQnNqY1FidDg3UE9rWU8tSzFmczFjNmRPT1JnWEV3SjgtYVlSRzNPNkJYSHVQYnRzYnBRXzdJaThabUxKSy02SjlEUE8yb24tN0lBRjh1YjNfa25PRHE5UdIBxwFBVV95cUxQdGFJVjhOVVFNVm03YUxIZG1WbmszeklmcWYwdmFyS1EzcXNHbGR0dDJXd2ZiOUl0TnNpTVMxT1lhZW9rb2lOY3NkcGZqMVY5WXRuSGdiWHAySk5ibmVXVUFkNDdRbW1TVktMQ0UzblhRREsyZnhIWnlJaDV4cEpUaTI5X0xFQzFreThDcmptX0lrbl9ZS1dZQTQ4Uml4XzNuU3A2YUtleTVtV3ZyZXVUTlAyOGdqWXZxcUQ2blp3M2tFNHhKeE1Z?oc=5",
@@ -2719,6 +3864,22 @@
 ],
 "unverified": false,
 "first_seen": "2026-12-31T08:15:16+00:00"
+},
+{
+"id": "c52cae4f09b2",
+"title": "Newsmakers, 2026: Anthropic leapfrogged OpenAI, then faced the public markets",
+"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX1RWSmw3ZHlQc0FWWllGbkFJMVhzZEV1Y2lob2FoeUxvVnZxQXhyLWp0U0tic1pjUlBRUVpkTEVNbHYzNFp5YnhsNnFtd3lDb2FraHp5OXp5UzUyMi1tNDBnVjBzSlVrUmN4MWpWcFZwMmVSRUhhSnB5bV9PVkNLdUhySzFKZk1YenFPaUFrSS1DU1ZsRXIwYnRGSXdycWMyVHloWTFEQzZaMmlkWjA5a1lHUVNDLUY5UVFLR3N0UERkMDBKWXBzNHpvUHJqSWw5WW8wcDFsMjVJd2Q2OVo3dkRpTXN0WlNxTjdQYXhR0gHzAUFVX3lxTE5OQUNqVFY3WFcxaTlDYURlUEdaTW1Kc3pjZU5CdHBvUTg1WG1jN1V1S2pTNGZvSlZHaDhyTGoyeldGTFlQZ2pMRGxvWVBteXd4by15WUJmdjcxTWRrX0FPRDV1M2lnUW9sc1ltQW45Y3AtWlVqRjVtd2pYZjFYSVh0YXBpTzRONk5zb2VORy1QVGpQbVF5Mm0yblh4TWxMdV8yS2ZwT05RSUdvbDFicV9ENV9sLXJqNlo5V2lOTkowdUtZMFItM05kVGxyNXBIWllNTGthTUZKR09LZlUyWlE2N3BuNkpTLVRrdkFxS2pLQ3k3TQ?oc=5",
+"source": "Google News – AI IPO",
+"category": "market",
+"published": "2026-12-31T06:48:45+00:00",
+"summary": "",
+"publisher": "The Economic Times",
+"companies": [
+"Anthropic",
+"OpenAI"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "aee4a559a4f2",
@@ -2780,6 +3941,19 @@
 "first_seen": "2026-12-31T08:15:16+00:00"
 },
 {
+"id": "9cb27d6dfdc4",
+"title": "Domyn Reportedly Makes Late AI Gigafactory Bid",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMWJOQnhLa2ZQOTJiWlNSLXBqbzZLSDZDN1hBQndtNWJtV2Z3UzdNTDhlOG9fRVBRb2tSYkRtZm55M29UVEZNa2VaMTNWeExzYzhpVmZlZnhSdDRsUnNQZ1Uyak1tdzBodWtxNGNHa0Z5eVFEcU5xN2RNbENKbmtXUUJ3?oc=5",
+"source": "Google News – AI rumours",
+"category": "buzz",
+"published": "2026-12-31T06:31:54+00:00",
+"summary": "",
+"publisher": "remio",
+"companies": [],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "fbeaae2f96a7",
 "title": "Going into 2027, India plans to hold tech giants accountable for algorithmic harms and deepfakes",
 "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTHBTbWpRTFJnWXhuWHlHNUlnX0F4Q0hvaTFHT1VTWkRuc1AxclFuNFA5SUdKUlJmNzRuRTlwZjBDNFAtemhaeGVHM1BYa2ZuN0VLcThlempYTWIwa0xMYVRzM3ZEWEd2eWZRbnotNHduN0hXQkVLMGNFWWNVLUVuM3FjU0tILVZxcnpvUtIBkgFBVV95cUxPOTVadW90WThJMkFCZkxGc1RsQVBBMkRLaDVETlhNazkxNXJXOHBSY0JIZHdHU2E3SmQ1STZQWURRMmk3M0ZFdXVVR1dfRUdIRFpnZGNvNHJlaS1mZjJpdWR0Sk5IR1JDTlc3T0M2WlkzUUZob3ljcGVnajVyaHJxS0RlN0ZPOWZMbl80RW84dFA4UQ?oc=5",
@@ -2832,6 +4006,21 @@
 "first_seen": "2026-12-31T08:15:16+00:00"
 },
 {
+"id": "7fc95d80a436",
+"title": "Code of Google Gemini AI models stolen in cyberattack | NHK WORLD-JAPAN News",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfeTJydnd4WDNsOEVoaEtUaHFXMF9UNXlnd2RmdUthZG5GdlJhYlR0MllaUjZLaEh5V3pZNWoybEFtajJGRlpDQ2hOQ0VBVXdabm5pR0tkakkxcldZSTltSUZqWQ?oc=5",
+"source": "Google News – Gemini",
+"category": "news",
+"published": "2026-12-31T06:11:12+00:00",
+"summary": "",
+"publisher": "NHKニュース",
+"companies": [
+"Google"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "489bf7d77d5f",
 "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
 "url": "https://www.hallattorneys.com/dockets/anthropic",
@@ -2840,7 +4029,7 @@
 "published": "2026-12-31T05:56:02+00:00",
 "summary": "170 points, 42 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51129158",
-"score": 205,
+"score": 206,
 "companies": [
 "Anthropic"
 ],
@@ -3076,7 +4265,7 @@
 "published": "2026-12-31T04:22:03+00:00",
 "summary": "250 points, 36 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51128612",
-"score": 284,
+"score": 287,
 "companies": [
 "Anthropic"
 ],
@@ -3098,6 +4287,19 @@
 ],
 "unverified": false,
 "first_seen": "2026-12-31T08:15:16+00:00"
+},
+{
+"id": "d83d5e840a6b",
+"title": "📱 How did a kids' phone vendor leak call logs?",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHljakhsa29aYTc1VVk1RlNCTmlrcXpobTcwN3BDbDd4d3cta29nbk9WNGdVN3BBbDFfQ05NaWRHQUNDSGRDM2ptUkpVc0tvckEwWkhBWEh2b0FfTkJ6Uno5OGZ5TndzeEhMOXIydWpZNDhOUzJZM2tXeFYtV0ROMDM4V2Nuc005RUlBcmFCZ0pNQlNPR2hV?oc=5",
+"source": "Google News – AI rumours",
+"category": "buzz",
+"published": "2026-12-31T03:50:35+00:00",
+"summary": "",
+"publisher": "Buttondown",
+"companies": [],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "ea558b141bd9",
@@ -3199,6 +4401,19 @@
 "first_seen": "2026-12-31T08:15:16+00:00"
 },
 {
+"id": "efb187775681",
+"title": "Indian startups see steady funding of USD 12 billion, add 13 unicorns in 2026",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS2s4a2VSblptbXhWOThXYnY3QmZnSHZNYXF3MGtNYzBiMTFhZFhib0NxRmJIeGdlUFJINGxyVjF2ZDA3eXdNbjJMTF9qcE1fQjZ1dnVjV2FfVFZnaXhCUFpjLWRnalZuS3Fkc19FVjNRRHNkVzBOVGN6dWdaUy1NSVZVSExUdDlFTTUxeVhESGlsNkFiMVVydTJQTF9HRzdvRlJIc1JEQUJfSGVnWEFrTGh2aWFHeVBBV2lTWFRCWkRScVlXSHA5TXU4N1lvRWRMYTJlVGx6TUZhczVK0gHiAUFVX3lxTFBGOHd5N3BiSmNOWnRuQXFQVDB2RGYyVHJoTWFMVjdXcFVJTHhzQmY3Rk12RVk1ZXY4OW80R1llZ3ppVjhyRzRLUmRPcjI1ZE1CZ0hfNmhVcWNWQlg3WDVPYUxpcUd0enliaUNUcFRsS3dibjlUVlhwT2F3RmxFNE9vYVhhTXhQVUpPTHJEVHFUTTRfUHRITFJBeVpYajVocHVPS001MkkzaWNWa3BxZ05YMzFCdHYxMDFWdEJtRjlId2h3dlc4X3RBeTM3NVMzM0lkMTBNM20xZVBYU1ZQbDZDa0E?oc=5",
+"source": "Google News – AI funding",
+"category": "market",
+"published": "2026-12-31T03:25:32+00:00",
+"summary": "",
+"publisher": "ET CIO",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "128e63b28d32",
 "title": "From Serving to Cleaning, Pudu Raises $150M at a $2B+ Valuation",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoTzRONHhYclpFRHRiWnppa3hvbGxIaGhTSFd0UThkMWtDYk5WWTV6Qld0eXNiejAwOEhfR3REUkRzOGlqaWhpVGsyaHBHM3Z0cFg0?oc=5",
@@ -3275,7 +4490,7 @@
 "category": "tools",
 "published": "2026-12-31T02:52:44+00:00",
 "summary": "Trending text generation on Hugging Face, 267 likes, 0 downloads",
-"score": 255,
+"score": 347,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -3365,6 +4580,19 @@
 "first_seen": "2026-12-31T08:15:16+00:00"
 },
 {
+"id": "29a3b498940d",
+"title": "Chilean AI company Kauel raises US$28 million, doubles its valuation and sets sights on unicorn status",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaDJqRDFnbWhNQmdnZzFDZVVXMkx1NVlmcXpQNFpSVmJNUDIzV0VMM2FNOTNYR0ltZlE1bENoQVJhOGRQSVUtd1laY3pwVTY0LTl2Q1l3XzlxTXBKMmR1cW1pMzllcjM4bGEzbHZldC1WbGpQazdaUUZiS0FwaGEzUUZlNnJCQ0VPTlJvdFpJeGUzeWt1ZW1Yd3FTV01NZkx1MWdF?oc=5",
+"source": "Google News – AI funding",
+"category": "market",
+"published": "2026-12-31T00:10:50+00:00",
+"summary": "",
+"publisher": "EntrepreNerd",
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "a131982979b8",
 "title": "ChatGPT Desktop Uploads Local Code? What Is Verified",
 "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMVdFdmZ6N0hjeGxLWnZ2SHRibUZCbWRxUmRWZ1NFbHBTdlZGWGQ2UUVHVS1ZcUpTZkE2ZXREeFdTOVIwZHBSUlZjZGZDUFBqOXVYZ3AzbWdfemxCSjlJSGk3RUZ6N1M1UTBJYUZwRFdMVHJPdEltZXkweVhtVHFlb3hkdm5sT3FOamxaZE9pWTlXRW1SclN2cjJIbHhWamdFNmxVYjV1N0RPQTlDSHNZSk1obDF3ZXBpV01YOXAyeTRhYzlvaEZyb2tWNXo?oc=5",
@@ -3423,6 +4651,21 @@
 "first_seen": "2026-12-31T08:15:16+00:00"
 },
 {
+"id": "b94ceef3245a",
+"title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObjVnNmhURmpybWQzWVhOZmdUcEJqLVNQNm9tSjJERC1GUVc5cXZIZ3RvVk5KTnZXbGpvVUNRcFlYRFcxbktfd0dESGppaWJMOENMSjVGY3JtTFRNZncwRXZ0NTFnNGNFWkUzN285eVRxYzRsVFBYOFFBaHlrLVl4YXQyY25QMDlBNWtSWnFwLTRfVUVGb2sxTWZKSHllUFZBU0pfTGpSX1ROYWdfZFcwbThnUXVjR2ZaajRVMVE4NU15MFJ3VDdVZEZYWnh3SWpvQkhZYVBBSFpNUTA4dUd5cjVwWjlDZw?oc=5",
+"source": "Google News – AI rumours",
+"category": "buzz",
+"published": "2026-12-30T23:09:28+00:00",
+"summary": "",
+"publisher": "TradingView",
+"companies": [
+"OpenAI"
+],
+"unverified": true,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "5ac96772462a",
 "title": "SpaceX Engineer's Unauthorized Use of Anthropic Model Leads to Suspension; AI Sustainability Concerns Mount as All Four Major US Indices Fall",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50WEJoVzFoOV9UV1ZjR0phMDFHa21qNnlqZlZaaGdIaHVXZFZFMmlfdThuSDZBSlFRenpvMEtMMkdPRl9pMElETU9BNm5GcVV4T3pkYloyNDVUcGtJTXd3cGNOalRmQVNFalptUjc5dU9QQ05SQ0E?oc=5",
@@ -3452,6 +4695,21 @@
 ],
 "unverified": false,
 "first_seen": "2026-12-31T08:15:16+00:00"
+},
+{
+"id": "70d08e871593",
+"title": "A hacker stole Google’s Gemini 4 AI code on Christmas",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUZnVvVjV3OWo2dFZFYm1EclItNnBRNTVOaFFEOWdxSWoyVnZrWE9SMFBPYWtwWHhLS0tYT0lOM0VlR0hrb3pyUmsxZ1RFRThuUnZMdUQ1aDBoRUUyQjQ4QnBMOUlHTTZJ?oc=5",
+"source": "Google News – Gemini",
+"category": "news",
+"published": "2026-12-30T22:42:12+00:00",
+"summary": "",
+"publisher": "Fast Company",
+"companies": [
+"Google"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "2251192c18c0",
@@ -3493,7 +4751,7 @@
 "published": "2026-12-30T22:09:49+00:00",
 "summary": "161 points, 48 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51125212",
-"score": 199,
+"score": 202,
 "companies": [],
 "unverified": true,
 "first_seen": "2026-12-31T08:15:16+00:00"
@@ -3512,6 +4770,21 @@
 ],
 "unverified": false,
 "first_seen": "2026-12-31T08:15:16+00:00"
+},
+{
+"id": "342d478999bb",
+"title": "Google discloses Christmas theft of Gemini 4 code",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVmYzSkpzdkdURThLVTFsZXYyQ2ttaXFWczI5cHhvNlRTVlEzUFEzbDRac3h4aEVLeGVmUlM3SVdJVDl0VHJFczdPWXNMUzg3dG9kREU0SnJ4aG5WUVRleEpFQTFYbzNUdjFkdTc3bVQ4cC1xNGc?oc=5",
+"source": "Google News – Gemini",
+"category": "news",
+"published": "2026-12-30T22:03:32+00:00",
+"summary": "",
+"publisher": "The Rundown AI",
+"companies": [
+"Google"
+],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "ce5092412c33",
@@ -3785,6 +5058,45 @@
 "first_seen": "2026-12-30T20:21:54+00:00"
 },
 {
+"id": "a445a69c7dd3",
+"title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+"url": "https://huggingface.co/papers/2612.51119",
+"source": "Hugging Face daily papers",
+"category": "research",
+"published": "2026-12-30T19:00:00+00:00",
+"summary": "RoboITT improves vision-language-action policies by replaying failed trials with proactive and reactive takeovers, training on masked action and defect segments to increase success in simulated and physical tasks.",
+"score": 20,
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "b36c773d4143",
+"title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+"url": "https://huggingface.co/papers/2612.49973",
+"source": "Hugging Face daily papers",
+"category": "research",
+"published": "2026-12-30T19:00:00+00:00",
+"summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation…",
+"score": 2,
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "6323401a8dbe",
+"title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+"url": "https://huggingface.co/papers/2612.50249",
+"source": "Hugging Face daily papers",
+"category": "research",
+"published": "2026-12-30T19:00:00+00:00",
+"summary": "An LLM-guided framework discovers classical-operator segmentation algorithms that match or outperform deep networks on medical images while being transparent and lightweight.",
+"score": 2,
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "943c3227d96c",
 "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
 "url": "https://huggingface.co/papers/2612.51192",
@@ -3792,7 +5104,7 @@
 "category": "research",
 "published": "2026-12-30T19:00:00+00:00",
 "summary": "A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen tasks without extra action demonstrations.",
-"score": 23,
+"score": 31,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -4411,7 +5723,7 @@
 "category": "tools",
 "published": "2026-12-30T17:21:59+00:00",
 "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. (1,331 stars)",
-"score": 4368,
+"score": 5127,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-30T20:21:54+00:00"
@@ -4542,7 +5854,7 @@
 "published": "2026-12-30T16:34:35+00:00",
 "summary": "197 points, 61 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51120843",
-"score": 1109,
+"score": 1145,
 "companies": [],
 "unverified": true,
 "first_seen": "2026-12-30T20:21:54+00:00"
@@ -6730,6 +8042,19 @@
 "first_seen": "2026-12-30T08:13:10+00:00"
 },
 {
+"id": "80b73ea22ac9",
+"title": "pewdsiepie/Ajax-9B-GGUF",
+"url": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF",
+"source": "Hugging Face trending models",
+"category": "tools",
+"published": "2026-12-29T20:47:17+00:00",
+"summary": "Trending model on Hugging Face, 242 likes, 574 downloads",
+"score": 194,
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "ef66efe2cc6d",
 "title": "Trust in Claude Is Eroding",
 "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
@@ -6878,6 +8203,32 @@
 "first_seen": "2026-12-30T08:13:10+00:00"
 },
 {
+"id": "beab61504d73",
+"title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+"url": "https://huggingface.co/papers/2612.47860",
+"source": "Hugging Face daily papers",
+"category": "research",
+"published": "2026-12-29T19:00:00+00:00",
+"summary": "HiBlock learns to select block sizes through hierarchical policy optimization with Group Relative Policy Optimization, improving diffusion large language models’ cross-domain generalization.",
+"score": 3,
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
+"id": "df16623ce282",
+"title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+"url": "https://huggingface.co/papers/2609.37656",
+"source": "Hugging Face daily papers",
+"category": "research",
+"published": "2026-12-29T19:00:00+00:00",
+"summary": "VTrace is a multimodal token-attribution framework that traces all forward reasoning paths and calibrates image-text attribution scores to more faithfully rank input tokens in large vision-language models.",
+"score": 2,
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "a280e0ca9176",
 "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
 "url": "https://huggingface.co/papers/2612.47935",
@@ -6885,7 +8236,7 @@
 "category": "research",
 "published": "2026-12-29T19:00:00+00:00",
 "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1)…",
-"score": 10,
+"score": 13,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -6898,7 +8249,7 @@
 "category": "research",
 "published": "2026-12-29T19:00:00+00:00",
 "summary": "A historical regularization method that randomly resamples masks per denoising step and applies unbiased dropout to historical values improves long-horizon autoregressive video generation by making models robust to incomplete history and enabling faster inference.",
-"score": 6,
+"score": 8,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -6911,7 +8262,7 @@
 "category": "research",
 "published": "2026-12-29T19:00:00+00:00",
 "summary": "UniPR expresses omni-modal content as a shared executable program with declarative and realization layers, enabling training-free understanding and generation to remain semantically aligned across modalities, turns, inputs, and time.",
-"score": 5,
+"score": 8,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -6924,7 +8275,7 @@
 "category": "research",
 "published": "2026-12-29T19:00:00+00:00",
 "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a…",
-"score": 4,
+"score": 5,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -6937,7 +8288,7 @@
 "category": "research",
 "published": "2026-12-29T19:00:00+00:00",
 "summary": "A survey compares speech, audio-visual, and embodied data for pretraining and mid-training by examining what each sample retains, what the model predicts, and how targets can be verified, thereby informing evaluation splits, redistribution terms, and training exposure…",
-"score": 4,
+"score": 5,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -8029,7 +9380,7 @@
 "published": "2026-12-29T15:45:09+00:00",
 "summary": "342 points, 92 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51105330",
-"score": 457,
+"score": 466,
 "companies": [
 "Google",
 "Mistral"
@@ -9075,7 +10426,7 @@
 "category": "tools",
 "published": "2026-12-29T09:47:29+00:00",
 "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. (2,062 stars)",
-"score": 2164,
+"score": 2172,
 "companies": [
 "Anthropic",
 "OpenAI"
@@ -10721,7 +12072,7 @@
 "category": "tools",
 "published": "2026-12-28T20:59:58+00:00",
 "summary": "Endless honeypot maze for AI attack agents (615 stars)",
-"score": 1580,
+"score": 2185,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-30T20:21:54+00:00"
@@ -10992,6 +12343,19 @@
 "first_seen": "2026-12-28T23:28:10+00:00"
 },
 {
+"id": "4dd6e534a7b4",
+"title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+"url": "https://huggingface.co/papers/2612.47348",
+"source": "Hugging Face daily papers",
+"category": "research",
+"published": "2026-12-28T19:00:00+00:00",
+"summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same…",
+"score": 3,
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
+},
+{
 "id": "50aac09a6721",
 "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
 "url": "https://huggingface.co/papers/2612.44359",
@@ -10999,7 +12363,7 @@
 "category": "research",
 "published": "2026-12-28T19:00:00+00:00",
 "summary": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction.",
-"score": 12,
+"score": 21,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -11012,7 +12376,7 @@
 "category": "research",
 "published": "2026-12-28T19:00:00+00:00",
 "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal…",
-"score": 4,
+"score": 5,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -13387,7 +14751,7 @@
 "category": "tools",
 "published": "2026-12-28T07:14:29+00:00",
 "summary": "Trending any to any on Hugging Face, 209 likes, 43 downloads",
-"score": 828,
+"score": 880,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-29T20:54:31+00:00"
@@ -13926,7 +15290,7 @@
 "category": "tools",
 "published": "2026-12-28T01:36:24+00:00",
 "summary": "Trending zero shot classification on Hugging Face, 270 likes, 1,191 downloads",
-"score": 174,
+"score": 193,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -18105,7 +19469,7 @@
 "category": "tools",
 "published": "2026-12-26T08:00:49+00:00",
 "summary": "Ampere-first LLM inference engine. (379 stars)",
-"score": 480,
+"score": 515,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-29T20:54:31+00:00"
@@ -18176,7 +19540,7 @@
 "category": "tools",
 "published": "2026-12-26T07:11:59+00:00",
 "summary": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser (502 stars)",
-"score": 502,
+"score": 555,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -20657,7 +22021,7 @@
 "category": "tools",
 "published": "2026-12-25T09:04:29+00:00",
 "summary": "Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support. (429 stars)",
-"score": 517,
+"score": 530,
 "companies": [
 "OpenAI",
 "DeepSeek"
@@ -23015,7 +24379,7 @@
 "category": "tools",
 "published": "2026-12-24T12:38:00+00:00",
 "summary": "Trending image text to text on Hugging Face, 216 likes, 325,572 downloads",
-"score": 203,
+"score": 182,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-26T18:15:21+00:00"
@@ -23562,7 +24926,7 @@
 "category": "tools",
 "published": "2026-12-24T07:45:33+00:00",
 "summary": "Trending audio to audio on Hugging Face, 320 likes, 0 downloads",
-"score": 292,
+"score": 322,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-31T08:15:16+00:00"
@@ -23755,7 +25119,7 @@
 "category": "tools",
 "published": "2026-12-24T06:30:25+00:00",
 "summary": "Trending image text to text on Hugging Face, 247 likes, 0 downloads",
-"score": 457,
+"score": 318,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-26T07:33:53+00:00"
@@ -24117,7 +25481,7 @@
 "category": "tools",
 "published": "2026-12-24T03:18:41+00:00",
 "summary": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊 (376 stars)",
-"score": 705,
+"score": 752,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-30T08:13:10+00:00"
@@ -24491,7 +25855,7 @@
 "category": "tools",
 "published": "2026-12-23T23:44:10+00:00",
 "summary": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS. (386 stars)",
-"score": 494,
+"score": 495,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-25T19:24:19+00:00"
@@ -24621,7 +25985,7 @@
 "category": "tools",
 "published": "2026-12-23T22:15:33+00:00",
 "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 (548 stars)",
-"score": 976,
+"score": 978,
 "companies": [
 "DeepSeek"
 ],
@@ -24922,6 +26286,19 @@
 ],
 "unverified": true,
 "first_seen": "2026-12-25T07:52:04+00:00"
+},
+{
+"id": "fc86a7050e8f",
+"title": "In Search of Lost Consistency in Dataset Distillation",
+"url": "https://huggingface.co/papers/2612.43762",
+"source": "Hugging Face daily papers",
+"category": "research",
+"published": "2026-12-23T19:00:00+00:00",
+"summary": "Dataset distillation can reduce training costs but only partially replaces full datasets, while distilled data rank hyperparameters more reliably than architectures, motivating a testbed and evaluation protocol that report consistency alongside accuracy.",
+"score": 3,
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "728f5f6fe7e9",
@@ -26041,7 +27418,7 @@
 "published": "2026-12-23T14:42:01+00:00",
 "summary": "300 points, 61 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=51023701",
-"score": 382,
+"score": 361,
 "companies": [],
 "unverified": true,
 "first_seen": "2026-12-23T19:40:10+00:00"
@@ -26148,7 +27525,7 @@
 "category": "tools",
 "published": "2026-12-23T13:48:21+00:00",
 "summary": "Trending text generation on Hugging Face, 205 likes, 802 downloads",
-"score": 533,
+"score": 477,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-24T19:37:12+00:00"
@@ -27274,7 +28651,7 @@
 "category": "tools",
 "published": "2026-12-23T07:22:47+00:00",
 "summary": "Name a thing, get an interactive cutaway of how it works. An agent skill. (396 stars)",
-"score": 396,
+"score": 413,
 "companies": [],
 "unverified": false,
 "first_seen": "2027-01-01T08:41:48+00:00"
@@ -28302,7 +29679,7 @@
 "category": "tools",
 "published": "2026-12-22T23:17:36+00:00",
 "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM (472 stars)",
-"score": 1167,
+"score": 1173,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-24T07:39:37+00:00"
@@ -28723,6 +30100,19 @@
 ],
 "unverified": false,
 "first_seen": "2026-12-22T19:58:49+00:00"
+},
+{
+"id": "19ea3914a63f",
+"title": "MetaEnv: Learning to Build an Agent-Native World",
+"url": "https://huggingface.co/papers/2612.39189",
+"source": "Hugging Face daily papers",
+"category": "research",
+"published": "2026-12-22T19:00:00+00:00",
+"summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a…",
+"score": 8,
+"companies": [],
+"unverified": false,
+"first_seen": "2027-01-01T20:57:37+00:00"
 },
 {
 "id": "8c855a7f8b0d",
@@ -29560,7 +30950,7 @@
 "category": "tools",
 "published": "2026-12-22T17:31:02+00:00",
 "summary": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。 (340 stars)",
-"score": 693,
+"score": 694,
 "companies": [
 "Anthropic",
 "OpenAI",
@@ -29715,7 +31105,7 @@
 "category": "tools",
 "published": "2026-12-22T16:14:25+00:00",
 "summary": "Trending text generation on Hugging Face, 292 likes, 26,381 downloads",
-"score": 242,
+"score": 231,
 "companies": [
 "NVIDIA"
 ],
@@ -30422,7 +31812,7 @@
 "category": "tools",
 "published": "2026-12-22T11:17:45+00:00",
 "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP. (378 stars)",
-"score": 818,
+"score": 819,
 "companies": [
 "OpenAI",
 "Meta"
@@ -31000,7 +32390,7 @@
 "category": "tools",
 "published": "2026-12-22T07:46:55+00:00",
 "summary": "Trending image text to text on Hugging Face, 357 likes, 198,772 downloads",
-"score": 207,
+"score": 220,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-31T08:15:16+00:00"
@@ -31701,7 +33091,7 @@
 "category": "tools",
 "published": "2026-12-22T03:59:04+00:00",
 "summary": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer. (381 stars)",
-"score": 381,
+"score": 389,
 "companies": [
 "Alibaba"
 ],
@@ -35436,7 +36826,7 @@
 "category": "tools",
 "published": "2026-12-21T09:14:37+00:00",
 "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful. (920 stars)",
-"score": 2219,
+"score": 2340,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-26T07:33:53+00:00"
@@ -38297,7 +39687,7 @@
 "category": "tools",
 "published": "2026-12-20T13:19:50+00:00",
 "summary": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice (349 stars)",
-"score": 497,
+"score": 514,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-27T07:32:15+00:00"
@@ -38371,7 +39761,7 @@
 "category": "tools",
 "published": "2026-12-20T12:23:43+00:00",
 "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. (460…",
-"score": 2194,
+"score": 2250,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-23T19:40:10+00:00"
@@ -38631,7 +40021,7 @@
 "category": "tools",
 "published": "2026-12-20T10:55:29+00:00",
 "summary": "Trending text to video on Hugging Face, 375 likes, 0 downloads",
-"score": 552,
+"score": 576,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-29T08:38:25+00:00"
@@ -38689,7 +40079,7 @@
 "category": "tools",
 "published": "2026-12-20T10:29:22+00:00",
 "summary": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts (1,842 stars)",
-"score": 2046,
+"score": 2044,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-27T18:32:55+00:00"
@@ -39688,7 +41078,7 @@
 "category": "tools",
 "published": "2026-12-19T21:14:14+00:00",
 "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP (430 stars)",
-"score": 1844,
+"score": 1846,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-20T17:53:06+00:00"
@@ -45174,7 +46564,7 @@
 "category": "tools",
 "published": "2026-12-18T05:31:50+00:00",
 "summary": "Trending text generation on Hugging Face, 285 likes, 1,392 downloads",
-"score": 218,
+"score": 194,
 "companies": [
 "NVIDIA"
 ],
@@ -49584,7 +50974,7 @@
 "category": "tools",
 "published": "2026-12-17T03:48:21+00:00",
 "summary": "Trending automatic speech recognition on Hugging Face, 316 likes, 0 downloads",
-"score": 3149,
+"score": 3389,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-27T07:32:15+00:00"
@@ -52368,7 +53758,7 @@
 "category": "tools",
 "published": "2026-12-16T13:29:19+00:00",
 "summary": "Trending model on Hugging Face, 311 likes, 0 downloads",
-"score": 386,
+"score": 373,
 "companies": [
 "Mistral"
 ],
@@ -55761,7 +57151,7 @@
 "category": "tools",
 "published": "2026-12-15T14:57:55+00:00",
 "summary": "Trending text to speech on Hugging Face, 279 likes, 5,655 downloads",
-"score": 499,
+"score": 501,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-26T07:33:53+00:00"
@@ -59842,7 +61232,7 @@
 "published": "2026-12-14T12:06:02+00:00",
 "summary": "79 points, 18 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=50888693",
-"score": 363,
+"score": 361,
 "companies": [
 "DeepSeek"
 ],
@@ -67698,7 +69088,7 @@
 "category": "tools",
 "published": "2026-12-10T21:32:05+00:00",
 "summary": "Trending image text to text on Hugging Face, 391 likes, 3 downloads",
-"score": 481,
+"score": 445,
 "companies": [],
 "unverified": false,
 "first_seen": "2026-12-19T06:41:10+00:00"
@@ -89554,7 +90944,7 @@
 "category": "tools",
 "published": "2026-12-04T06:23:33+00:00",
 "summary": "Trending image text to text on Hugging Face, 401 likes, 63,594 downloads",
-"score": 230.99999999999997,
+"score": 226.1,
 "companies": [
 "Alibaba"
 ],
@@ -89899,7 +91289,7 @@
 "published": "2026-12-04T02:12:12+00:00",
 "summary": "803 points, 183 comments on Hacker News",
 "discussion": "https://news.ycombinator.com/item?id=50755448",
-"score": 598,
+"score": 614,
 "companies": [
 "Alibaba"
 ],
@@ -93108,7 +94498,7 @@
 "category": "tools",
 "published": "2026-12-03T04:11:31+00:00",
 "summary": "Trending image text to text on Hugging Face, 954 likes, 0 downloads",
-"score": 426,
+"score": 448,
 "companies": [
 "Alibaba"
 ],
@@ -93630,1992 +95020,6 @@
 "Google"
 ],
 "unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "5ad29be65e8d",
-"title": "Finding logic bugs without general-purpose bug oracles",
-"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aVWFYbVJrZ3FjcUFkNUNLR2p5aFB1S01TS0NKN1BmN3hJa2NvaDM1WlVWbTg2S0pBVUd1cmw0MUxsQ2tBTUswaWdsZElMU29zN3AxbUVLT1NEWDNNTGgyTlA1OA?oc=5",
-"source": "Google News – Claude",
-"category": "news",
-"published": "2026-12-02T20:52:56+00:00",
-"summary": "",
-"publisher": "Anthropic",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "de332f513811",
-"title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-"url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-"source": "TechCrunch AI",
-"category": "news",
-"published": "2026-12-02T20:46:53+00:00",
-"summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-"companies": [
-"NVIDIA"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "3d652d329074",
-"title": "OpenAI expands its Dots agents to ChatGPT Plus users worldwide - GSMArena.com news",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVlIeTgxaVFvNUhIMXY1Y3NiSXdEazVHUmRUUTJlUWdya0JleFN3aTF4cUE4Q3RyRTlpcVRXLW1wVWszZmNXaW5LaVBUbU9TbjhzYW5yUFR1cGNGb05RQXdjSGs5eGdDN0pOc3I3SmFWUTlMMkJoWDZTcmpKYUlYanNvVkpVVU9Bb041MlJ1Tk5PZmRRak1zSUc0U0o2VG83VXhDWtIBoAFBVV95cUxQY0RiNEV5alZMTnh4NFVmR2ZOcy1OWlJhczR2bV94bERDUnRuaWd0Mkd6TTZQT3hNbzZOdjVlblZid1BxcVJpeDhiczE5ZGFtLUtCVzhnU1Z6SE42VkN4Y21uZUc5U25yRmY3dDFjZGN5ZUxtMW1oY2FNMnQxVTZBLTlhWS0tSFJRNUNMYTF6ZDVSU0Vta2Y5UEp1UjZoWDlU?oc=5",
-"source": "Google News – OpenAI",
-"category": "news",
-"published": "2026-12-02T20:31:02+00:00",
-"summary": "",
-"publisher": "GSMArena.com",
-"companies": [
-"OpenAI"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "224b116ad32b",
-"title": "AWS and Anthropic bring Claude AI models to on-premises data centers",
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3pibHJUaWw1YXV3MjNqSERZZTlWX0pUWWh0MUdoUlNnejNWaEYxd1BKN2tVUVpNZzgzanNIN1RtWUtFZkw2X1lhSzhpZDgxcTgwaExISm93eEtWMDRUUmJ2cncwUEdjRElUVkxMbG1QUUdGQndYWUJMd3BSVjI3ZjlfTWY2blc2NEJsMnN6dWV3cTNpakE?oc=5",
-"source": "Google News – Claude",
-"category": "news",
-"published": "2026-12-02T20:22:33+00:00",
-"summary": "",
-"publisher": "Beinsure",
-"companies": [
-"Anthropic",
-"Amazon"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "54c32666aafe",
-"title": "GM's $28,995 Chevy Bolt EV reportedly ends production Jan. 15",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1htWGFLRUZfbEtTLVJnWnNzZ0lsZ3lMX1BadDhLM3gtNzNmWG0wcEJyVlRHMldtcXBnZURKb3lLT3ZudEVUcXJWbnZBMm1COWlUUkdzS2VFMHFLWWJRajhaN0cxQzlESTd4azI1ZGloRExDM0J6WnVUT05xa0hMdGVJZTk?oc=5",
-"source": "Google News – AI rumours",
-"category": "buzz",
-"published": "2026-12-02T20:15:04+00:00",
-"summary": "",
-"publisher": "MLQ.ai",
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "83475dbdbba6",
-"title": "Dyna Robotics, the startup behind Din Tai Fung's napkin-folding robots, eyes $3 billion valuation",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnRUZjVOVXd6WUx0cTdzTmhPM18tU3FrV1NmampPemFnRE00X1NTVkpjeEJhdTMwdkZTMDVibWVfSy12RkR5VzExemczcGpaQk9FSkdMRWpzSXdHT3lYT3c4MmlpNUtwaGkzZ1ZCVkF6cFVLZTJwQTlON2NGTnk1ckZWc2FHWC1EUkN2cm9Ydw?oc=5",
-"source": "Google News – AI funding",
-"category": "market",
-"published": "2026-12-02T20:08:00+00:00",
-"summary": "",
-"publisher": "Business Insider",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "27c806317960",
-"title": "ChatGPT Plus now gets Dots, but OpenAI says its generous limits won't last",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BUWRKNXZSNEZQMy1tVWJ6Y0tSbUk2VXpXNVhESi0tWXJLSTE5MURfb3pYMHAzcC1BMlNxNzFBS1dpdDktTWZHTlBWWVlPY1Q4akZBY1BnMnhfS0lRaTNLWkFtNUNkVDRtYTNtQWx6XzhJMXdrbWc?oc=5",
-"source": "Google News – OpenAI",
-"category": "news",
-"published": "2026-12-02T20:07:11+00:00",
-"summary": "",
-"publisher": "MakeUseOf",
-"companies": [
-"OpenAI"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "f2921a416040",
-"title": "The demand for frontier intelligence",
-"url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-"source": "OpenAI",
-"category": "official",
-"published": "2026-12-02T20:00:00+00:00",
-"summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-"companies": [
-"OpenAI"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "94e1925493f4",
-"title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-"url": "https://openai.com/business/customer-stories/leave-a-nest",
-"source": "OpenAI",
-"category": "official",
-"published": "2026-12-02T20:00:00+00:00",
-"summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "82621b6b317e",
-"title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-"url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-"source": "TechCrunch AI",
-"category": "news",
-"published": "2026-12-02T19:29:16+00:00",
-"summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "2f48306cefe0",
-"title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-"url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-"source": "Ars Technica AI",
-"category": "news",
-"published": "2026-12-02T19:21:36+00:00",
-"summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-"companies": [
-"Google"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "fbd7af030bbe",
-"title": "Google Wants Search to Know You Better Than You Know Yourself",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3BrX1pCT2ZZcTZOcTdhd1U5VnR4SEJfNXhKUmNfQm4xNEtqTGNYWHNtT2R6YlgxWndONHVIXzJ6bjMwOTZDNFVuMXo4ZTBCSFZPSWtISVZ1c2x3dXpMZjVubjM3Z3U0b2xlYzROcklLNjZ6SGNwWkplcDF3VVdfSVlpOVZYVDE0bi1SWXZUS09JSEha?oc=5",
-"source": "Google News – AI rumours",
-"category": "buzz",
-"published": "2026-12-02T19:15:58+00:00",
-"summary": "",
-"publisher": "Gadget Review",
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "1386aadd75d8",
-"title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-"url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-"source": "The Verge AI",
-"category": "news",
-"published": "2026-12-02T19:01:43+00:00",
-"summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to…",
-"companies": [
-"Google"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "a1bca4abedb4",
-"title": "Flux Learns to Write",
-"url": "https://huggingface.co/papers/2612.06439",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "UniFlux adapts a pretrained multimodal diffusion transformer with block-wise discrete flow matching and cross-modal reinforcement learning to improve long-range multimodal reasoning and generation alignment.",
-"score": 9,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-15T10:55:48+00:00"
-},
-{
-"id": "adda1201feb1",
-"title": "Perdura: The Model Decides, the Runtime Keeps State",
-"url": "https://huggingface.co/papers/2612.05288",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Language-model agents work inside a harness, the loop that builds the model's context and executes its actions. As models grow stronger, how much should the harness still do? Today it keeps a transcript, a record of what happened, and leaves the model to work out at every step…",
-"score": 9,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-11T06:43:18+00:00"
-},
-{
-"id": "5d1c21f2d830",
-"title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
-"url": "https://huggingface.co/papers/2612.05657",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and…",
-"score": 63,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-09T13:09:40+00:00"
-},
-{
-"id": "5476293bec87",
-"title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
-"url": "https://huggingface.co/papers/2612.04778",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Chain-of-Multimodal-Thought interleaves text with continuous visual latents, using frozen vision experts and reinforcement learning to improve perceptual reasoning while preserving textual analytical reasoning.",
-"score": 3,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-09T00:13:15+00:00"
-},
-{
-"id": "4b2b72139308",
-"title": "MemCWM: Memory for Revisits in Code World Models",
-"url": "https://huggingface.co/papers/2612.06486",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "A code world model keeps its world as code and renders it with a video model through a proxy of depth and semantic classes. Structure persists in the code, but appearance exists only in the frames the renderer generated, and the renderer sees only a few seconds of them: when the…",
-"score": 2,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-09T00:13:15+00:00"
-},
-{
-"id": "7c67a7bc43e1",
-"title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
-"url": "https://huggingface.co/papers/2612.05429",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.",
-"score": 68,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-08T03:06:06+00:00"
-},
-{
-"id": "de0fa1a7d82b",
-"title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
-"url": "https://huggingface.co/papers/2612.05699",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "A systematic framework connecting vision-language model capabilities to downstream vision-language-action performance shows that stronger VLM benchmark scores can predict higher closed-loop success and that these capabilities persist through adaptation to shape action…",
-"score": 21,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-08T03:06:06+00:00"
-},
-{
-"id": "7069f19c3769",
-"title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
-"url": "https://huggingface.co/papers/2612.04855",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "BLIP-3D unifies text-to-3D, image-to-3D, and multi-view-to-3D generation by conditioning a shared native 3D generator on vision-language and dense visual representations, with dense visual features improving geometry and vision-language representations improving materials and…",
-"score": 16,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-08T03:06:06+00:00"
-},
-{
-"id": "72b38a09f281",
-"title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-"url": "https://huggingface.co/papers/2612.05701",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "A six-level framework for embodied intelligence evaluates how deployed systems retain and improve capabilities, and an audit of 24 systems finds no public evidence meeting full criteria for sustained autonomous improvement due to short physical runs and missing matched controls.",
-"score": 10,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-08T03:06:06+00:00"
-},
-{
-"id": "b2041914eeef",
-"title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
-"url": "https://huggingface.co/papers/2612.05662",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "CoReSplat is a coverage-aware scaffold refinement framework that improves query-based feed-forward 3D Gaussian reconstruction by sampling angular coverage and using scene-ray geometric attention to refine positions and aggregate multi-view evidence under a fixed primitive budget.",
-"score": 9,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-08T03:06:06+00:00"
-},
-{
-"id": "f8776c39023d",
-"title": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation",
-"url": "https://huggingface.co/papers/2612.05610",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Dense correspondence between non-rigid 3D shapes remains challenging under large changes in pose and geometry, irregular sampling, and topological noise. In this work, we show that the spatiotemporal prior of a pretrained video model can be repurposed for this task. Our key…",
-"score": 8,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-08T03:06:06+00:00"
-},
-{
-"id": "6abb7d7bb875",
-"title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
-"url": "https://huggingface.co/papers/2612.06252",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated…",
-"score": 4,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-08T03:06:06+00:00"
-},
-{
-"id": "a23fa6e56020",
-"title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
-"url": "https://huggingface.co/papers/2612.06478",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "O-JAT combines object-centric visual grounding tools with a three-stage agentic training strategy to achieve efficient, state-of-the-art video understanding on physics-based anomaly detection and human-object interaction tasks.",
-"score": 3,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-08T03:06:06+00:00"
-},
-{
-"id": "72e6b9732e87",
-"title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
-"url": "https://huggingface.co/papers/2612.06456",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Structuring retrieved evidence as a knowledge graph of atomic facts and explicitly modeling each fact's contribution via Dempster-Shafer reasoning improves factual consistency in claim verification only when retrieved triples carry directional signal.",
-"score": 2,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-08T03:06:06+00:00"
-},
-{
-"id": "4ac54195fee2",
-"title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
-"url": "https://huggingface.co/papers/2612.05000",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "EasySwitch decouples persistent reference storage from content-dependent reference use to improve reference fidelity, avatar similarity, and visual quality in streaming avatar generation with switching and revisiting.",
-"score": 21,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-07T10:10:32+00:00"
-},
-{
-"id": "cb154a704e5c",
-"title": "Robots Should Not Start Over",
-"url": "https://huggingface.co/papers/2612.05284",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before…",
-"score": 17,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-07T10:10:32+00:00"
-},
-{
-"id": "8f1158bd2e2d",
-"title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
-"url": "https://huggingface.co/papers/2612.06392",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "VideoPkg and a Code-as-Action Video Harness enable small vision-language agents to perform video reasoning via executable code, with supervised fine-tuning and reinforcement learning improving long-video understanding and video deep research.",
-"score": 15,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-07T10:10:32+00:00"
-},
-{
-"id": "1ad71564ddb0",
-"title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
-"url": "https://huggingface.co/papers/2612.05783",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "DaRo improves diffusion model post-training by matching rollout-state distributions to noised target images using only target images, enhancing image quality and diversity without teacher scores or full rollout backpropagation.",
-"score": 12,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-07T10:10:32+00:00"
-},
-{
-"id": "c9766000c9f1",
-"title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
-"url": "https://huggingface.co/papers/2612.06455",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "As LLM multi-agent teams scale, central coordinators become slower and less effective, whereas adaptive leaderless mechanisms such as NatureSwarm preserve coordination and lower cost, especially under communication constraints.",
-"score": 11,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-07T10:10:32+00:00"
-},
-{
-"id": "3069dbdb7675",
-"title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
-"url": "https://huggingface.co/papers/2611.40308",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "A reward method for test-time reinforcement learning of vision-language models distinguishes responses with the same answer by measuring how much each response relies on the image regions its reasoning attends to, improving benchmark scores without labels or region annotations.",
-"score": 3,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-05T21:23:51+00:00"
-},
-{
-"id": "9c65820108af",
-"title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-"url": "https://huggingface.co/papers/2612.04936",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their…",
-"score": 26,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-05T21:23:51+00:00"
-},
-{
-"id": "bc201ed9dd7d",
-"title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-"url": "https://huggingface.co/papers/2612.04874",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious…",
-"score": 10,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-05T09:28:14+00:00"
-},
-{
-"id": "62e605f15f83",
-"title": "Diffusion-Based View Synthesis Revisited",
-"url": "https://huggingface.co/papers/2612.06207",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-trajectory generation with high perceptual quality and low training cost.",
-"score": 8,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-05T09:28:14+00:00"
-},
-{
-"id": "8e0c0a9a9b43",
-"title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
-"url": "https://huggingface.co/papers/2612.06161",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "NetHack+ upgrades the NetHack environment with configurable difficulty, checkpointing, and modern LLM interfaces, and introduces a checkpoint-based exploration method that improves balanced dungeon progression across several benchmarks.",
-"score": 6,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-05T09:28:14+00:00"
-},
-{
-"id": "d43ce859d2a7",
-"title": "IPE: Inverse Physics Engine for Video",
-"url": "https://huggingface.co/papers/2612.06280",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a…",
-"score": 2,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-05T09:28:14+00:00"
-},
-{
-"id": "984c44d7e445",
-"title": "Agentic Geometric Perception",
-"url": "https://huggingface.co/papers/2612.06322",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training.",
-"score": 53,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "d89b0219ac10",
-"title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-"url": "https://huggingface.co/papers/2612.05163",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution…",
-"score": 38,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "868c7bbeaaab",
-"title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-"url": "https://huggingface.co/papers/2612.05524",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across…",
-"score": 35,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "82316a6879d1",
-"title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-"url": "https://huggingface.co/papers/2612.06137",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one…",
-"score": 39,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "8787b089448c",
-"title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
-"url": "https://huggingface.co/papers/2612.05439",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "A multi-view drone dataset and reinforcement learning framework enable active viewpoint selection to improve fine-grained vehicle recognition under limited observation budgets.",
-"score": 22,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "088d46ea22fc",
-"title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-"url": "https://huggingface.co/papers/2612.05986",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing…",
-"score": 24,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "5ca7aa3692cd",
-"title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-"url": "https://huggingface.co/papers/2612.05233",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "A continual learning method stores task-specific bequests of retrieved images, generated questions, and model answers so that a new base model can replace an old one without original data, retain skills, and outperform the unadapted model.",
-"score": 13,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "3ec180fc5327",
-"title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-"url": "https://huggingface.co/papers/2612.06310",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "A training-free role-aware acceleration framework reduces computation for video editing by separately optimizing source and target token processing, improving quality-compute trade-offs up to 10x FLOPs reduction.",
-"score": 35,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "a3d1d9ac619e",
-"title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
-"url": "https://huggingface.co/papers/2612.05501",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be…",
-"score": 15,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "3c4c5bca2896",
-"title": "Probabilistic Transformers for Generative Models",
-"url": "https://huggingface.co/papers/2612.05810",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Probabilistic Transformers model each token as a Gaussian and propagate token-level uncertainty through pretrained Transformer blocks, enabling controlled visual generation and improving results.",
-"score": 14,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "383cbc0d48af",
-"title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
-"url": "https://huggingface.co/papers/2612.05210",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original…",
-"score": 7,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "f781187a69f5",
-"title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-"url": "https://huggingface.co/papers/2612.06318",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However…",
-"score": 12,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "4a0de0b41960",
-"title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
-"url": "https://huggingface.co/papers/2612.06090",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied…",
-"score": 6,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "71933450ce74",
-"title": "Rethinking Text Simplification Evaluation as Preference Learning",
-"url": "https://huggingface.co/papers/2612.06254",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Formulating text simplification evaluation as preference learning produces a reference-free metric that predicts an interpretable quality score and uncertainty, outperforming prior metrics and aligning better with human judgments.",
-"score": 6,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "c9465b91d394",
-"title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-"url": "https://huggingface.co/papers/2612.06302",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "Diffusion models can be fine-tuned to produce more creative images by rewarding outputs that are perceptually distant from their pretrained generations while a KL penalty preserves image quality, with existing reinforcement-learning post-training methods able to apply the same…",
-"score": 2,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "b3231c14f777",
-"title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
-"url": "https://huggingface.co/papers/2612.06314",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "A continuous visual tokenizer with aspect-aware positional embeddings decouples latent sequence length from the patch grid and shows that square-root visual budget allocation can preserve reconstruction and generation quality at reduced diffusion transformer cost.",
-"score": 2,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "6f43119b789d",
-"title": "Towards Training Your Language Flow Model from Scratch",
-"url": "https://huggingface.co/papers/2612.06003",
-"source": "Hugging Face daily papers",
-"category": "research",
-"published": "2026-12-02T19:00:00+00:00",
-"summary": "A scalable training recipe for language flow models enables an 8B model to retain quality under parallel decoding and be distilled for speed-ups, showing viability for general-purpose language modeling.",
-"score": 8,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "fdd3b361c716",
-"title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
-"url": "https://arxiv.org/abs/2612.04361v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:59:55+00:00",
-"summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "d0e85b3e45da",
-"title": "Grounded Policy Learning for Computer Use Agents",
-"url": "https://arxiv.org/abs/2612.04357v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:59:45+00:00",
-"summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "d9bb341accdb",
-"title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-"url": "https://arxiv.org/abs/2612.04353v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:59:21+00:00",
-"summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "e303f8506759",
-"title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-"url": "https://arxiv.org/abs/2612.04348v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:59:02+00:00",
-"summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "45667bf43c5f",
-"title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-"url": "https://arxiv.org/abs/2612.04338v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:55:16+00:00",
-"summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "3eea91fef008",
-"title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
-"url": "https://arxiv.org/abs/2612.04336v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:54:53+00:00",
-"summary": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "1620cb5b6d4f",
-"title": "Truss: A programming language optimized for agent-written software",
-"url": "https://github.com/finiteloop/truss",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T18:51:35+00:00",
-"summary": "126 points, 95 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50733838",
-"score": 126,
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "f1bd0024ade1",
-"title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
-"url": "https://arxiv.org/abs/2612.04328v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:50:23+00:00",
-"summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "bc31fa67eae5",
-"title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
-"url": "https://arxiv.org/abs/2612.04327v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:49:55+00:00",
-"summary": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "b9d6752bf9e4",
-"title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
-"url": "https://arxiv.org/abs/2612.04324v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:48:04+00:00",
-"summary": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse. We formalise this as semantic coverage imbalance…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "da88ea6d4645",
-"title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-"url": "https://arxiv.org/abs/2612.04323v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:48:01+00:00",
-"summary": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that address the root cause. We introduce…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "5026fb88a7b4",
-"title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
-"url": "https://arxiv.org/abs/2612.04322v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:47:52+00:00",
-"summary": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose reference answers can be verified by executing their…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "643d95c9e03d",
-"title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
-"url": "https://arxiv.org/abs/2612.04321v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:47:33+00:00",
-"summary": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attention mixes every token into fixed-size recurrent states…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "7e4eeebd48e9",
-"title": "Generative Curriculum Learning",
-"url": "https://arxiv.org/abs/2612.04319v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:46:04+00:00",
-"summary": "Curriculum learning, training on data in a defined order rather than at random, has been frustratingly inconsistent for LLM pretraining despite its intuitive appeal, success in reinforcement learning, and ubiquity in human and animal learning environments. We start by…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "4b8bb2e5f3ee",
-"title": "Zig gets improved float parser/formatter",
-"url": "https://codeberg.org/ziglang/zig/pulls/37793",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T18:42:21+00:00",
-"summary": "268 points, 63 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50733624",
-"score": 272,
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "505fdaff6283",
-"title": "AeroPartBench: Error Dilution and Cancellation in the Evaluation of Neural Aerodynamics",
-"url": "https://arxiv.org/abs/2612.04313v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:41:56+00:00",
-"summary": "Neural aerodynamic predictors are ranked by whole-surface error. Surface averaging gives small components little weight (error dilution), and force integration cancels opposing local errors (error cancellation). A low global error can therefore conceal poor local predictions. We…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "06b1bcf226c1",
-"title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
-"url": "https://arxiv.org/abs/2612.04312v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:41:52+00:00",
-"summary": "Generative artificial intelligence (AI) pairs superhuman fluency with inscrutable failures of common sense and context. Building on the Quasi-Creature and the Uncanny Valley of Agency, we extend Robinson et al.'s counterfeit service encounter into creative work as Counterfeit…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "e6f83713b951",
-"title": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
-"url": "https://arxiv.org/abs/2612.04311v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:41:42+00:00",
-"summary": "Deep learning models implement a mathematical function. Simple enough -- but these functions behave in a manner not found in other fields of mathematics, complicating a mathematical analysis. Functions are broadcast over additional axes, load parameters, save values for…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "9e7521d665ea",
-"title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
-"url": "https://arxiv.org/abs/2612.04309v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:40:59+00:00",
-"summary": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "d8bb7396cecc",
-"title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-"url": "https://8e9f.github.io/amber_eye/",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T18:38:35+00:00",
-"summary": "245 points, 109 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50733552",
-"score": 245,
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "09cd1bd0b742",
-"title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
-"url": "https://arxiv.org/abs/2612.04304v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:38:22+00:00",
-"summary": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "7ca658589243",
-"title": "Cadence: Regulating the Speculation Externality in LLM Serving",
-"url": "https://arxiv.org/abs/2612.04294v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:31:39+00:00",
-"summary": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens can…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "abb58c1b1707",
-"title": "Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning",
-"url": "https://arxiv.org/abs/2612.04292v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:30:12+00:00",
-"summary": "The cost of approving a fraudulent transaction depends on its amount, whereas blocking and reviewing it entails an administrative expense that is also incurred for legitimate purchases. This asymmetry motivated a comparison between the fixed 0.5 cutoff, Bayes Minimum Risk (BMR)…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "f4f33276aa18",
-"title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
-"url": "https://arxiv.org/abs/2612.04288v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:26:12+00:00",
-"summary": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding, has long been a goal of computational chemistry and biophysics. In principle, these…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "075135c68576",
-"title": "Parents sue Google over Gemini AI use in US schools, seek stronger safeguards",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPemhfeDhpMnhNNThzblotWUN1U0RKa2JUN05EcndJTTVqSnhHbXRZREdJZEhHZkFmSmpkV2djdXRyLWMxeFFmajRKTmRKcGl6d3NKOEhXUGZDZDJVM2JYLU9vd3ZhUFQwMlVWNkRqckxlNFJSSDlJcktwaGpVTGhEdm4wVXJGSXlsWnlUM1VRUEo3YWJ6b1A1c3BQdzM5WmtPQ051WmhB?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T18:26:09+00:00",
-"summary": "",
-"publisher": "The American Bazaar",
-"companies": [
-"Google"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "8aac28745f51",
-"title": "AI adoption is an org design problem",
-"url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T18:22:32+00:00",
-"summary": "179 points, 161 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50733215",
-"score": 189,
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "28a9edb29390",
-"title": "Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula",
-"url": "https://arxiv.org/abs/2612.04281v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:22:24+00:00",
-"summary": "We derive variational upper bounds on the free entropy of single-layer neural networks trained on Gaussian inputs, as the number of examples and weights grow in fixed proportion. The bounds cover bounded Lipschitz losses, including nonconvex losses, and hold uniformly over all…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "99b81306d033",
-"title": "Catalytic P systems with one catalyst are computationally complete",
-"url": "https://arxiv.org/abs/2612.04280v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:20:52+00:00",
-"summary": "We show that catalytic P systems with one membrane and a single catalyst, working in the maximally parallel mode and taking results from halting computations, generate every recursively enumerable set of vectors of natural numbers. This settles a question that has been open…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "1bc54e021561",
-"title": "Laravel Go",
-"url": "https://github.com/laravel/go",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T18:16:11+00:00",
-"summary": "287 points, 206 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50733083",
-"score": 300,
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "92c4fb714504",
-"title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
-"url": "https://arxiv.org/abs/2612.04274v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:13:56+00:00",
-"summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "170fc8c5143e",
-"title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
-"url": "https://arxiv.org/abs/2612.04273v1",
-"source": "arXiv cs.AI / cs.CL / cs.LG",
-"category": "research",
-"published": "2026-12-02T18:13:48+00:00",
-"summary": "We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates. The aggregated outage…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "e327d0bf7b2b",
-"title": "wrong-nebula/sculta",
-"url": "https://github.com/wrong-nebula/sculta",
-"source": "GitHub – new AI repos",
-"category": "tools",
-"published": "2026-12-02T18:09:07+00:00",
-"summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (12,884 stars)",
-"score": 27282,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-08T03:06:06+00:00"
-},
-{
-"id": "d98472028de2",
-"title": "wrong-nebula/forma",
-"url": "https://github.com/wrong-nebula/forma",
-"source": "GitHub – new AI repos",
-"category": "tools",
-"published": "2026-12-02T18:09:07+00:00",
-"summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (3,626 stars)",
-"score": 11941,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "ba3b08d2791f",
-"title": "The end of freelance web development",
-"url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T18:00:41+00:00",
-"summary": "586 points, 489 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50732864",
-"score": 622,
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "6eac96612cae",
-"title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
-"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaVhqWW9NdFpLWmh3NVE4MFl1dlk4dHlNLTV5WlRkOEZQRERqM05RMlFKNkZWR2Q1THlMTUlXcXZ6VGpZYjM1N0llYllFWWpZY0RRTndGcmRZLUZxa2J2aG9qNlAxQ0hIa2xWZVVacVJXZEwyZ25rMUVQbzA5dHlRLXQ5aERxcGdUd3ZULVd3aGxJM0dRS25Db2tJVG1OeHVtRTdSTzNULUpScEQyOW9GOXIzNjZhWjMtRGc?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T17:34:19+00:00",
-"summary": "",
-"publisher": "Google Cloud",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "bef04c4cd1bf",
-"title": "Gemini 4 Live and Gemini 4 Live Translate",
-"url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T17:13:01+00:00",
-"summary": "129 points, 23 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50732125",
-"score": 129,
-"companies": [
-"Google"
-],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "6bb2ac1ae070",
-"title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmY1ZVBuOF9SM2NCdTRBVHlOeFJsZTIzODZwckJESDd6YXo0cnpiejBPeUxuVTlfVXpHOEc4X1BvbFNCZjd1Qnk5MmhFOC1UelNLSl9KX1lqUVFpT1JtbkxfMHF0TWpTdVdvdGNRc1hMUFotYXlmYTVmS1R2WXJ4UzBWTlJBdF93bjVWeWVRZmEwT0NQYkFKS2dublVSbHI0cHRMaldSWjE5OWM?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T17:08:15+00:00",
-"summary": "",
-"publisher": "Google Cloud",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "046a8de9f559",
-"title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-"url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-"source": "TechCrunch AI",
-"category": "news",
-"published": "2026-12-02T17:02:00+00:00",
-"summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "ef7a1b65d3d5",
-"title": "OpenAI Cash Burn Reportedly Set to Reach $45 Billion in 2026 as Compute and Hardware Costs Climb",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVVMyUm5wQjkxeVZEN2VUWXVlWHltVFZDWmdzZnNBVlZSQUx3MWNHMDNuNzlOeTd0OTNlWkNmZUZnbHdLYjMyaElsSmo1OHlLbE9ES2MtYmszQmhqZ0k1WnppRjAyWEpaQ1g5cDcwNFlEdXo4YTNudHFJNmd3R2ZoSTU0VTlXSmVPMTN4TTEzZTJGZXZLWGpMWTZYOXJpejJzY2JNSTVLV2RFeFVabmE3WjJ2aUJsUksw?oc=5",
-"source": "Google News – AI rumours",
-"category": "buzz",
-"published": "2026-12-02T16:59:18+00:00",
-"summary": "",
-"publisher": "TechStory",
-"companies": [
-"OpenAI"
-],
-"unverified": true,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "7c89af78b596",
-"title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-"url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-"source": "TechCrunch AI",
-"category": "news",
-"published": "2026-12-02T16:55:23+00:00",
-"summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-"companies": [
-"NVIDIA"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "80c924815daa",
-"title": "facebook/universal-brain-base",
-"url": "https://huggingface.co/facebook/universal-brain-base",
-"source": "Hugging Face trending models",
-"category": "tools",
-"published": "2026-12-02T16:23:48+00:00",
-"summary": "Trending model on Hugging Face, 335 likes, 27,627 downloads",
-"score": 256,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-13T05:19:31+00:00"
-},
-{
-"id": "18bf94fcbac6",
-"title": "AI 'prepping' for the medium term",
-"url": "https://anil.recoil.org/notes/ai-prepping",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T16:04:33+00:00",
-"summary": "161 points, 181 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50730923",
-"score": 162,
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "c4f31d63d4e9",
-"title": "\"This could melt the internet\": OpenAI reportedly restricts AI mathematical research that threatens encryption",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54dW9DZkxKZXYySUYtM1NMb3dQSGt0Y3hnTHdEWG5TeUNfbTlidG9MdTlvYnVMYkkyRzlMUEdlNE1fMVdQaS10bjN4UTJMWmhsNkM1WmhuLWV5QWI3bVpVUktBbzZkOE1EZ3JlWWw2QmhYR0VraWdpTW93c9IBgAFBVV95cUxPR195Rk8ySFpnUFpuaVF6anAtdm9uTHZqdHFRUzVtUGlpSjVnckdWQ1VrbVp1WVpkemZEMno1V1ZwcUlkLUY5WmdFSzVxcVNVS1hOMkNzWFQyMWR4WDlhMGJBWS1vVE5RY3Z2UndTV1NsOXJ0X3JVSjJzLXd0WlRqVw?oc=5",
-"source": "Google News – AI rumours",
-"category": "buzz",
-"published": "2026-12-02T16:01:00+00:00",
-"summary": "",
-"publisher": "Mezha",
-"companies": [
-"OpenAI"
-],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "36a210309c4f",
-"title": "Instagram cracks down on undisclosed realistic AI-generated content",
-"url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-"source": "TechCrunch AI",
-"category": "news",
-"published": "2026-12-02T16:00:00+00:00",
-"summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "d34106b09ab5",
-"title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-"url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-"source": "The Verge AI",
-"category": "news",
-"published": "2026-12-02T16:00:00+00:00",
-"summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "915482399ee3",
-"title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-"url": "https://pryzmera.com/",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T15:27:15+00:00",
-"summary": "158 points, 60 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50730306",
-"score": 168,
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "096adbe0d501",
-"title": "BRAHMA AI raises $150 million at a $2 billion valuation",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMG9jVTdUeVA2Q1cwLWFFazVvdlh5eW9jZC1yM2xNQThqWU53NGNWbEhYd2tXdlFVdW9YeF9fdmtRRHVyYWZoUjF0N2NMTmVUQmhUd0o2LVNRbmlkUE1KZGxocTNNMVRnUHYydXEwUmdzR052Z1RQOFFiajl2NXJEN0pqY056SGVRN3NQNHdYZS1VZF9saV9wZjA5aFZqV0t6T2syMk9jOE92UGp6RE44eGJwRVBYaHM?oc=5",
-"source": "Google News – AI IPO",
-"category": "market",
-"published": "2026-12-02T15:23:12+00:00",
-"summary": "",
-"publisher": "Multibagg AI",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "7abe4857b993",
-"title": "Mustafa Suleyman on conscious AI and model welfare",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFJRR3RnUTYyS0RNR1p0RG5MYnBlQ2JlT0dZUzQxMjdSeGZ0ay12UDhmUVBIQjVpajZrdHNRZlUtdFN6bFR4YmNfbEU2RHZMZnI5czBEa0JRM1VESXMyckNTalAyR0w1UzZpc25KS0xYaXFiOEJaOGw1bTFiVHFDS2ZUYzdoYmlxSmRqYm9zNA?oc=5",
-"source": "Google News – AI rumours",
-"category": "buzz",
-"published": "2026-12-02T15:16:56+00:00",
-"summary": "",
-"publisher": "NeoTeo",
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "1892b127ca8e",
-"title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-"url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-"source": "Hugging Face blog",
-"category": "official",
-"published": "2026-12-02T15:06:47+00:00",
-"summary": "",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "0b8625f18107",
-"title": "MacPaw reported a data leak of users and employees. What data did the hackers get?",
-"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mVEd4M2Q3V2hFNi1FWE14LXdxV1lPWlRuejZac0VpN1d3M1VlbzA1MUkyV3BDbWdSN3NrZVdUdmM2NGZ6MVplbFdaTm5ZY2NhZDJaeU5vZTFvNG5yTHRKOEF5cw?oc=5",
-"source": "Google News – AI rumours",
-"category": "buzz",
-"published": "2026-12-02T14:50:00+00:00",
-"summary": "",
-"publisher": "dev.ua",
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "5124a3a671b1",
-"title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-"url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T14:48:05+00:00",
-"summary": "235 points, 259 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50729675",
-"score": 242,
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "266cfe0f6092",
-"title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
-"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX1RnQ29MUE5JOXBpTnhUWmdNNkpHMjR6d0hBQ0dsYU00Rk9UT2F4YmhVOUN6ZDJXVFlIenZIRFhKMjJwMWwtNE95SWpNWkNteVZwVWEwTWJtNnRvRUFRLU14b0l2NEpWRWVZWTJDbDNidjVYenZlTlo0SW4yU0NuNkdYVWRLX3RQRmt3bFhkaE1POUxkaGJmVnhHT29UZWlEdW04cHJlSklmRVJyR0JYeXdEUVZnbUllVHNvOU1xbDZYRUp0N21lZkJmUUUyQm8?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T14:40:53+00:00",
-"summary": "",
-"publisher": "Google Cloud",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "bf55831474d7",
-"title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-"url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-"source": "TechCrunch AI",
-"category": "news",
-"published": "2026-12-02T14:35:00+00:00",
-"summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-"companies": [
-"OpenAI"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "13a779a92103",
-"title": "Objections to \"AI\"",
-"url": "https://eugenrochko.com/robots",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T14:34:39+00:00",
-"summary": "488 points, 705 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50729515",
-"score": 497,
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "0497202c14d6",
-"title": "OpenAI just dropped the cost of Dots by $80 a month",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-"source": "The Verge AI",
-"category": "news",
-"published": "2026-12-02T14:30:00+00:00",
-"summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and…",
-"companies": [
-"OpenAI"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "425741f24723",
-"title": "As AI models threaten to break advanced encryption, what can IT pros do?",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWJYQTZzREg1STlxc3dmNGRqdzd3ejFyMmItRGdfbDVJd2FVSS1STFFyZVBQdktZSVk3QTZyRDBTSXdMejRKT1gwLUFZc0g5TDJxVjZfZVdqUnRxVjE5ZmNhcWxjSVNtTUcxcGRScHRjRmNOYV9PM2FHYkNRLU1xMm5QVXlJM1l3azdlbG45aTI2aEx4LXo1YWkzUUt5R3BMTFZV?oc=5",
-"source": "Google News – AI rumours",
-"category": "buzz",
-"published": "2026-12-02T14:25:23+00:00",
-"summary": "",
-"publisher": "IT Brew",
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "ce92f9f55c50",
-"title": "No, Anthropic’s AI didn’t break the internet’s encryption",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalRVbmptREpOU3BhQURKZ0R1NTNXbWNCcGRrdGFsQmwzVjBCSXE1RGFNbkZsLTZWMGs4NkllaWNIbzMtNVJKal9FWFVwbDRaYlRLUEdpbzlnMGZGY252a0R5bkd4VHVBM0YzUmItTEhxZ2VJSS1BRFpERDlUOElYdHFXWHRDOEdGT2ZSNzZFMHVlSVRI?oc=5",
-"source": "Google News – AI rumours",
-"category": "buzz",
-"published": "2026-12-02T14:17:25+00:00",
-"summary": "",
-"publisher": "Spiceworks",
-"companies": [
-"Anthropic"
-],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "c75c706e144d",
-"title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5",
-"source": "Google News – Claude",
-"category": "news",
-"published": "2026-12-02T14:00:05+00:00",
-"summary": "",
-"publisher": "About Amazon",
-"companies": [
-"Anthropic",
-"Amazon"
-],
-"unverified": false,
-"first_seen": "2026-12-04T13:35:28+00:00"
-},
-{
-"id": "984c75e93b12",
-"title": "OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
-"url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNQWFPUEEtSFkzY0lvQmdzdjViVEFEMGJoNmhqMUJDTTRMMXZEQjdCaUlUMjIzR3lMRXduOXh2OFVjWk5JNkpfdGRtY2FlYnltR2syVDZQNFRPczc3QnJsR2FTbmJwVW9USWY2cklYWnZhUzQxR25mXzhvV2tnWHhBWkM2NklncUl3ZGdrLV8zZG12ZXgxUFFxTjM2ZG90UGE0WTFtZlFEQmh2MnZwS1dzc2lsQ2t0cTlSRTBBanJaWFk4SXBHd1RWc3hSNmdxZ2pzVzJyMFdjZDVfSjJsSU40cERldmFOR21MTEJKWDlsLXZBcjhjYTJOSmRsUV9lSW1WeklfY2hyemJnSEo4MUhPdlRVVG1HUjVnc3dYMHhCdzRidnpmUFhYWVZQM3lseTBMOFUweEQ1TnQ3Y3ZPTGtiWW5YRDY3UmphTjJFb2ktcW9sNU1YdnhIOUhvaWs0bnowVEw4dzBKdGdpMGM3NDRLR09TR0lvQWxORkZYOC1GRUZZcXEyVzdzSi03VTZWWURn0gGWA0FVX3lxTE9feE9kNjgtNDFhZGRVNUZQcmVXRW5ZbmNlNUYxUHJqNEc1RllwSW1XNkdoTjd5TFRaRV8tWE10bDNhbTZLRUtGcC14bHg4RzhpcS1idTNCMDJ5LU1aUTZYS3h4UWZuNVZxX2s2WXJOajBUMnJpZ0U0WktiUmV1TVRuNEFtMUI1SktJSm9FNjhHeV9mLWdVbWJRZGlvam9oek5PeVhVS2tPVzlDbGhrWGEyS1k3ZVA4ZzVhSDRnN0JYeGVlaHBrYlF3TkNJdmNZM2U2SUU2ZDlHU3dSUTQwRHlGd1V3RzNZMkdJOGNFUllzYVFkM3d3c1R2VEdXczBvWTlETEozdEN4VHZ2QmdQbGE1OUtFRU5kaFVSeWVyNzRyV0FzZ0NxUEFEUVUtVE5zc2NSd2xQVHBTVHdkcktoTkQtMkNBY2FSTm5OLXp5ZDFONU1ySlcyZkpfelltNUxTbHJqMHBlcjBWd3dpM0FkWV9EN3hyNmR4S1VWMnk1MDB3S3cyS3BEeHlWc0ZMLVFtbFROc19Oemc?oc=5",
-"source": "Google News – AI rumours",
-"category": "buzz",
-"published": "2026-12-02T13:40:00+00:00",
-"summary": "",
-"publisher": "The Times of India",
-"companies": [
-"OpenAI"
-],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "f62092e1745a",
-"title": "Poco M9 Pro leak points to 8,100 mAh battery, 25% larger than predecessor",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HQXQzSzJPZGE4eURiTnRIZldQbkRCLTJLVDVRVnJUcTZUSzRwR3UwaXJlazhjOXNtVUdTcEUweG12UE9qeDVkVEl4QV8xbzV6X1VJaUtqWDdvYldKM19WYlZST2xJMm5yR0twbzU2cjRPbkhCeV9sQUJB?oc=5",
-"source": "Google News – AI rumours",
-"category": "buzz",
-"published": "2026-12-02T13:32:30+00:00",
-"summary": "",
-"publisher": "Mezha.net",
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "3850b202bdb8",
-"title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-"url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-"source": "TechCrunch AI",
-"category": "news",
-"published": "2026-12-02T13:01:50+00:00",
-"summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "13dd22e63416",
-"title": "Motional goes driverless in Las Vegas",
-"url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-"source": "TechCrunch AI",
-"category": "news",
-"published": "2026-12-02T13:00:00+00:00",
-"summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "01182928d9f9",
-"title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-"url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-"source": "TechCrunch AI",
-"category": "news",
-"published": "2026-12-02T13:00:00+00:00",
-"summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-"companies": [
-"Anthropic",
-"OpenAI"
-],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "896da53bd66e",
-"title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-"url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-"source": "The Verge AI",
-"category": "news",
-"published": "2026-12-02T12:27:57+00:00",
-"summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "2322703c7104",
-"title": "Biotech Megarounds Are On The Rise, Boosted By AI",
-"url": "https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data/",
-"source": "Crunchbase News AI",
-"category": "market",
-"published": "2026-12-02T12:00:59+00:00",
-"summary": "This year has delivered a record-setting biotech round, and eight of the largest biotech funding rounds in the Crunchbase dataset closed in 2026 or 2025.",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-05T09:28:14+00:00"
-},
-{
-"id": "75b36f5df335",
-"title": "Will Congress hunt Jensen Huang for sport?",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-"source": "The Verge AI",
-"category": "news",
-"published": "2026-12-02T12:00:00+00:00",
-"summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to…",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "488644cd2609",
-"title": "The bitter lesson ate your AI factory",
-"url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T11:52:13+00:00",
-"summary": "397 points, 288 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50727922",
-"score": 397,
-"companies": [],
-"unverified": true,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "a72ab59ea35c",
-"title": "Bosch SDS, Dassault Systèmes Tap India to Test AI Manufacturing Alliance",
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdUV1bVhZY2xFUlcyZ3Q0V3dQS0pId1ZBcUhXdVlJWWZVWVpfTHNWcGltTm5MWXNZUXFBY0t4WTN1WVhtRjl2SlVFdHc4T2NBQjZfQWNQQkpWLUNRRUFQV1dqdjVmcGc2ak9qSFAzMXotT3RINWZmWVlwWmY1VmhoRnBGOURiRlQ3MkEyUXRYLV8zMGJRaVBZS0RpcmZ6UjFxbHBsZGVwVURvMzlRTG1MUUpR0gG6AUFVX3lxTFBld3VTeTJXakIzeHQ3ODZzM2RxTHk2TVZ3YlhiTm1sN1pmSHJYWWZLUENreDNDQzc2bEJscm40U2hYLVJzRG5ya2ozenJFemRsWWZNcUhHM05vOTd1ZGJYeldaVWE5M2kxWmgyVS1pRFFNVWNtenl0NTRQU3pWOXJNVFBick9ybkw0NkxPTWhuWW55LWdyMk5zUmczb0N5SjdXbi16NWlOSXYtemM4cjV0SFVXa0hNY3hKdw?oc=5",
-"source": "Google News – India AI",
-"category": "news",
-"published": "2026-12-02T11:43:28+00:00",
-"summary": "",
-"publisher": "Autocar Professional",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "66d32d50b12c",
-"title": "How To Opt Out Of ChatGPT AI Training & Keep History (2026)",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zSkxoWFNJM0dRTldBYjhWT0tFajRMemo2WVBaeXFUN3I0Zy1kSzJidFE2X0V1MVlYVXA3eGV5cTVJdHRfMmY0SUZTWmVjNFhKX0RQQ3VJY09BYjVRbFVSOU13OXMyanRTSlM0?oc=5",
-"source": "Google News – OpenAI",
-"category": "news",
-"published": "2026-12-02T11:20:17+00:00",
-"summary": "",
-"publisher": "theoptimist.news",
-"companies": [
-"OpenAI"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "495e8b2d79b8",
-"title": "Karnataka's Anthropic partnership puts AI skills and public services at the centre of its technology stra",
-"url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNa0FqOF9rNXJUQkJXckU3UVRVN3BPMjlmZFdOTkV1V1FSUlZHSDRzSzZWNi10b2NIVkFGSnFqVVAycDl2dnhXWGFQZWRsX1FwNTFnbzI0MEM3QVBLWVQ2UDhlc2dJbjJCLTZZUHBYaVZtT3gxY3VMalJCMUJRZmVqcXdoYVZoTTVLQTB1cmNtbUE4VGREdkJOSWswdkhuQ0tERDlMQXZjNXZSa09YYVMxZnJYWTBFRWdNdmpmc0N6aF9LUDRBbDI3Q2JRb2FYVVppcnpla0Q5bi1YakZfX1dKMFNLcWlhM0RsaURmVExzeFljYm1sRUhmMzNDanN3YXlYSXhmVVRnVFVxMnBZbk1NVjYxUdIBmAJBVV95cUxQWTJLOGxmUGFjc1RvWVgzZ3FEbDZrQ1Joajh2YW9MQlFFSThnX1lNUkJoWHBSRklFMzJ6RnEyZ3lTcGszcDBkLWp2VlpaQ3NSVzVQUTVTbE5yQzVsb0dVNFZBaGtWTXF6TWRKcFpHdXI2Sk5Pa0tCanhiTi1tZ3lpdjNqaXlYbFVlVmNhcWdlZ1ZkM1dkR2tSbGN5NFk2d0RPU3c3bC1jNEQ0eHhDMHFVZ1JkUmw5VEh4bFozWVBpTGI4RjRZZDVQMnRSMU41RkZGbDZEWEdBTGNGc25FRGpGVjlVQzVxT3NHS1Q4Y3d4TkswNVVGbGRFdzRmVm1aUVBYNzI3TUU3VEg0VUpaczZ0SUFId1BZTGdl?oc=5",
-"source": "Google News – Claude",
-"category": "news",
-"published": "2026-12-02T11:18:00+00:00",
-"summary": "",
-"publisher": "The Times of India",
-"companies": [
-"Anthropic"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "cc2d59452f52",
-"title": "Google prepares Gemini 4 Live for public release this week",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aWjNFQktwdURGNVJMNFF2LWFhY1hMWTVXcjRwWHRIM2hlUnczSUhaQ09oOHJrcG5WaURMVHpHdG5LZVlYTnlpU2xPcE43Mk92N09KN1g2VHJaNUo5a3g4WXVzd1lfdFJrRXd3TDh5WF8?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T11:05:17+00:00",
-"summary": "",
-"publisher": "Crypto Briefing",
-"companies": [
-"Google"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "202f6abf79a1",
-"title": "TVS iQube ST Launched with Android Auto and Google Gemini",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ0p3ZWs1b2dELWx3MDExNUJ2SmxsYVA1eHI5cm5lVnR1eER6RUdhTVZpbnBMMUlhV0drMWM0UENKencwS09laTRkUVRhb1ZLN1c3c1R0cVpSai0yWVBJNFZRM1hoTGVUdHpldzRYdGp3WF9tbUJod3lLTE9RVU0zclZoM1RQOFpCQTkwTGEwZXhlQWU2M0VKQktBMHBwb2NEMHRIMw?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T11:01:27+00:00",
-"summary": "",
-"publisher": "autoX",
-"companies": [
-"Google"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "b68ee52a84d8",
-"title": "Eon Raises $250 Million at $7 Billion Valuation as AI Agents Drive Expansion",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kWGVIeFNjekhQVXNxZ0ZqbkJmbWxlLXlKNGk1RUZDU2IxZU05NFRxdm5pY3g3U2w3alFOVnRvOFZxdHZWSjRsVUJrbFFDYW9lWUdRc3FTNVM?oc=5",
-"source": "Google News – AI IPO",
-"category": "market",
-"published": "2026-12-02T11:00:00+00:00",
-"summary": "",
-"publisher": "Israel Defense",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "48acd8660095",
-"title": "Anthropic Shares Surge 50% From Recent Low as AI Investor Enthusiasm Builds",
-"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVRERzRYS3FNVXNnMXFqdmljR1VNRE82amQ5OExkblU3WEczQ0xkNTlRZlJjczg4Wm5pMXYwZXdLTXVxcUlIWFhpSmpISkpiajJoc1V3ejZPSmtZOGZoLXlhTWExdWhlaEw0QkozZnp1Vlh6R3A0bkF5WXJxa1lvakZDN1l4M2M2dndxT2hkQWxURWN5di02Zkp1YnRGVUJhcW9kaUxMc0xWSF8xTUZTc3BHdw?oc=5",
-"source": "Google News – Claude",
-"category": "news",
-"published": "2026-12-02T10:51:38+00:00",
-"summary": "",
-"publisher": "citybiz",
-"companies": [
-"Anthropic"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "138bd7178346",
-"title": "A fast fix for an annoying new Android AI intrusion",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzVThqZTRWSU9yTHdLdUtEMURnWVZPbGVsN0dqUTR5X2F4VDczeHVZVC1nTl94VmdfTjBDWklWUXhXb0MzbjdDdDhIR09kR2g5SWNoNklldi1XWmZrR0szRXR4ZjZQRlVEWVlFc2YtZVdTMTNwTUpvajlGQQ?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T10:48:31+00:00",
-"summary": "",
-"publisher": "Computerworld",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "feefa8d8203e",
-"title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-"url": "https://mistral.ai/news/keyrings-textorca-watermark",
-"source": "Mistral AI",
-"category": "official",
-"published": "2026-12-02T10:46:44+00:00",
-"summary": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "2e54e22cac87",
-"title": "Content authenticity and detection tools for generative AI transparency",
-"url": "https://mistral.ai/news/content-authenticity",
-"source": "Mistral AI",
-"category": "official",
-"published": "2026-12-02T10:43:32+00:00",
-"summary": "Content authenticity and detection tools for generative AI transparency",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-03T16:00:16+00:00"
-},
-{
-"id": "8f1795cbeef7",
-"title": "Google Lets You Opt Out Of AI Training, Keep Search History",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RTUN3N2ozYV9uamVwSGFDc1dkZmllWHdTejVMS3ZiQl9hVHhPTUpaVGhHaks2elNpRWxGUXhOQzRoQmdWT2FsNXRveVo4YkNYcmVXWDAwOFN5aS0yY0FwUlNiQndGWFZnZVhlYkJvWU9ZREIxNmc?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T10:35:28+00:00",
-"summary": "",
-"publisher": "theoptimist.news",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "b5e36f8ac190",
-"title": "AI could unlock $20-40 billion of EBITDA annually for Indian manufacturing firms from existing facilities, says Kearney",
-"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOE9sMmVfMHV1TTV4dDZJWFZqcVAyVTN6QTdNM1Q4QXp2UWF5N1ZjcFlJajB3UFhoMlNUWVVYTlZmMjBfOTJ4dVE4QzZtYk1hOFhOOVRZaTRFUXNlcWFUekdBalRYOXRtU0lIdS10bUFHcmhlb09ZSmkyNWpQVnluUFY2cDM4T28yVFlzaUY4TmlDXzNCdGV5SjBhYTlUUjU3TDNlMDg1VlVKVldmWUpLbTlqNG1hckJTVXMxMERPZ1ZiRFlxWXdSbUxkbTdqemQ4V0p1ZDJ2U2QzdGtqM09STGU2UnNYdG5Sa294c1E3ZU10TVNDQkJv0gGEAkFVX3lxTE1OMkVuMUVFRTBHX0otcjhDSGFTSHo2eENnWDFXdmR5YXZRblFIcWVZX2VEbXRQZlhCN0t2QWFzeTJUOGxXT2hwUXllUmJnTEpQcmhHMFZoRERVamtaQ1ZERENtY3dwT2xYNjdiVDBhWFBJWlJkNEQ3WTBZRERudjhadUkzZUxSQUhXMGZyM1Jjbk5kMEJjeVlhN3djMVk2Sk9RLXpKOVpXN2o5d0tfRzJTTzlkc0lXbHV5OFpsenNZZEdpNW9uMU11T3NXOTdqeVVlTzMzX3dIaHk4Y2hBWm1fNmVGOUVwNTRfUURKVEtYOTFoTTZ0OGlNOXZTeHc4QUp0RFR4?oc=5",
-"source": "Google News – India AI",
-"category": "news",
-"published": "2026-12-02T10:32:42+00:00",
-"summary": "",
-"publisher": "Fortune India",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "c68577880a8e",
-"title": "US parents sue Google over Gemini in schools, seek control over AI access for students",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3FkUV9hTUxMdllnX1pGT0MxSll2NDhrZ3J0Q2lrZWJBU3RBeUVnN1hxME13S3A5R051UFJjQXdxUzVobEtyVW4yQ2h0ZTFwM2haOTE2M2JxZkYwQTZjRGxQamE2aHViX0F4dDM3eXJnelhpU01uOWNISUstSmNMVy1taTdvaV9JeERMck1CS0pDNDhfUDZzcmtGWUFwWUZiMWVjblNIN3drbWM0dVRqY1Z2eTRGUdIBwwFBVV95cUxPNDFuZFc4VmpwcXZ0ajg2MVhldGtpTVh6Ml9BVktVXzdRT0JBdWRkc3hEZVRJcUtfZnNMRVZiRmNyNHpuQU9VTmNUUEgzaGctZ0NXZnlLaUtRd0dnSkZweUZUajJxLWlWV3hrRWlub3YyN2xySmF3Q0YzZUpzZmdqaTFwWl9Rb2NsYkQxdW1Hd1FOTlZNdkJCMDlsVUJER2E0a0tXaXAxWVJxUVYxRzBfNkY2Nkh3R0cwVzlYS25zaFI1cnc?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T10:30:00+00:00",
-"summary": "",
-"publisher": "EdexLive",
-"companies": [
-"Google"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "bfa9362645b4",
-"title": "Chrome patches 21 critical vulnerabilities, Claude found 10",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGZWS0FjWjd4ZE9WVmdmcUd2WE9abXg5NEtramJFRVpCNktFVHpyQ1hwS28xZDM3Z0p2ZnhCQ2pXbjFDRUtmeVdpQVFuS2hGMVJiMlFNVFNUaEF6S3EwYVl5YmZiTEJpWG9JV3I4NU13ZDJaX21NdDBzYklBMEw4NDVaZ0ZkbnJDc1J3UTlsNS1EREZ4VmVaR0JPbkZMMkJYck9YMzRxdw?oc=5",
-"source": "Google News – Claude",
-"category": "news",
-"published": "2026-12-02T10:27:46+00:00",
-"summary": "",
-"publisher": "Techzine Global",
-"companies": [
-"Anthropic"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "632a4a0d92ee",
-"title": "Another Anthropic Insider Quits With A Warning",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVFwV2xwTndzeFQ4MWoyeklVN21LVVdkM1VoWG5sdmV5NEoyYjNHVzJ2eTBNcmRPZFBFR3h5bFF2WWRJM1V6N3ZZV0p6SjRwV0l3dFFiMGhSczgxa2Y5UHJ4Wm9JbVdfdWh1MnRGU3FBRkF5OGlocm4xclR0U21SQWdLNkFEWi1PS0E0VE41a3JYRFNoQjQ5R0lMTFg3WW14eHNhVE02b1NDa3VwSDNoXzhLMU_SAbwBQVVfeXFMTlQ2b2UwQ1lST0Y2NHJ5RERoaEpjZHZQYzF5OXRTVnliUm1hbHYwS3RGdDhqSTFtM1BTSWowMkJDdXNqQ3JtSW5uR25QWnp3QTNYSDNsTVVnQzZRcUoyY1pMZFdZdVBYallIcFlmY2hKN1QxRGQwNk9xT3h5VXpuS0M4VWoxaFhERmRyaFY2U3VJSS1mY29xWmtTdTJqNWd5V3p4NHdscnE0QUZhVHJvVnJySWl5RW9KTDQ1X3M?oc=5",
-"source": "Google News – India AI",
-"category": "news",
-"published": "2026-12-02T10:25:51+00:00",
-"summary": "",
-"publisher": "NDTV",
-"companies": [
-"Anthropic"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "ed66d9200523",
-"title": "TVS iQube ST Gets Android Auto, Google Gemini And 212km Range At ₹1.90 Lakh",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMUtPOTNUSkJNMUlDVjNzUndPRW8wSm05YnQyNC1kcE9iVlZXWHNPbkk3QncweXk4MkVDSFRhekNLVF9XQnowLTY2d3RudlBwbmxmWHJ1VVZoc1FVUkRMTFFNRm5DUWFZVDg4UnBOLS1IMWtnWU1HbFhOSnVWd2lkeWlXQ0Ewb2VkSGZqQWxKUFZmZVVnUjJfclBVY21TYjJhX1J6cjhwTTdfRjMzVEZNXw?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T10:17:58+00:00",
-"summary": "",
-"publisher": "BBC TopGear India",
-"companies": [
-"Google"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "2d5e43fdd12b",
-"title": "Google sued over Gemini AI in Pennsylvania and other U.S. schools",
-"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcmFxUTVRQkFkMlI0QXh2SVltTTlnOEIweklXMTh2d09XZjB4bkQwZW95YUxxZ1pBYmh4dUx0ZThuM1B1UDhKSm9Ednhfb21RNmh6eEhSSFB3cHZrWGtVeHFzd04xb3pGUWIwcWVIU0ZoUl9TbUEtTkgtSTZNdjJyNDVEbm5Ydm9HT05QVWhxN3l4RFZUU05lN1d1dnQ2U0huZHJiSDFJUUN1OXFlZUJqVDFYejMwZGpCaUVieERieHZaaGlkM2R0TDNJWXlqUVVqZlpFLVdVYkduek9uSUVvOXFuLWpoUQ?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T10:12:00+00:00",
-"summary": "",
-"publisher": "WFMJ",
-"companies": [
-"Google"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "6f1d848b951e",
-"title": "OpenAI Tells Delhi Court News Agency ANI's Copyright Claim Cannot Reach US Server Training",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTW5OSFAwcGY0RDFKNkhhbkswanlkRHptcWlONFRUbC1rUXQxYTllakZvOE1EeUVPZGM5cXYtNFVYS0pPWEpKLUFkazFZdDdYY21pckFUbERNMU1UT2pnajJUOU05WjlYakNsM2RCcU5nWnYwUDNXSnN2RnFNT3JNbHNJVU90eTdMZmpzVXYyU2tQa1dUYjBBb3N5LWNjeUNOaFN6SE90cTBiN3FTSXRKX1dGMzFzeWs5bVl2UnUzX19RNWlXdV9FMWdRRXNrUmFsRy1Idnh1YXMyQWFJ?oc=5",
-"source": "Google News – OpenAI",
-"category": "news",
-"published": "2026-12-02T10:10:14+00:00",
-"summary": "",
-"publisher": "Tech Times",
-"companies": [
-"OpenAI"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "ce9fdb73ce23",
-"title": "OpenAI adds live event search and gift card purchases to ChatGPT",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQVG9NdzQ3czFreG9xNTlxMWpVY1QxTjJKb0xIMm1TczhYb0RCYkVLQ1VUMkhWYV9za01UcGhMa3psMXhlT2ktTVVHTUZqZ01Gd0lPNUR5TmRxY0Z2MTNXX2RGOTFKMDFqNXR0STdHX01ZSjNF?oc=5",
-"source": "Google News – OpenAI",
-"category": "news",
-"published": "2026-12-02T10:09:16+00:00",
-"summary": "",
-"publisher": "Crypto Briefing",
-"companies": [
-"OpenAI"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "99770275535a",
-"title": "Parents in 8 US states sue Google over AI use in schools",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjh5UVRaU2I4ME5US3FUeEh0X215amt3b2hiR3ZTRXNreWtMMkh6UnFvV2QySXRWMjJRZEZBQTZ1dHZMQUJ0WGxMdWJSMGs1dC1GSXZleW1RcmNRZ0tHSTdZVkI5ZmJvWU8zOXNtd0M1TG5QMzRlN0lwZGtIaTc3dllEVzFRZGpkLW9sTXlnMUE5SlJfY0M1Mmc2ZnpidzA?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T10:08:28+00:00",
-"summary": "",
-"publisher": "Anadolu Ajansı",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "909316f16e86",
-"title": "Rakuten India Celebrates 10-Year Milestone as Strategic AI and Global Product Innovation Hub",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN2U5eFFyaWhVNmJaUnplV1licEVKamFQdFVNcXlxbzJYZTRUSmdDRzRWQWhublYtMHU4VEpqWkZSdkF6Qy1obzBYTGNOaVdWbkZiSURnY3pzVHc5VlJ4TFpTUEZvYURhYkJqVzJWQXEyNmpRMXQ1YUxiZW5aRXRYRFpQR0hXQWRXSVdUV05HMzRvcHRjckQ5b1lpMTF6TFc5RDJQMmhCQzQ5RmgwVU1iamhVMGlvdnJyczEyOEcxeEoySTFITVZSZw?oc=5",
-"source": "Google News – India AI",
-"category": "news",
-"published": "2026-12-02T09:54:25+00:00",
-"summary": "",
-"publisher": "CXOToday.com",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "193f37788ab5",
-"title": "OpenAI Models Lead New Safety Rankings While ChatGPT-Maker Struggles to Close $20B Funding Round",
-"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ1dkR1I1a3lkcUhuT0pWZ0JnSWZUUUlINmxMQTFUcENsdGp2RTZ3MXdELXVsYnZOSXhGRXFVeXJhdWgwa0JGSmhqaGFFWVRTWUMtTTFNbnRuVFp0cE5LUFR6Vnd6bWUydEthc1E1ajVCN0wzcTVlRVBxcm1fYjd6SVFPOXQxQTktM2I4cmxRNUc2VmYxOFMyTjNWMlhHYVFoOVFnSVhDbG5fN0c1U0hoVTdzb0d6SGVhYldrNk9DckNFY2JPUmRiZjdwRWFuZw?oc=5",
-"source": "Google News – OpenAI",
-"category": "news",
-"published": "2026-12-02T09:47:35+00:00",
-"summary": "",
-"publisher": "AI Insider",
-"companies": [
-"OpenAI"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "c246bbce5752",
-"title": "OpenAI, GoDaddy & ChatGPT: Powering Agentic Commerce",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWFDYkllQjBhY25LZVlEUi1iUU9qWXV2TEhFU2lYT01uV243WTlIZ3ExZkRXY1prM0FyR2Y0bWhMRmJlVERjRzAxUWhyQkZ3NWM2OVlMX1lTVE15bGRVWkc5MlpmLTJ4alZMMnhSbzM5aFdHekdZRTBVVng4VG5qSUZ3?oc=5",
-"source": "Google News – OpenAI",
-"category": "news",
-"published": "2026-12-02T09:29:33+00:00",
-"summary": "",
-"publisher": "AI Magazine",
-"companies": [
-"OpenAI"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "ab298e829046",
-"title": "Israeli-founded Eon hits $7 billion valuation as AI drives demand for data infrastructure",
-"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1N05CWDFVRmhzVElsV2VCRFdqNnU4TDBWWVJwak4tWDFvcVhnLXpsRmMzTV9IU0ZmTGdKY0hCbDU4N3REZTBHSEZTREl3c0dGTVlDdkpsMy1NLXVkR0JPZ0dR?oc=5",
-"source": "Google News – AI IPO",
-"category": "market",
-"published": "2026-12-02T09:14:23+00:00",
-"summary": "",
-"publisher": "Ynetnews",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "b6c7e0503e81",
-"title": "0xff-ai/ael",
-"url": "https://github.com/0xff-ai/ael",
-"source": "GitHub – new AI repos",
-"category": "tools",
-"published": "2026-12-02T09:08:10+00:00",
-"summary": "An open, machine-checked representation of a repository's intent, architecture, behavior, and reasoning, bound to source code. (275 stars)",
-"score": 275,
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-14T04:30:17+00:00"
-},
-{
-"id": "3b235668b288",
-"title": "Google sued by parents to bar Gemini AI tools from classrooms",
-"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbndxeEJ4TWEzR2hfazhRUHZ0blpNMTBuTnNvN0d2YXdHclNhbVg2Z3BsaTIxcGFJbE0wTnJFaWE4M2o5ZDN1Y3UwdGZJamVfc3Jmd2daWlU3N001LXdKUUVRUjBnMmlLdUFPX3VidU9uN3FYcnA3WGRvcDlzT3JxZTM4RHRzRnRmMjYzQjZvUXdfU2VDalFVZDZuVXlBUmE2QjhsUDdhcm0yakl0RlNyR0hqdUN3U3VRTFVPT2sxTGZNY1Ytb3JJS1Jtb9IBywFBVV95cUxPbndxeEJ4TWEzR2hfazhRUHZ0blpNMTBuTnNvN0d2YXdHclNhbVg2Z3BsaTIxcGFJbE0wTnJFaWE4M2o5ZDN1Y3UwdGZJamVfc3Jmd2daWlU3N001LXdKUUVRUjBnMmlLdUFPX3VidU9uN3FYcnA3WGRvcDlzT3JxZTM4RHRzRnRmMjYzQjZvUXdfU2VDalFVZDZuVXlBUmE2QjhsUDdhcm0yakl0RlNyR0hqdUN3U3VRTFVPT2sxTGZNY1Ytb3JJS1Jtbw?oc=5",
-"source": "Google News – Gemini",
-"category": "news",
-"published": "2026-12-02T09:05:24+00:00",
-"summary": "",
-"publisher": "The Hindu",
-"companies": [
-"Google"
-],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "b4bede8fcfd0",
-"title": "India AI Impact Summit 2026: Togo, Indonesia & Egypt Push Life-Impact Metrics Over Compute Power",
-"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWc5bHdxYUlqR3laQ1hLNEQ1blNFcGdGMjQtV1RSeGdtR3AwdTVDQnhLZmstZlNhUjkySzBaNnZoQ2FVMWNjOGktVWxCX0h5S3k4VkNTc3VmNzRPWkpWMGFmUmxJUjBhdEJZZHM2QUM4VndwMG04c0kzRkJPRlNCLUd6ZC1teXhwa0JRUElLVGhrcmFhYk9WNUNWbUVVZHpoOG54YU1MamZ1RGFnS2ZPY2ctTTJ1bEhBVnc?oc=5",
-"source": "Google News – India AI",
-"category": "news",
-"published": "2026-12-02T08:54:54+00:00",
-"summary": "",
-"publisher": "DD News",
-"companies": [],
-"unverified": false,
-"first_seen": "2026-12-02T11:55:41+00:00"
-},
-{
-"id": "f83f6dda7eb9",
-"title": "Navigating Stanisław Lem",
-"url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
-"source": "Hacker News",
-"category": "buzz",
-"published": "2026-12-02T08:49:30+00:00",
-"summary": "117 points, 44 comments on Hacker News",
-"discussion": "https://news.ycombinator.com/item?id=50726740",
-"score": 117,
-"companies": [],
-"unverified": true,
 "first_seen": "2026-12-03T16:00:16+00:00"
 }
 ]
